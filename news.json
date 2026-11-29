@@ -1,6 +1,45 @@
 {
- "updated": "2026-11-28T22:35:29.166160+00:00",
+ "updated": "2026-11-29T11:40:45.947159+00:00",
  "items": [
+  {
+   "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+   "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that.",
+   "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-11-29T10:30:00+00:00",
+   "id": 0,
+   "related": [
+    21
+   ]
+  },
+  {
+   "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+   "summary": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do.",
+   "link": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-11-29T10:30:00+00:00",
+   "id": 1,
+   "related": [
+    23,
+    2
+   ]
+  },
+  {
+   "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+   "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-11-29T03:06:38+00:00",
+   "id": 2,
+   "related": [
+    38,
+    31,
+    1
+   ]
+  },
   {
    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
@@ -8,9 +47,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T22:30:00+00:00",
-   "id": 0,
+   "id": 3,
    "related": [
-    9
+    11
    ]
   },
   {
@@ -20,9 +59,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T22:15:00+00:00",
-   "id": 1,
+   "id": 4,
    "related": [
-    2
+    5
    ]
   },
   {
@@ -32,11 +71,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T18:15:00+00:00",
-   "id": 2,
+   "id": 5,
    "related": [
-    1,
-    6,
-    9
+    4,
+    8,
+    11
    ]
   },
   {
@@ -46,7 +85,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T18:03:00+00:00",
-   "id": 3,
+   "id": 6,
    "related": []
   },
   {
@@ -56,24 +95,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T16:00:00+00:00",
-   "id": 4,
+   "id": 7,
    "related": [
-    10,
-    32,
-    46
-   ]
-  },
-  {
-   "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-   "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
-   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-11-28T15:43:34+00:00",
-   "id": 5,
-   "related": [
-    38,
-    30
+    12,
+    32
    ]
   },
   {
@@ -83,9 +108,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T15:30:00+00:00",
-   "id": 6,
+   "id": 8,
    "related": [
-    2
+    5
    ]
   },
   {
@@ -95,7 +120,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T15:00:00+00:00",
-   "id": 7,
+   "id": 9,
    "related": []
   },
   {
@@ -105,7 +130,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T14:27:00+00:00",
-   "id": 8,
+   "id": 10,
    "related": []
   },
   {
@@ -115,10 +140,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T14:01:00+00:00",
-   "id": 9,
+   "id": 11,
    "related": [
-    0,
-    2
+    3,
+    5
    ]
   },
   {
@@ -128,11 +153,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-11-28T13:30:00+00:00",
-   "id": 10,
+   "id": 12,
    "related": [
-    4,
+    7,
     32,
-    18
+    20
    ]
   },
   {
@@ -142,10 +167,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-28T12:02:00+00:00",
-   "id": 11,
+   "id": 13,
    "related": [
-    14,
-    17,
+    16,
+    19,
     38,
     32
    ]
@@ -157,7 +182,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-28T10:00:00+00:00",
-   "id": 12,
+   "id": 14,
    "related": []
   },
   {
@@ -167,7 +192,7 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-11-28T06:00:01+00:00",
-   "id": 13,
+   "id": 15,
    "related": [
     36
    ]
@@ -179,10 +204,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-28T02:00:00+00:00",
-   "id": 14,
+   "id": 16,
    "related": [
-    11,
-    17,
+    13,
+    19,
     32,
     33
    ]
@@ -194,7 +219,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-28T01:44:00+00:00",
-   "id": 15,
+   "id": 17,
    "related": []
   },
   {
@@ -204,7 +229,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-28T00:00:00+00:00",
-   "id": 16,
+   "id": 18,
    "related": []
   },
   {
@@ -214,12 +239,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-27T22:16:28+00:00",
-   "id": 17,
+   "id": 19,
    "related": [
-    46,
     32,
-    29,
-    14
+    30,
+    16,
+    13
    ]
   },
   {
@@ -229,11 +254,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-11-27T21:45:41+00:00",
-   "id": 18,
+   "id": 20,
    "related": [
     34,
-    14,
-    10
+    16,
+    12
    ]
   },
   {
@@ -243,10 +268,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T21:16:00+00:00",
-   "id": 19,
+   "id": 21,
    "related": [
-    24,
-    28
+    26,
+    29,
+    0
    ]
   },
   {
@@ -256,11 +282,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T21:10:00+00:00",
-   "id": 20,
+   "id": 22,
    "related": [
-    26,
-    28,
-    45
+    27,
+    29
    ]
   },
   {
@@ -270,9 +295,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T20:20:00+00:00",
-   "id": 21,
+   "id": 23,
    "related": [
-    24
+    1,
+    26
    ]
   },
   {
@@ -282,10 +308,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T18:22:00+00:00",
-   "id": 22,
+   "id": 24,
    "related": [
-    23,
-    27
+    25,
+    28
    ]
   },
   {
@@ -295,10 +321,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T18:15:00+00:00",
-   "id": 23,
+   "id": 25,
    "related": [
-    22,
-    27,
+    24,
+    28,
     32
    ]
   },
@@ -309,22 +335,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-27T18:13:54+00:00",
-   "id": 24,
+   "id": 26,
    "related": [
-    19,
     21,
-    28
+    23,
+    29
    ]
-  },
-  {
-   "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-   "summary": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S.",
-   "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-11-27T15:30:00+00:00",
-   "id": 25,
-   "related": []
   },
   {
    "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
@@ -333,9 +349,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-27T15:29:06+00:00",
-   "id": 26,
+   "id": 27,
    "related": [
-    20
+    22
    ]
   },
   {
@@ -345,11 +361,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-27T15:18:58+00:00",
-   "id": 27,
+   "id": 28,
    "related": [
-    23,
-    22,
-    45
+    25,
+    24
    ]
   },
   {
@@ -359,12 +374,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-27T13:46:00+00:00",
-   "id": 28,
+   "id": 29,
    "related": [
     33,
-    24,
-    20,
-    19
+    26,
+    22,
+    21
    ]
   },
   {
@@ -374,10 +389,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-11-27T13:29:43+00:00",
-   "id": 29,
+   "id": 30,
    "related": [
-    17,
-    46
+    19
    ]
   },
   {
@@ -387,22 +401,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-11-27T13:21:56+00:00",
-   "id": 30,
+   "id": 31,
    "related": [
     35,
-    46,
-    5
+    2
    ]
-  },
-  {
-   "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
-   "summary": "The multiday outage has left customers struggling to reach the insurer during one of the year’s busiest travel weeks.",
-   "link": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-11-27T12:48:00+00:00",
-   "id": 31,
-   "related": []
   },
   {
    "title": "Trump Can’t Rescue the Stock Market. Here’s What Can.",
@@ -413,10 +416,10 @@
    "date": "2026-11-27T10:30:00+00:00",
    "id": 32,
    "related": [
-    46,
-    10,
-    4,
-    17
+    12,
+    7,
+    19,
+    25
    ]
   },
   {
@@ -428,8 +431,8 @@
    "date": "2026-11-27T10:16:00+00:00",
    "id": 33,
    "related": [
-    28,
-    14
+    29,
+    16
    ]
   },
   {
@@ -441,7 +444,7 @@
    "date": "2026-11-27T10:02:41+00:00",
    "id": 34,
    "related": [
-    18
+    20
    ]
   },
   {
@@ -453,7 +456,7 @@
    "date": "2026-11-27T10:02:09+00:00",
    "id": 35,
    "related": [
-    30
+    31
    ]
   },
   {
@@ -466,7 +469,7 @@
    "id": 36,
    "related": [
     37,
-    13,
+    15,
     38
    ]
   },
@@ -492,10 +495,10 @@
    "date": "2026-11-27T06:09:51+00:00",
    "id": 38,
    "related": [
-    5,
+    2,
     40,
     36,
-    11
+    13
    ]
   },
   {
@@ -554,57 +557,8 @@
    "id": 43,
    "related": [
     41,
-    28
+    29
    ]
-  },
-  {
-   "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-   "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-   "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-11-26T07:30:11+00:00",
-   "id": 44,
-   "related": []
-  },
-  {
-   "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-   "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-   "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-11-26T05:36:01+00:00",
-   "id": 45,
-   "related": [
-    20,
-    38,
-    27
-   ]
-  },
-  {
-   "title": "Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.",
-   "summary": "The retreat of the stock market in recent days shows how President Trump’s push to reinstall the company’s chief executive has collided with the realities of his other policies.",
-   "link": "https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-11-26T01:53:20+00:00",
-   "id": 46,
-   "related": [
-    32,
-    17,
-    29,
-    14
-   ]
-  },
-  {
-   "title": "Empowered Democrats Aim at Weakened Regulation and Corporate Corruption",
-   "summary": "After two years of deregulation, congressional committees led by Democrats will shine the spotlight back on corporate America.",
-   "link": "https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-11-25T23:24:52+00:00",
-   "id": 47,
-   "related": []
   }
  ]
 }
