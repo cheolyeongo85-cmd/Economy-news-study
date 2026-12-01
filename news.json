@@ -1,74 +1,354 @@
 {
- "updated": "2026-12-01T13:01:09.260428+00:00",
+ "updated": "2026-12-01T23:35:50.876589+00:00",
  "items": [
   {
-   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-   "summary": "Treasury yields and eurozone government bond yields rose following Monday’s U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm.",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "source": "CNBC Markets",
    "tier": "주요언론",
-   "date": "2026-12-01T12:56:00+00:00",
+   "date": "2026-12-01T23:33:59+00:00",
    "id": 0,
    "related": [
-    13,
-    32,
-    30,
-    12
+    1,
+    3,
+    2
    ]
   },
   {
-   "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
-   "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, that could further fuel uncertainty, experts say",
-   "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+   "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+   "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-01T12:45:00+00:00",
+   "date": "2026-12-01T23:24:43+00:00",
    "id": 1,
    "related": [
-    11,
-    16
+    0,
+    3,
+    2
    ]
   },
   {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+   "summary": "Over a career that spanned 70 years, the legendary investor became a beacon of moral rectitude in business and a celebrity whose approach to markets was emulated by professionals and amateurs.",
+   "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-01T12:15:00+00:00",
+   "date": "2026-12-01T23:19:00+00:00",
    "id": 2,
    "related": [
-    31
+    3,
+    0,
+    1
    ]
   },
   {
-   "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
-   "summary": "On the heels of a rough November, investors might be hoping for a better month to round off the year.",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+   "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+   "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-01T12:15:00+00:00",
+   "date": "2026-12-01T23:16:00+00:00",
    "id": 3,
    "related": [
-    22,
-    19,
-    24,
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+   "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T22:55:00+00:00",
+   "id": 4,
+   "related": [
+    35
+   ]
+  },
+  {
+   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T22:22:00+00:00",
+   "id": 5,
+   "related": [
+    8,
+    14,
+    37,
+    17
+   ]
+  },
+  {
+   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+   "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+   "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T22:03:00+00:00",
+   "id": 6,
+   "related": [
+    30,
+    20,
+    7
+   ]
+  },
+  {
+   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+   "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:58:00+00:00",
+   "id": 7,
+   "related": [
+    30,
+    11,
+    6,
+    20
+   ]
+  },
+  {
+   "title": "U.S. Stocks Rise on Continued AI Strength",
+   "summary": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains.",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:55:00+00:00",
+   "id": 8,
+   "related": [
+    11,
+    5,
+    14,
     33
    ]
   },
   {
-   "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
-   "summary": "BCA’s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that’s starting to show up in credit markets.",
-   "link": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+   "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+   "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+   "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-01T11:39:00+00:00",
-   "id": 4,
+   "date": "2026-12-01T21:47:00+00:00",
+   "id": 9,
+   "related": [
+    13
+   ]
+  },
+  {
+   "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+   "summary": "Shares of the chip maker remain well below their IPO price.",
+   "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:44:00+00:00",
+   "id": 10,
+   "related": [
+    30,
+    7
+   ]
+  },
+  {
+   "title": "Jensen Speaks",
+   "summary": "Plus, stocks rise and bond yields jump",
+   "link": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:38:00+00:00",
+   "id": 11,
+   "related": [
+    33,
+    8,
+    27,
+    14
+   ]
+  },
+  {
+   "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+   "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:30:00+00:00",
+   "id": 12,
+   "related": [
+    36,
+    34
+   ]
+  },
+  {
+   "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+   "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
+   "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:27:00+00:00",
+   "id": 13,
+   "related": [
+    9
+   ]
+  },
+  {
+   "title": "Treasury Yields Rise Ahead of Expected Decline in Jobs",
+   "summary": "The 10-year yield firmed up above 5% and the two-year increased to 4.831%. They were at their highest level in about two weeks.",
+   "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:22:00+00:00",
+   "id": 14,
+   "related": [
+    17,
+    8,
+    11,
+    24
+   ]
+  },
+  {
+   "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+   "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+   "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-01T21:20:00+00:00",
+   "id": 15,
+   "related": []
+  },
+  {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve",
+   "tier": "공식기관",
+   "date": "2026-12-01T21:00:00+00:00",
+   "id": 16,
+   "related": []
+  },
+  {
+   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+   "summary": "The 10-year Treasury yield reclaimed the 5% level as U.S. economic data supported expectations for the Federal Reserve to raise interest rates next week.",
+   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T20:03:00+00:00",
+   "id": 17,
    "related": [
     14,
-    18,
-    28,
-    12
+    11,
+    8,
+    5
+   ]
+  },
+  {
+   "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
+   "summary": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for.",
+   "link": "https://www.wsj.com/personal-finance/charity-scams-holidays-1fb1905f?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T20:00:00+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-01T19:57:38+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+   "summary": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
+   "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-01T18:36:37+00:00",
+   "id": 20,
+   "related": [
+    6,
+    26,
+    7,
+    30
+   ]
+  },
+  {
+   "title": "Canada’s Big Banks Set to Round Out Strong Year",
+   "summary": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks for the coming year may decide whether the run-up in share prices still has legs.",
+   "link": "https://www.wsj.com/economy/central-banking/canadas-big-banks-set-to-round-out-strong-year-31f7a704?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T18:01:00+00:00",
+   "id": 21,
+   "related": [
+    36,
+    28
+   ]
+  },
+  {
+   "title": "Health Care Roundup: Market Talk",
+   "summary": "Find insight on Novartis, Ramsay Health Care and more in the latest Market Talks covering the health care sector.",
+   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-55ce3fa7?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T17:29:00+00:00",
+   "id": 22,
+   "related": []
+  },
+  {
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T17:09:44+00:00",
+   "id": 23,
+   "related": []
+  },
+  {
+   "title": "Job openings rose in October to highest level in more than two years",
+   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-01T17:01:17+00:00",
+   "id": 24,
+   "related": [
+    14
+   ]
+  },
+  {
+   "title": "The Forgotten Prehistory of Private Funds",
+   "summary": "Plus, is there any way of escaping the AI trade?",
+   "link": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T15:55:00+00:00",
+   "id": 25,
+   "related": [
+    11,
+    27,
+    33
+   ]
+  },
+  {
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-01T15:37:08+00:00",
+   "id": 26,
+   "related": [
+    20,
+    32,
+    40
    ]
   },
   {
@@ -78,25 +358,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-01T11:34:00+00:00",
-   "id": 5,
+   "id": 27,
    "related": [
-    23,
-    29,
-    28,
-    10
-   ]
-  },
-  {
-   "title": "Investors Seek Shelter in Housing Stocks",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T11:25:00+00:00",
-   "id": 6,
-   "related": [
-    31,
-    16
+    11,
+    33,
+    25,
+    36
    ]
   },
   {
@@ -106,93 +373,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-01T11:23:18+00:00",
-   "id": 7,
+   "id": 28,
    "related": [
-    32,
-    30,
-    13
-   ]
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-   "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-01T11:15:00+00:00",
-   "id": 8,
-   "related": [
-    28,
-    22,
-    24
-   ]
-  },
-  {
-   "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
-   "summary": "Saxo Bank included J.D. Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
-   "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-01T11:11:00+00:00",
-   "id": 9,
-   "related": [
-    12
-   ]
-  },
-  {
-   "title": "Chips Now Matter More Than Oil",
-   "summary": "Plus, what awaits Jensen Huang, AI comes for historians, and drug-price distortions.",
-   "link": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T11:06:00+00:00",
-   "id": 10,
-   "related": [
-    29,
-    18,
-    16,
-    5
-   ]
-  },
-  {
-   "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
-   "summary": "Plus, an upside-down lending trap punishes apartment investors, and the great sugar debate spreads through America’s courts.",
-   "link": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:53:00+00:00",
-   "id": 11,
-   "related": [
-    1
-   ]
-  },
-  {
-   "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-   "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
-   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:50:00+00:00",
-   "id": 12,
-   "related": [
-    30,
-    23,
-    32,
-    4
-   ]
-  },
-  {
-   "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
-   "summary": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
-   "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:33:00+00:00",
-   "id": 13,
-   "related": [
-    0,
-    7,
-    32
+    39,
+    37,
+    21
    ]
   },
   {
@@ -202,61 +387,24 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-01T10:30:00+00:00",
-   "id": 14,
+   "id": 29,
    "related": [
-    4,
-    18
+    30,
+    11
    ]
   },
   {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:15:00+00:00",
-   "id": 15,
-   "related": []
-  },
-  {
-   "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
-   "summary": "U.S. stocks were set to start December in the green, holding on to gains from a strong session Monday as investors eyed the first appearance of Nvidia CEO Jensen Huang on Capitol Hill.",
-   "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:06:00+00:00",
-   "id": 16,
-   "related": [
-    18,
-    10,
-    6,
-    1
-   ]
-  },
-  {
-   "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-   "summary": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
-   "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-01T10:03:00+00:00",
-   "id": 17,
-   "related": [
-    34
-   ]
-  },
-  {
-   "title": "Stock Market Today: Stock Futures Advance as Markets Continue to Stabilize",
-   "summary": "Nvidia CEO Jensen Huang to give lawmakers closed-door briefing",
+   "title": "Stock Market Today: Nasdaq Climbs as Markets Continue to Stabilize",
+   "summary": "Nvidia stock rises as Jensen Huang briefs lawmakers behind closed doors",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-01T08:46:18+00:00",
-   "id": 18,
+   "id": 30,
    "related": [
-    16,
-    4,
-    14,
+    6,
+    7,
+    29,
     10
    ]
   },
@@ -267,10 +415,8 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-01T08:27:32+00:00",
-   "id": 19,
-   "related": [
-    3
-   ]
+   "id": 31,
+   "related": []
   },
   {
    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -279,37 +425,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-01T05:07:54+00:00",
-   "id": 20,
+   "id": 32,
    "related": [
-    21
-   ]
-  },
-  {
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T02:56:04+00:00",
-   "id": 21,
-   "related": [
-    20,
-    33
-   ]
-  },
-  {
-   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-11-30T22:29:00+00:00",
-   "id": 22,
-   "related": [
-    3,
-    24,
-    31,
-    8
+    26
    ]
   },
   {
@@ -319,10 +437,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-30T21:28:00+00:00",
-   "id": 23,
+   "id": 33,
    "related": [
-    5,
-    12
+    11,
+    27,
+    8,
+    25
    ]
   },
   {
@@ -332,22 +452,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-30T21:05:30+00:00",
-   "id": 24,
+   "id": 34,
    "related": [
-    22,
-    3,
-    8
+    12
    ]
-  },
-  {
-   "title": "Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
-   "summary": "The company’s expansion is the latest move in a race among exchanges and brokerages to offer traders nonstop access to stocks.",
-   "link": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-11-30T20:35:00+00:00",
-   "id": 25,
-   "related": []
   },
   {
    "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
@@ -356,18 +464,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-30T19:12:52+00:00",
-   "id": 26,
-   "related": []
-  },
-  {
-   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
-   "summary": "Traders are filling containers with the metal and sending it across the world where buyers pay more.",
-   "link": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-11-30T18:22:00+00:00",
-   "id": 27,
-   "related": []
+   "id": 35,
+   "related": [
+    4
+   ]
   },
   {
    "title": "Bill Ackman sees a ‘bull run’ to end 2026",
@@ -376,24 +476,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-11-30T13:39:19+00:00",
-   "id": 28,
+   "id": 36,
    "related": [
-    8,
-    4,
-    5
-   ]
-  },
-  {
-   "title": "Companies With Wide Moats Are the Holy Grail of Investing",
-   "summary": "Plus, Mr. Huang goes to Washington.",
-   "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-11-30T11:29:00+00:00",
-   "id": 29,
-   "related": [
-    10,
-    5
+    12,
+    21,
+    27
    ]
   },
   {
@@ -403,12 +490,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-11-30T11:06:32+00:00",
-   "id": 30,
+   "id": 37,
    "related": [
-    32,
-    12,
-    7,
-    0
+    39,
+    28,
+    5
    ]
   },
   {
@@ -418,12 +504,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-30T10:30:00+00:00",
-   "id": 31,
+   "id": 38,
    "related": [
-    6,
-    22,
-    2,
-    33
+    40
    ]
   },
   {
@@ -433,12 +516,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-11-30T06:43:14+00:00",
-   "id": 32,
+   "id": 39,
    "related": [
-    7,
-    30,
-    0,
-    13
+    28,
+    37
    ]
   },
   {
@@ -448,11 +529,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-11-29T10:30:00+00:00",
-   "id": 33,
+   "id": 40,
    "related": [
-    3,
-    31,
-    21
+    38,
+    26
    ]
   },
   {
@@ -462,10 +542,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-11-29T03:06:38+00:00",
-   "id": 34,
-   "related": [
-    17
-   ]
+   "id": 41,
+   "related": []
   }
  ]
 }
