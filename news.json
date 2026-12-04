@@ -1,98 +1,411 @@
 {
- "updated": "2026-12-04T11:51:59.802977+00:00",
+ "updated": "2026-12-04T22:47:35.230290+00:00",
  "items": [
   {
-   "title": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
-   "summary": "Just as the leadership of Nvidia is being questioned by Congress, one veteran market commentator is illustrating some of the drawback’s of the company’s growth strategy",
-   "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-04T11:32:00+00:00",
+   "date": "2026-12-04T22:30:00+00:00",
    "id": 0,
    "related": [
-    9,
-    14,
-    5
+    59
    ]
   },
   {
-   "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
-   "summary": "Plus, OpenAI has hit a rut",
-   "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-04T11:30:00+00:00",
+   "date": "2026-12-04T22:28:00+00:00",
    "id": 1,
    "related": [
-    29,
-    50
+    2,
+    30,
+    8,
+    15
    ]
   },
   {
-   "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
-   "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T11:26:00+00:00",
-   "id": 2,
-   "related": [
-    31,
-    9
-   ]
-  },
-  {
-   "title": "The Booming Economy Doesn’t Benefit All Americans",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/the-booming-economy-doesnt-benefit-all-americans-fb8fa7b5?mod=rss_markets_main",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "summary": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
+   "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-04T11:25:00+00:00",
+   "date": "2026-12-04T22:26:00+00:00",
+   "id": 2,
+   "related": [
+    1,
+    30,
+    10,
+    15
+   ]
+  },
+  {
+   "title": "Wall Street’s AI Revival Is Running on Fumes",
+   "summary": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI.",
+   "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T22:18:00+00:00",
    "id": 3,
    "related": [
-    48
+    10,
+    13,
+    11,
+    54
    ]
   },
   {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-04T11:15:00+00:00",
+   "date": "2026-12-04T22:15:00+00:00",
    "id": 4,
    "related": [
-    57
+    6,
+    56
    ]
   },
   {
-   "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-   "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.",
-   "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+   "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+   "summary": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
+   "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-04T10:45:02+00:00",
+   "date": "2026-12-04T22:01:05+00:00",
    "id": 5,
    "related": [
-    25,
-    18,
+    22,
+    23,
+    12,
+    29
+   ]
+  },
+  {
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T22:00:00+00:00",
+   "id": 6,
+   "related": [
+    4
+   ]
+  },
+  {
+   "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+   "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+   "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:45:00+00:00",
+   "id": 7,
+   "related": [
+    15,
+    38,
+    49,
+    30
+   ]
+  },
+  {
+   "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+   "summary": "Freedom Holding Corp.’s stock falls 25% as SEC alleges fraud against the company and its CEO.",
+   "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:41:00+00:00",
+   "id": 8,
+   "related": [
+    1,
+    19,
+    27
+   ]
+  },
+  {
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "Federal Reserve",
+   "tier": "공식기관",
+   "date": "2026-12-04T21:30:00+00:00",
+   "id": 9,
+   "related": [
+    36,
+    26
+   ]
+  },
+  {
+   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+   "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+   "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:30:00+00:00",
+   "id": 10,
+   "related": [
+    3,
+    11,
+    2,
+    18
+   ]
+  },
+  {
+   "title": "OpenAI Misses Targets",
+   "summary": "Plus, Nvidia’s shares plunge, crypto slide continues and equities fall",
+   "link": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:24:00+00:00",
+   "id": 11,
+   "related": [
+    30,
+    3,
+    10,
+    13
+   ]
+  },
+  {
+   "title": "The winners and losers of November’s job market, in 3 charts",
+   "summary": "The Bureau of Labor Statistics’ jobs report released Friday estimates 6,000 job losses",
+   "link": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:21:00+00:00",
+   "id": 12,
+   "related": [
+    52,
+    39,
+    14,
+    23
+   ]
+  },
+  {
+   "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+   "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+   "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:12:38+00:00",
+   "id": 13,
+   "related": [
+    3,
+    15,
+    30,
+    10
+   ]
+  },
+  {
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:07:00+00:00",
+   "id": 14,
+   "related": [
+    12,
+    39,
+    52,
+    23
+   ]
+  },
+  {
+   "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+   "summary": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
+   "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T21:05:12+00:00",
+   "id": 15,
+   "related": [
+    30,
+    29,
     13,
+    3
+   ]
+  },
+  {
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T20:45:30+00:00",
+   "id": 16,
+   "related": [
+    54,
+    3
+   ]
+  },
+  {
+   "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+   "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+   "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-04T20:22:00+00:00",
+   "id": 17,
+   "related": [
+    54,
+    3,
+    42,
+    44
+   ]
+  },
+  {
+   "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+   "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+   "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T19:24:00+00:00",
+   "id": 18,
+   "related": [
+    10,
+    49,
+    3
+   ]
+  },
+  {
+   "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+   "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+   "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T18:58:00+00:00",
+   "id": 19,
+   "related": [
+    8,
+    13
+   ]
+  },
+  {
+   "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+   "summary": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
+   "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T18:17:50+00:00",
+   "id": 20,
+   "related": [
+    58,
+    34
+   ]
+  },
+  {
+   "title": "How One Walmart Executive Changed Card Fees Everywhere",
+   "summary": "Mike Cook wanted lower fees and more options for debit cards and credit cards. “To be a great negotiator, you have to be someone who’s not afraid of conflict.”",
+   "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-04T17:01:00+00:00",
+   "id": 21,
+   "related": [
+    51,
+    24
+   ]
+  },
+  {
+   "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+   "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+   "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T16:22:59+00:00",
+   "id": 22,
+   "related": [
+    5,
+    23
+   ]
+  },
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-04T15:52:20+00:00",
+   "id": 23,
+   "related": [
+    5,
+    12,
+    22,
+    52
+   ]
+  },
+  {
+   "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
+   "summary": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
+   "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T14:00:04+00:00",
+   "id": 24,
+   "related": [
+    21
+   ]
+  },
+  {
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-04T13:57:27+00:00",
+   "id": 25,
+   "related": [
+    41,
+    28,
+    38,
+    12
+   ]
+  },
+  {
+   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+   "summary": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+   "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T13:55:06+00:00",
+   "id": 26,
+   "related": [
+    36,
+    9,
+    58,
+    34
+   ]
+  },
+  {
+   "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+   "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
+   "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-04T13:28:34+00:00",
+   "id": 27,
+   "related": [
     8
    ]
   },
   {
-   "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-   "summary": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
-   "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-   "source": "NYT Business",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC Economy",
    "tier": "주요언론",
-   "date": "2026-12-04T10:44:59+00:00",
-   "id": 6,
+   "date": "2026-12-04T13:25:44+00:00",
+   "id": 28,
    "related": [
-    17,
-    54,
-    15,
-    35
+    12,
+    45,
+    36,
+    23
    ]
   },
   {
@@ -102,42 +415,27 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-04T10:30:00+00:00",
-   "id": 7,
+   "id": 29,
    "related": [
-    18,
-    8,
-    20,
-    30
+    15,
+    30,
+    14,
+    5
    ]
   },
   {
-   "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
-   "summary": "SoftBank, big investor in ChatGPT maker, drops 7%",
+   "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Stocks",
+   "summary": "AI chip giant delays SEC filing; Bitcoin dives below $50,000",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-04T10:21:45+00:00",
-   "id": 8,
+   "id": 30,
    "related": [
-    14,
-    57,
-    7,
-    25
-   ]
-  },
-  {
-   "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
-   "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
-   "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-04T10:02:49+00:00",
-   "id": 9,
-   "related": [
-    14,
-    0,
-    50,
-    8
+    15,
+    2,
+    11,
+    1
    ]
   },
   {
@@ -147,27 +445,21 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T10:00:49+00:00",
-   "id": 10,
-   "related": []
+   "id": 31,
+   "related": [
+    3,
+    11,
+    30
+   ]
   },
   {
-   "title": "Don’t Count Out ‘Bloomies’",
+   "title": "Don’t Count Out ‘Bloomie’s’",
    "summary": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
-   "link": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+   "link": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T10:00:28+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
-   "summary": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
-   "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T09:58:00+00:00",
-   "id": 12,
+   "id": 32,
    "related": []
   },
   {
@@ -177,25 +469,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-04T09:46:44+00:00",
-   "id": 13,
+   "id": 33,
    "related": [
-    5,
-    36
-   ]
-  },
-  {
-   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-   "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T08:11:00+00:00",
-   "id": 14,
-   "related": [
-    8,
-    18,
-    9,
-    34
+    45,
+    5
    ]
   },
   {
@@ -205,12 +482,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-04T06:03:37+00:00",
-   "id": 15,
+   "id": 34,
    "related": [
-    54,
-    6,
-    59,
-    28
+    58,
+    26,
+    39,
+    20
    ]
   },
   {
@@ -220,7 +497,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-04T05:17:33+00:00",
-   "id": 16,
+   "id": 35,
    "related": []
   },
   {
@@ -229,27 +506,12 @@
    "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-04T04:52:09+00:00",
-   "id": 17,
+   "date": "2026-12-04T04:52:10+00:00",
+   "id": 36,
    "related": [
-    6,
-    25,
-    56
-   ]
-  },
-  {
-   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-   "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
-   "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T02:34:00+00:00",
-   "id": 18,
-   "related": [
-    30,
-    14,
-    7,
-    27
+    26,
+    9,
+    28
    ]
   },
   {
@@ -259,107 +521,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-04T02:13:48+00:00",
-   "id": 19,
+   "id": 37,
    "related": [
-    49,
-    37
-   ]
-  },
-  {
-   "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-   "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms.",
-   "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-04T02:04:00+00:00",
-   "id": 20,
-   "related": [
-    45,
-    7,
-    55,
-    18
-   ]
-  },
-  {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T01:30:00+00:00",
-   "id": 21,
-   "related": [
-    45,
-    48,
-    55
-   ]
-  },
-  {
-   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-   "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-04T00:17:00+00:00",
-   "id": 22,
-   "related": [
-    50,
-    29,
-    33
-   ]
-  },
-  {
-   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-   "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
-   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-03T23:23:00+00:00",
-   "id": 23,
-   "related": [
-    45,
-    55
-   ]
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-03T23:15:00+00:00",
-   "id": 24,
-   "related": [
-    59
-   ]
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "summary": "Trump said the pair discussed the economy and the labor market.",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-03T22:50:01+00:00",
-   "id": 25,
-   "related": [
-    5,
-    8,
-    36,
-    57
-   ]
-  },
-  {
-   "title": "AI Is Threatening to Swallow the Crypto Trade",
-   "summary": "A new warning about cryptography threats marks the latest blow for bitcoin, which had already lost luster among traders.",
-   "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-03T21:55:00+00:00",
-   "id": 26,
-   "related": [
-    40,
-    37,
-    31
+    53,
+    46
    ]
   },
   {
@@ -369,12 +534,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-03T21:53:00+00:00",
-   "id": 27,
+   "id": 38,
    "related": [
-    40,
-    18,
-    32,
-    14
+    49,
+    30,
+    15,
+    7
    ]
   },
   {
@@ -384,41 +549,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-03T21:28:10+00:00",
-   "id": 28,
+   "id": 39,
    "related": [
-    47,
-    8,
-    15
-   ]
-  },
-  {
-   "title": "Jensen Huang Faces Tough Questions",
-   "summary": "Plus, crypto gets slammed while cybersecurity plays rally.",
-   "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-03T21:28:00+00:00",
-   "id": 29,
-   "related": [
-    50,
-    22,
-    33,
-    1
-   ]
-  },
-  {
-   "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
-   "summary": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
-   "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-03T21:00:00+00:00",
-   "id": 30,
-   "related": [
-    18,
+    52,
+    12,
     14,
-    7,
-    8
+    23
    ]
   },
   {
@@ -428,12 +564,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-03T20:04:53+00:00",
-   "id": 31,
+   "id": 40,
    "related": [
-    2,
-    40,
-    26,
-    18
+    49
    ]
   },
   {
@@ -443,10 +576,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-03T19:53:31+00:00",
-   "id": 32,
+   "id": 41,
    "related": [
-    57,
-    27
+    25,
+    38
    ]
   },
   {
@@ -456,12 +589,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-03T19:40:56+00:00",
-   "id": 33,
+   "id": 42,
    "related": [
-    50,
-    51,
-    29,
-    22
+    54,
+    55,
+    17,
+    3
    ]
   },
   {
@@ -471,10 +604,8 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-03T19:08:31+00:00",
-   "id": 34,
-   "related": [
-    14
-   ]
+   "id": 43,
+   "related": []
   },
   {
    "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
@@ -483,11 +614,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-03T18:10:00+00:00",
-   "id": 35,
+   "id": 44,
    "related": [
-    39,
-    6,
-    50
+    48,
+    26,
+    54,
+    17
    ]
   },
   {
@@ -497,12 +629,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-03T16:15:43+00:00",
-   "id": 36,
+   "id": 45,
    "related": [
-    57,
-    25,
-    13,
-    8
+    28,
+    33
    ]
   },
   {
@@ -512,10 +642,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-03T16:13:18+00:00",
-   "id": 37,
+   "id": 46,
    "related": [
-    26,
-    19
+    37
    ]
   },
   {
@@ -525,10 +654,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-03T14:18:00+00:00",
-   "id": 38,
-   "related": [
-    57
-   ]
+   "id": 47,
+   "related": []
   },
   {
    "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
@@ -537,10 +664,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-03T12:47:00+00:00",
-   "id": 39,
+   "id": 48,
    "related": [
-    35,
-    40
+    44,
+    49
    ]
   },
   {
@@ -550,12 +677,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-03T12:00:01+00:00",
-   "id": 40,
+   "id": 49,
    "related": [
-    27,
-    26,
-    18,
-    31
+    38,
+    30,
+    3,
+    18
    ]
   },
   {
@@ -565,7 +692,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-03T10:30:00+00:00",
-   "id": 41,
+   "id": 50,
    "related": []
   },
   {
@@ -575,53 +702,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-03T10:02:50+00:00",
-   "id": 42,
-   "related": []
-  },
-  {
-   "title": "Kalshi Blocks Sports Betting by Users Under 21 in New York",
-   "summary": "The state became the first to win a concession from the prediction market to limit sports betting for those aged 18 to 20 amid an escalating legal battle.",
-   "link": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-02T19:16:33+00:00",
-   "id": 43,
-   "related": []
-  },
-  {
-   "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-   "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
-   "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-02T18:17:49+00:00",
-   "id": 44,
-   "related": []
-  },
-  {
-   "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
-   "summary": "Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.",
-   "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-02T16:52:55+00:00",
-   "id": 45,
+   "id": 51,
    "related": [
-    21,
-    55,
-    20,
-    23
+    21
    ]
-  },
-  {
-   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-   "summary": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
-   "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-02T16:28:19+00:00",
-   "id": 46,
-   "related": []
   },
   {
    "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -630,26 +714,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-02T15:25:52+00:00",
-   "id": 47,
+   "id": 52,
    "related": [
-    28,
-    5,
-    8
-   ]
-  },
-  {
-   "title": "What Warren Buffett Meant for Business, Markets and More",
-   "summary": "Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.",
-   "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-02T13:29:26+00:00",
-   "id": 48,
-   "related": [
-    55,
-    3,
-    21,
-    45
+    12,
+    39,
+    14,
+    23
    ]
   },
   {
@@ -659,10 +729,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-02T13:22:27+00:00",
-   "id": 49,
+   "id": 53,
    "related": [
-    51,
-    19
+    55,
+    37
    ]
   },
   {
@@ -672,12 +742,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-02T13:21:54+00:00",
-   "id": 50,
+   "id": 54,
    "related": [
-    33,
-    22,
-    29,
-    9
+    42,
+    3,
+    16,
+    17
    ]
   },
   {
@@ -687,11 +757,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-02T13:11:42+00:00",
-   "id": 51,
+   "id": 55,
    "related": [
-    33,
-    50,
-    49
+    42,
+    54,
+    53
    ]
   },
   {
@@ -701,8 +771,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-02T10:30:00+00:00",
-   "id": 52,
-   "related": []
+   "id": 56,
+   "related": [
+    4
+   ]
   },
   {
    "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -711,7 +783,7 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-02T09:18:21+00:00",
-   "id": 53,
+   "id": 57,
    "related": []
   },
   {
@@ -721,11 +793,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-02T08:28:24+00:00",
-   "id": 54,
+   "id": 58,
    "related": [
-    15,
-    6,
-    8
+    34,
+    26,
+    20
    ]
   },
   {
@@ -735,63 +807,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-02T01:10:27+00:00",
-   "id": 55,
-   "related": [
-    48,
-    45,
-    21,
-    20
-   ]
-  },
-  {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "source": "Federal Reserve",
-   "tier": "공식기관",
-   "date": "2026-12-01T21:00:00+00:00",
-   "id": 56,
-   "related": [
-    17,
-    6
-   ]
-  },
-  {
-   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-01T19:57:38+00:00",
-   "id": 57,
-   "related": [
-    36,
-    8,
-    32,
-    25
-   ]
-  },
-  {
-   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
-   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-01T17:09:44+00:00",
-   "id": 58,
-   "related": []
-  },
-  {
-   "title": "Job openings rose in October to highest level in more than two years",
-   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-01T17:01:17+00:00",
    "id": 59,
    "related": [
-    24,
-    15
+    0
    ]
   }
  ]
