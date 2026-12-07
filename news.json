@@ -1,19 +1,283 @@
 {
- "updated": "2026-12-06T22:38:17.547567+00:00",
+ "updated": "2026-12-07T11:47:33.047158+00:00",
  "items": [
+  {
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Nvidia, Malaysian Pacific Industries and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T11:29:00+00:00",
+   "id": 0,
+   "related": [
+    4,
+    2,
+    38,
+    9
+   ]
+  },
+  {
+   "title": "Weighing U.S. Jobs Data and the Labor Supply",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/investing/weighing-u-s-jobs-data-and-the-labor-supply-2a81edee?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T11:25:00+00:00",
+   "id": 1,
+   "related": [
+    25,
+    42,
+    38,
+    35
+   ]
+  },
+  {
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "summary": "Find insight on TotalEnergies, Shell, MidOcean and more in the latest Market Talks covering Energy and Utilities.",
+   "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T11:23:00+00:00",
+   "id": 2,
+   "related": [
+    4,
+    0
+   ]
+  },
+  {
+   "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
+   "summary": "Plus, bitcoin’s wild ride.",
+   "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T11:22:00+00:00",
+   "id": 3,
+   "related": [
+    9,
+    26,
+    16
+   ]
+  },
+  {
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on the ASX, Hong Leong Bank and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T11:18:00+00:00",
+   "id": 4,
+   "related": [
+    2,
+    0,
+    33,
+    14
+   ]
+  },
+  {
+   "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+   "summary": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
+   "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:38:00+00:00",
+   "id": 5,
+   "related": [
+    38
+   ]
+  },
   {
    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-06T19:15:00+00:00",
-   "id": 0,
+   "date": "2026-12-07T10:30:00+00:00",
+   "id": 6,
    "related": [
-    17,
     29,
-    19
+    34,
+    30
    ]
+  },
+  {
+   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+   "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
+   "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:30:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
+   "summary": "“My husband received $5,000, but I believe the rest of his family received more.”",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:15:00+00:00",
+   "id": 8,
+   "related": [
+    46
+   ]
+  },
+  {
+   "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
+   "summary": "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:08:32+00:00",
+   "id": 9,
+   "related": [
+    38,
+    3,
+    0,
+    37
+   ]
+  },
+  {
+   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+   "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:06:00+00:00",
+   "id": 10,
+   "related": []
+  },
+  {
+   "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+   "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+   "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:03:01+00:00",
+   "id": 11,
+   "related": [
+    45,
+    36
+   ]
+  },
+  {
+   "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
+   "summary": "As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.",
+   "link": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:02:25+00:00",
+   "id": 12,
+   "related": []
+  },
+  {
+   "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+   "summary": "Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million—just seven weeks after putting it on the market.",
+   "link": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:02:00+00:00",
+   "id": 13,
+   "related": []
+  },
+  {
+   "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
+   "summary": "The London-based lender said that mobile banking services are running in the majority of its markets, including Singapore and Hong Kong.",
+   "link": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T10:00:00+00:00",
+   "id": 14,
+   "related": [
+    4
+   ]
+  },
+  {
+   "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
+   "summary": "Kanye West is attempting to sell with yet another piece of his sprawling real estate portfolio, while facing a foreclosure lawsuit over allegedly unpaid homeowners association fees.",
+   "link": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-07T09:58:00+00:00",
+   "id": 15,
+   "related": []
+  },
+  {
+   "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+   "summary": "The New York Stock Exchange and the Nasdaq have enabled investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
+   "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-07T09:19:20+00:00",
+   "id": 16,
+   "related": [
+    3,
+    38,
+    31
+   ]
+  },
+  {
+   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+   "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+   "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-07T02:07:12+00:00",
+   "id": 17,
+   "related": [
+    44
+   ]
+  },
+  {
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T00:52:54+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+   "summary": "AI breakthroughs have set off an urgent effort to reinforce bitcoin—and the many other digital currencies that rely on similar technology—before it’s too late.",
+   "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-07T00:00:00+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-06T23:30:00+00:00",
+   "id": 20,
+   "related": [
+    24
+   ]
+  },
+  {
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-06T23:15:00+00:00",
+   "id": 21,
+   "related": []
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-06T23:00:00+00:00",
+   "id": 22,
+   "related": []
   },
   {
    "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
@@ -22,95 +286,8 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-06T18:41:00+00:00",
-   "id": 1,
+   "id": 23,
    "related": []
-  },
-  {
-   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-   "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T18:39:00+00:00",
-   "id": 2,
-   "related": []
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-   "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T18:30:00+00:00",
-   "id": 3,
-   "related": [
-    38,
-    35,
-    11
-   ]
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T18:00:00+00:00",
-   "id": 4,
-   "related": []
-  },
-  {
-   "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-   "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-   "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T17:32:00+00:00",
-   "id": 5,
-   "related": [
-    33,
-    18,
-    42,
-    15
-   ]
-  },
-  {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T17:30:00+00:00",
-   "id": 6,
-   "related": [
-    28,
-    21,
-    25,
-    9
-   ]
-  },
-  {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T16:45:00+00:00",
-   "id": 7,
-   "related": []
-  },
-  {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T16:30:00+00:00",
-   "id": 8,
-   "related": [
-    13,
-    15
-   ]
   },
   {
    "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
@@ -119,9 +296,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-06T16:00:00+00:00",
-   "id": 9,
+   "id": 24,
    "related": [
-    6
+    20
    ]
   },
   {
@@ -131,12 +308,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-06T15:06:45+00:00",
-   "id": 10,
+   "id": 25,
    "related": [
-    30,
-    37,
-    33,
-    41
+    35,
+    1,
+    42,
+    38
    ]
   },
   {
@@ -146,11 +323,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-06T15:00:00+00:00",
-   "id": 11,
+   "id": 26,
    "related": [
-    15,
-    3,
-    26
+    3
    ]
   },
   {
@@ -160,23 +335,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-06T14:47:28+00:00",
-   "id": 12,
+   "id": 27,
    "related": []
-  },
-  {
-   "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-   "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-   "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-06T14:00:00+00:00",
-   "id": 13,
-   "related": [
-    49,
-    40,
-    15,
-    33
-   ]
   },
   {
    "title": "Experienced Workers Are Winning in America’s AI Economy",
@@ -185,39 +345,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-06T11:52:00+00:00",
-   "id": 14,
-   "related": [
-    46,
-    26
-   ]
-  },
-  {
-   "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
-   "summary": "Earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they’ve been since 2000.",
-   "link": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-06T10:30:00+00:00",
-   "id": 15,
-   "related": [
-    33,
-    13,
-    42,
-    43
-   ]
-  },
-  {
-   "title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
-   "summary": "U.S. markets are taking a big step toward round-the-clock operations this weekend. Many traders are taking it slow.",
-   "link": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-06T10:30:00+00:00",
-   "id": 16,
-   "related": [
-    18,
-    33
-   ]
+   "id": 28,
+   "related": []
   },
   {
    "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -226,27 +355,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-06T10:30:00+00:00",
-   "id": 17,
+   "id": 29,
    "related": [
-    29,
-    19,
-    43,
-    0
-   ]
-  },
-  {
-   "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-   "summary": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
-   "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-06T10:00:55+00:00",
-   "id": 18,
-   "related": [
-    5,
-    16,
-    33,
-    44
+    34,
+    30,
+    6,
+    38
    ]
   },
   {
@@ -255,36 +369,11 @@
    "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-06T08:05:30+00:00",
-   "id": 19,
+   "date": "2026-12-06T08:05:31+00:00",
+   "id": 30,
    "related": [
+    34,
     29,
-    17,
-    0
-   ]
-  },
-  {
-   "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
-   "summary": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go.",
-   "link": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-06T01:00:00+00:00",
-   "id": 20,
-   "related": []
-  },
-  {
-   "title": "Did Warren Buffett Say It? Take Our Quiz",
-   "summary": "Legendary investor Warren Buffett, who died Tuesday at age 96, left behind a vast fortune and countless Buffett-isms.",
-   "link": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-06T00:00:00+00:00",
-   "id": 21,
-   "related": [
-    28,
-    25,
-    26,
     6
    ]
   },
@@ -295,21 +384,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-05T23:49:32+00:00",
-   "id": 22,
+   "id": 31,
    "related": [
-    18
-   ]
-  },
-  {
-   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-   "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
-   "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-05T20:35:27+00:00",
-   "id": 23,
-   "related": [
-    39
+    16
    ]
   },
   {
@@ -319,40 +396,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-05T16:58:33+00:00",
-   "id": 24,
+   "id": 32,
    "related": [
-    49,
-    34
-   ]
-  },
-  {
-   "title": "The Toll of Caring for Both Your Parents and Children",
-   "summary": "Plus, smartglasses in the office, the modern dinner party and lessons from conversations with Warren Buffett.",
-   "link": "https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-05T13:05:00+00:00",
-   "id": 25,
-   "related": [
-    26,
-    28,
-    21,
-    6
-   ]
-  },
-  {
-   "title": "Bank of America Investors Privately Question CEO’s Future",
-   "summary": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
-   "link": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-05T11:56:00+00:00",
-   "id": 26,
-   "related": [
-    25,
-    27,
-    28,
-    21
+    39
    ]
   },
   {
@@ -362,24 +408,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-05T02:00:00+00:00",
-   "id": 27,
+   "id": 33,
    "related": [
-    26
-   ]
-  },
-  {
-   "title": "Lessons From My Years of Conversation With Warren Buffett",
-   "summary": "The investing legend seemed even more curious and eager to learn in person.",
-   "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-05T02:00:00+00:00",
-   "id": 28,
-   "related": [
-    25,
-    26,
-    21,
-    6
+    4
    ]
   },
   {
@@ -389,11 +420,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-04T22:49:18+00:00",
-   "id": 29,
+   "id": 34,
    "related": [
-    19,
-    17,
-    0
+    30,
+    29,
+    6
    ]
   },
   {
@@ -403,12 +434,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T22:01:05+00:00",
-   "id": 30,
+   "id": 35,
    "related": [
-    36,
-    37,
-    10,
-    42
+    41,
+    42,
+    25,
+    1
    ]
   },
   {
@@ -418,10 +449,10 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-04T21:30:00+00:00",
-   "id": 31,
+   "id": 36,
    "related": [
-    49,
-    40
+    45,
+    11
    ]
   },
   {
@@ -431,10 +462,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T21:12:39+00:00",
-   "id": 32,
+   "id": 37,
    "related": [
-    33,
-    43
+    38,
+    9
    ]
   },
   {
@@ -444,12 +475,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T21:05:12+00:00",
-   "id": 33,
+   "id": 38,
    "related": [
-    5,
-    15,
-    42,
-    32
+    9,
+    0,
+    37,
+    25
    ]
   },
   {
@@ -459,10 +490,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T18:17:50+00:00",
-   "id": 34,
+   "id": 39,
    "related": [
-    24,
-    47
+    32
    ]
   },
   {
@@ -472,10 +502,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-04T17:01:00+00:00",
-   "id": 35,
+   "id": 40,
    "related": [
-    3,
-    38
+    43
    ]
   },
   {
@@ -485,10 +514,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T16:22:59+00:00",
-   "id": 36,
+   "id": 41,
    "related": [
-    30,
-    37
+    35,
+    42
    ]
   },
   {
@@ -498,12 +527,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-04T15:52:20+00:00",
-   "id": 37,
+   "id": 42,
    "related": [
-    30,
-    36,
-    10,
-    33
+    35,
+    41,
+    25,
+    38
    ]
   },
   {
@@ -512,11 +541,10 @@
    "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-04T14:00:04+00:00",
-   "id": 38,
+   "date": "2026-12-04T14:00:05+00:00",
+   "id": 43,
    "related": [
-    3,
-    35
+    40
    ]
   },
   {
@@ -526,11 +554,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-04T13:57:27+00:00",
-   "id": 39,
+   "id": 44,
    "related": [
-    23,
-    13,
-    41
+    17,
+    46,
+    4
    ]
   },
   {
@@ -540,12 +568,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-04T13:55:06+00:00",
-   "id": 40,
+   "id": 45,
    "related": [
-    49,
-    13,
-    31,
-    47
+    11,
+    36
    ]
   },
   {
@@ -555,129 +581,13 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-04T13:25:44+00:00",
-   "id": 41,
-   "related": [
-    10,
-    13,
-    49,
-    37
-   ]
-  },
-  {
-   "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-   "summary": "Surges in share supply have historically dragged on the market.",
-   "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-04T10:30:00+00:00",
-   "id": 42,
-   "related": [
-    33,
-    5,
-    15,
-    30
-   ]
-  },
-  {
-   "title": "Nvidia Shares Lead Renewed Slide in Tech Stocks",
-   "summary": "AI chip giant delays SEC filing; Bitcoin dives below $50,000",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-04T10:21:45+00:00",
-   "id": 43,
-   "related": [
-    32,
-    33,
-    13,
-    15
-   ]
-  },
-  {
-   "title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
-   "summary": "A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.",
-   "link": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-04T10:00:49+00:00",
-   "id": 44,
-   "related": [
-    18,
-    43
-   ]
-  },
-  {
-   "title": "Don’t Count Out ‘Bloomie’s’",
-   "summary": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
-   "link": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-04T10:00:28+00:00",
-   "id": 45,
-   "related": []
-  },
-  {
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-04T09:46:44+00:00",
    "id": 46,
    "related": [
-    14,
-    10,
-    30
+    25,
+    42,
+    38,
+    44
    ]
-  },
-  {
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-04T06:03:37+00:00",
-   "id": 47,
-   "related": [
-    40,
-    13,
-    34
-   ]
-  },
-  {
-   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-04T05:17:33+00:00",
-   "id": 48,
-   "related": []
-  },
-  {
-   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-   "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
-   "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-04T04:52:10+00:00",
-   "id": 49,
-   "related": [
-    40,
-    13,
-    31,
-    24
-   ]
-  },
-  {
-   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-04T02:13:48+00:00",
-   "id": 50,
-   "related": []
   }
  ]
 }
