@@ -1,78 +1,243 @@
 {
- "updated": "2026-12-07T22:53:55.709535+00:00",
+ "updated": "2026-12-08T11:50:31.074404+00:00",
  "items": [
   {
-   "title": "Health Care Roundup: Market Talk",
-   "summary": "Find insights on Genmab’s co-developed lymphoma drug, Roche’s Gazyva drug and more in the latest Market Talks from the Health Care sector.",
-   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-07T22:05:00+00:00",
+   "date": "2026-12-08T11:46:00+00:00",
    "id": 0,
    "related": [
-    1,
+    33,
     2,
-    4,
+    13,
+    21
+   ]
+  },
+  {
+   "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don’t let this happen to you.",
+   "summary": "“He said she was signing a HIPAA release so he could talk to her cardiologist.”",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T11:45:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+   "summary": "Plus, Tesla’s failure to launch",
+   "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-08T11:27:00+00:00",
+   "id": 2,
+   "related": [
+    21,
+    13,
+    0,
+    6
+   ]
+  },
+  {
+   "title": "Fed Chairman Warsh’s Strategy of Saying Less",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-08T11:26:00+00:00",
+   "id": 3,
+   "related": [
+    31,
+    12
+   ]
+  },
+  {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T11:15:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+   "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
+   "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T11:06:00+00:00",
+   "id": 5,
+   "related": [
+    27
+   ]
+  },
+  {
+   "title": "Will Warsh Backstop the Market?",
+   "summary": "Plus, the job market’s November stumble, how math pays off, and has France found its Milei?",
+   "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:52:00+00:00",
+   "id": 6,
+   "related": [
+    24,
+    2
+   ]
+  },
+  {
+   "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+   "summary": "The investor loved brands, but today’s American consumer loves them less.",
+   "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:30:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+   "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:18:00+00:00",
+   "id": 8,
+   "related": [
+    16,
+    17,
+    33,
+    13
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply",
+   "summary": "Treasury yields turned higher as investors were pondering the Federal Reserve’s monetary policy outlook.",
+   "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:15:00+00:00",
+   "id": 9,
+   "related": [
+    31
+   ]
+  },
+  {
+   "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+   "summary": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she’s building a farm for her family.",
+   "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:04:00+00:00",
+   "id": 10,
+   "related": []
+  },
+  {
+   "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+   "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+   "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:02:00+00:00",
+   "id": 11,
+   "related": []
+  },
+  {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-08T10:00:01+00:00",
+   "id": 12,
+   "related": [
+    31,
     3
    ]
   },
   {
-   "title": "Financial Services Roundup: Market Talk",
-   "summary": "Find insight on the bitcoin, the 2026 housing market and more in the latest Market Talks covering Financial Services.",
-   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
+   "title": "Stock Market Today: Stock Futures Point to Tech Rebound",
+   "summary": "Tesla shares on course to slip again",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-07T22:00:00+00:00",
-   "id": 1,
+   "date": "2026-12-08T09:48:43+00:00",
+   "id": 13,
    "related": [
     2,
-    4,
-    3,
+    0,
+    16,
+    17
+   ]
+  },
+  {
+   "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+   "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+   "link": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T09:06:00+00:00",
+   "id": 14,
+   "related": [
+    21,
     0
    ]
   },
   {
-   "title": "Energy & Utilities Roundup: Market Talk",
-   "summary": "Find insight on Suncor Energy, TotalEnergies, Shell and more in the latest Market Talks covering Energy and Utilities.",
-   "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+   "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
+   "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+   "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-07T21:59:00+00:00",
-   "id": 2,
+   "date": "2026-12-08T05:00:16+00:00",
+   "id": 15,
    "related": [
-    1,
-    4,
-    3,
+    25
+   ]
+  },
+  {
+   "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+   "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+   "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-08T00:38:00+00:00",
+   "id": 16,
+   "related": [
+    8,
+    13,
     0
    ]
   },
   {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Gain insight on Mullen Group’s 2027 guidance, Tesla and SpaceX ending merger talks and more in the latest Market Talks covering the auto and transport sector.",
-   "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-5eb393c0?mod=rss_markets_main",
+   "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+   "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+   "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-07T21:57:00+00:00",
-   "id": 3,
+   "date": "2026-12-08T00:00:00+00:00",
+   "id": 17,
    "related": [
-    1,
-    2,
-    4,
+    8,
+    13,
     0
    ]
   },
   {
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on Nvidia, Open Text, MDA Space and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main",
+   "title": "U.S. Stocks Fall as Flight From Tech Continues",
+   "summary": "U.S. stocks fell as the collapse of merger talks between the two main pillars of Elon Musk’s financial empire perpetuated a flight from the technology sector.",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-07T21:53:00+00:00",
-   "id": 4,
+   "date": "2026-12-07T23:01:00+00:00",
+   "id": 18,
    "related": [
-    1,
-    2,
-    3,
+    27,
+    21,
     0
    ]
   },
@@ -83,21 +248,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-07T21:51:00+00:00",
-   "id": 5,
+   "id": 19,
    "related": [
-    30,
-    37
+    33,
+    39
    ]
-  },
-  {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:45:00+00:00",
-   "id": 6,
-   "related": []
   },
   {
    "title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
@@ -106,23 +261,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T21:42:00+00:00",
-   "id": 7,
+   "id": 20,
    "related": []
-  },
-  {
-   "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-   "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-   "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:30:00+00:00",
-   "id": 8,
-   "related": [
-    39,
-    30,
-    16,
-    13
-   ]
   },
   {
    "title": "SpaceX-Tesla Merger Fails to Launch",
@@ -131,87 +271,13 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T21:28:00+00:00",
-   "id": 9,
+   "id": 21,
    "related": [
+    2,
     27,
-    22,
-    3,
-    12
+    14,
+    0
    ]
-  },
-  {
-   "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-   "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-   "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:27:00+00:00",
-   "id": 10,
-   "related": []
-  },
-  {
-   "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-   "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-   "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:24:00+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-   "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-   "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:20:00+00:00",
-   "id": 12,
-   "related": [
-    27,
-    3,
-    9,
-    22
-   ]
-  },
-  {
-   "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-   "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-   "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:18:00+00:00",
-   "id": 13,
-   "related": [
-    30,
-    8,
-    37
-   ]
-  },
-  {
-   "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-   "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:11:00+00:00",
-   "id": 14,
-   "related": [
-    27,
-    35,
-    9,
-    39
-   ]
-  },
-  {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T21:00:00+00:00",
-   "id": 15,
-   "related": []
   },
   {
    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -220,19 +286,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T20:42:19+00:00",
-   "id": 16,
-   "related": [
-    8
-   ]
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-07T20:30:00+00:00",
-   "id": 17,
+   "id": 22,
    "related": []
   },
   {
@@ -242,7 +296,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T20:14:20+00:00",
-   "id": 18,
+   "id": 23,
    "related": []
   },
   {
@@ -252,9 +306,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T18:52:37+00:00",
-   "id": 19,
+   "id": 24,
    "related": [
-    33
+    35,
+    6
    ]
   },
   {
@@ -264,8 +319,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T18:47:09+00:00",
-   "id": 20,
-   "related": []
+   "id": 25,
+   "related": [
+    15
+   ]
   },
   {
    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
@@ -273,8 +330,8 @@
    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-07T18:24:15+00:00",
-   "id": 21,
+   "date": "2026-12-07T18:24:16+00:00",
+   "id": 26,
    "related": []
   },
   {
@@ -284,12 +341,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T18:13:00+00:00",
-   "id": 22,
+   "id": 27,
    "related": [
-    9,
-    27,
-    3,
-    12
+    21,
+    18,
+    5
    ]
   },
   {
@@ -299,9 +355,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T16:04:00+00:00",
-   "id": 23,
+   "id": 28,
    "related": [
-    32
+    34
    ]
   },
   {
@@ -311,23 +367,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T15:18:30+00:00",
-   "id": 24,
+   "id": 29,
    "related": [
-    35,
-    36,
-    27
-   ]
-  },
-  {
-   "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
-   "summary": "Plus, bitcoin’s wild ride.",
-   "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-07T11:22:00+00:00",
-   "id": 25,
-   "related": [
-    30
+    37,
+    38
    ]
   },
   {
@@ -337,23 +380,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T10:30:00+00:00",
-   "id": 26,
+   "id": 30,
    "related": []
-  },
-  {
-   "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
-   "summary": "Nasdaq drops; Nvidia slumps at start of another testing week",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-07T10:08:32+00:00",
-   "id": 27,
-   "related": [
-    3,
-    9,
-    12,
-    22
-   ]
   },
   {
    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
@@ -361,9 +389,13 @@
    "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-07T10:03:01+00:00",
-   "id": 28,
-   "related": []
+   "date": "2026-12-07T10:03:02+00:00",
+   "id": 31,
+   "related": [
+    12,
+    3,
+    9
+   ]
   },
   {
    "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
@@ -372,7 +404,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T10:00:00+00:00",
-   "id": 29,
+   "id": 32,
    "related": []
   },
   {
@@ -382,23 +414,13 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T09:19:21+00:00",
-   "id": 30,
+   "id": 33,
    "related": [
-    13,
+    0,
+    39,
     8,
-    27,
-    25
+    19
    ]
-  },
-  {
-   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-   "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
-   "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-07T02:07:12+00:00",
-   "id": 31,
-   "related": []
   },
   {
    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -407,9 +429,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T00:52:54+00:00",
-   "id": 32,
+   "id": 34,
    "related": [
-    23
+    28
    ]
   },
   {
@@ -419,9 +441,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-06T15:06:45+00:00",
-   "id": 33,
+   "id": 35,
    "related": [
-    19
+    24
    ]
   },
   {
@@ -431,7 +453,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-06T14:47:28+00:00",
-   "id": 34,
+   "id": 36,
    "related": []
   },
   {
@@ -441,12 +463,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-06T10:30:00+00:00",
-   "id": 35,
+   "id": 37,
    "related": [
-    24,
-    36,
-    14,
-    9
+    29,
+    38,
+    21
    ]
   },
   {
@@ -456,10 +477,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-06T08:05:31+00:00",
-   "id": 36,
+   "id": 38,
    "related": [
-    24,
-    35
+    29,
+    37
    ]
   },
   {
@@ -469,11 +490,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-05T23:49:32+00:00",
-   "id": 37,
+   "id": 39,
    "related": [
-    13,
-    30,
-    5
+    33,
+    19
    ]
   },
   {
@@ -483,21 +503,8 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-05T16:58:33+00:00",
-   "id": 38,
+   "id": 40,
    "related": []
-  },
-  {
-   "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
-   "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
-   "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-05T02:00:00+00:00",
-   "id": 39,
-   "related": [
-    8,
-    14
-   ]
   }
  ]
 }
