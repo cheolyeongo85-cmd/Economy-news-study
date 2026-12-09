@@ -1,48 +1,489 @@
 {
- "updated": "2026-12-09T12:23:48.662768+00:00",
+ "updated": "2026-12-09T23:00:17.343043+00:00",
  "items": [
   {
-   "title": "Melrose Considering $11.44 Billion Takeover Proposal From Advent",
-   "summary": "Shares in the aerospace and defense business rose 22% after it received a takeover proposal from a consortium led by private-equity group Advent.",
-   "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T12:20:00+00:00",
-   "id": 0,
-   "related": []
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-09T12:15:00+00:00",
+   "date": "2026-12-09T22:52:00+00:00",
+   "id": 0,
+   "related": [
+    39,
+    51,
+    49,
+    38
+   ]
+  },
+  {
+   "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+   "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
+   "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:45:00+00:00",
    "id": 1,
+   "related": [
+    35,
+    21,
+    44,
+    36
+   ]
+  },
+  {
+   "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+   "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:38:00+00:00",
+   "id": 2,
+   "related": [
+    13,
+    21
+   ]
+  },
+  {
+   "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
+   "summary": "The WSJ Dollar Index declined, and was down two of the past three trading days.",
+   "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:38:00+00:00",
+   "id": 3,
+   "related": [
+    35,
+    9
+   ]
+  },
+  {
+   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:33:00+00:00",
+   "id": 4,
    "related": []
   },
   {
-   "title": "Energy & Utilities Roundup: Market Talk",
-   "summary": "Find insight on Santos, Amplitude Energy, Petronas and more in the latest Market Talks covering Energy and Utilities.",
-   "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
+   "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+   "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
+   "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-09T12:05:00+00:00",
-   "id": 2,
+   "date": "2026-12-09T22:33:00+00:00",
+   "id": 5,
    "related": [
+    14,
+    20,
+    36,
+    1
+   ]
+  },
+  {
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:31:06+00:00",
+   "id": 6,
+   "related": [
+    37,
+    14,
+    24,
+    11
+   ]
+  },
+  {
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:27:00+00:00",
+   "id": 7,
+   "related": [
+    11,
+    14,
+    53,
+    28
+   ]
+  },
+  {
+   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+   "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:27:00+00:00",
+   "id": 8,
+   "related": []
+  },
+  {
+   "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+   "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+   "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:27:00+00:00",
+   "id": 9,
+   "related": [
+    26,
+    36,
     3
    ]
   },
   {
-   "title": "Health Care Roundup: Market Talk",
-   "summary": "Find insight on Ipsen, Royal Philips, Siemens Healthineers and more in the latest Market Talks covering Health Care.",
-   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-62a79198?mod=rss_markets_main",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:24:00+00:00",
+   "id": 10,
+   "related": [
+    20
+   ]
+  },
+  {
+   "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "summary": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:23:08+00:00",
+   "id": 11,
+   "related": [
+    22,
+    37,
+    7,
+    14
+   ]
+  },
+  {
+   "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+   "summary": "",
+   "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:22:08+00:00",
+   "id": 12,
+   "related": [
+    30,
+    47,
+    13,
+    37
+   ]
+  },
+  {
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:10:57+00:00",
+   "id": 13,
+   "related": [
+    28,
+    12,
+    11,
+    14
+   ]
+  },
+  {
+   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:10:00+00:00",
+   "id": 14,
+   "related": [
+    7,
+    11,
+    13,
+    20
+   ]
+  },
+  {
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-09T11:55:00+00:00",
-   "id": 3,
+   "date": "2026-12-09T22:04:00+00:00",
+   "id": 15,
    "related": [
+    16
+   ]
+  },
+  {
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on Apollo’s leadership reshuffle, Bitcoin ETFs and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:04:00+00:00",
+   "id": 16,
+   "related": [
+    15,
+    32
+   ]
+  },
+  {
+   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T21:55:00+00:00",
+   "id": 17,
+   "related": [
+    18,
+    36,
+    26,
+    25
+   ]
+  },
+  {
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-09T21:48:00+00:00",
+   "id": 18,
+   "related": [
+    17,
+    28
+   ]
+  },
+  {
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-09T21:38:45+00:00",
+   "id": 19,
+   "related": [
+    37
+   ]
+  },
+  {
+   "title": "Fed Hikes Rates",
+   "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
+   "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T21:20:00+00:00",
+   "id": 20,
+   "related": [
+    14,
+    10,
+    5,
+    36
+   ]
+  },
+  {
+   "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+   "summary": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T20:37:20+00:00",
+   "id": 21,
+   "related": [
+    1,
+    37,
+    11,
     2
+   ]
+  },
+  {
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+   "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:35:28+00:00",
+   "id": 22,
+   "related": [
+    29,
+    11,
+    27,
+    30
+   ]
+  },
+  {
+   "title": "Here is what changed in the new Fed statement",
+   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:17:00+00:00",
+   "id": 23,
+   "related": [
+    29,
+    28,
+    13,
+    12
+   ]
+  },
+  {
+   "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+   "summary": "",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:09:07+00:00",
+   "id": 24,
+   "related": [
+    47,
+    13,
+    6,
+    26
+   ]
+  },
+  {
+   "title": "Reading the Fed’s Projections Like a Pro.",
+   "summary": "",
+   "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:08:18+00:00",
+   "id": 25,
+   "related": [
+    29,
+    17
+   ]
+  },
+  {
+   "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+   "summary": "",
+   "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:07:49+00:00",
+   "id": 26,
+   "related": [
+    36,
+    9,
+    47,
+    32
+   ]
+  },
+  {
+   "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+   "summary": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T19:05:35+00:00",
+   "id": 27,
+   "related": [
+    22,
+    11,
+    30,
+    47
+   ]
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve",
+   "tier": "공식기관",
+   "date": "2026-12-09T19:00:00+00:00",
+   "id": 28,
+   "related": [
+    29,
+    23,
+    13,
+    11
+   ]
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve",
+   "tier": "공식기관",
+   "date": "2026-12-09T19:00:00+00:00",
+   "id": 29,
+   "related": [
+    28,
+    23,
+    22,
+    25
+   ]
+  },
+  {
+   "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
+   "summary": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
+   "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T18:32:24+00:00",
+   "id": 30,
+   "related": [
+    12,
+    53,
+    22,
+    37
+   ]
+  },
+  {
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-09T17:41:15+00:00",
+   "id": 31,
+   "related": [
+    53,
+    44,
+    37,
+    30
+   ]
+  },
+  {
+   "title": "Apollo Elevates John Zito in CEO Succession Plan",
+   "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
+   "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T16:54:00+00:00",
+   "id": 32,
+   "related": [
+    26,
+    16
+   ]
+  },
+  {
+   "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+   "summary": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+   "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-09T14:59:41+00:00",
+   "id": 33,
+   "related": []
+  },
+  {
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-09T14:35:28+00:00",
+   "id": 34,
+   "related": [
+    12
    ]
   },
   {
@@ -52,185 +493,27 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T11:28:00+00:00",
-   "id": 4,
+   "id": 35,
    "related": [
-    30,
-    24
-   ]
-  },
-  {
-   "title": "Sterling Torn Between Fed, BOE Rate-Hike Bets",
-   "summary": "Sterling was stronger against the dollar. Ebury said it remained stuck around $1.30 as both the Fed and the BOE were expected to raise interest rates this month.",
-   "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:25:00+00:00",
-   "id": 5,
-   "related": [
-    13,
-    33,
-    19,
-    12
-   ]
-  },
-  {
-   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "summary": "The famed investor says postquantum fears may not be so great for cybersecurity stocks either.",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:24:00+00:00",
-   "id": 6,
-   "related": [
-    38
-   ]
-  },
-  {
-   "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-   "summary": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-   "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:21:13+00:00",
-   "id": 7,
-   "related": []
-  },
-  {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:15:00+00:00",
-   "id": 8,
-   "related": []
-  },
-  {
-   "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
-   "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:08:00+00:00",
-   "id": 9,
-   "related": [
+    1,
+    44,
+    3,
     20
    ]
   },
   {
-   "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-   "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
-   "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:00:00+00:00",
-   "id": 10,
-   "related": [
-    22
-   ]
-  },
-  {
-   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T10:15:00+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
-   "summary": "Quarter-point rate hike widely expected; focus will be on 2027 expectations",
+   "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike",
+   "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
    "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T10:11:52+00:00",
-   "id": 12,
+   "id": 36,
    "related": [
-    23,
-    13,
-    5,
-    33
-   ]
-  },
-  {
-   "title": "What to Watch at the Federal Reserve’s December Meeting",
-   "summary": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
-   "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-09T10:03:53+00:00",
-   "id": 13,
-   "related": [
-    39,
-    5,
-    19,
-    12
-   ]
-  },
-  {
-   "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
-   "summary": "Kristen Wiig has bid farewell to her picturesque Pasadena, Calif., retreat for $4.675 million, less than a year after snapping it up.",
-   "link": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T10:00:00+00:00",
-   "id": 14,
-   "related": []
-  },
-  {
-   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
-   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T09:19:00+00:00",
-   "id": 15,
-   "related": [
-    18,
-    13,
-    39,
-    33
-   ]
-  },
-  {
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T08:47:35+00:00",
-   "id": 16,
-   "related": []
-  },
-  {
-   "title": "How to stop money anxiety from ruining your holidays",
-   "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T04:08:00+00:00",
-   "id": 17,
-   "related": [
-    23,
-    43,
-    12
-   ]
-  },
-  {
-   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-   "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
-   "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-09T03:57:22+00:00",
-   "id": 18,
-   "related": [
-    15,
-    13,
-    39,
-    19
+    26,
+    53,
+    17,
+    44
    ]
   },
   {
@@ -240,25 +523,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-09T03:15:59+00:00",
-   "id": 19,
+   "id": 37,
    "related": [
-    39,
-    13,
-    5,
-    12
-   ]
-  },
-  {
-   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T02:30:00+00:00",
-   "id": 20,
-   "related": [
-    5,
-    9
+    11,
+    53,
+    12,
+    6
    ]
   },
   {
@@ -268,12 +538,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-09T02:19:47+00:00",
-   "id": 21,
+   "id": 38,
    "related": [
-    42,
-    22,
-    37,
-    41
+    55,
+    0,
+    39,
+    51
    ]
   },
   {
@@ -283,48 +553,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T01:00:00+00:00",
-   "id": 22,
+   "id": 39,
    "related": [
-    37,
-    10,
-    21
+    0,
+    51,
+    38
    ]
-  },
-  {
-   "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
-   "summary": "Within months, many of the hottest AI-related stocks have lost nearly half their value.",
-   "link": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T00:00:00+00:00",
-   "id": 23,
-   "related": [
-    17,
-    12,
-    43
-   ]
-  },
-  {
-   "title": "Markets Waver As Fed Decision Looms",
-   "summary": "Plus, SpaceX rebounds and AutoZone hits a speed bump",
-   "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-08T21:37:00+00:00",
-   "id": 24,
-   "related": [
-    4
-   ]
-  },
-  {
-   "title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
-   "summary": "American Healthcare Systems’ owner and CEO Michael Sarian has faced lawsuits alleging financial improprieties.",
-   "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-08T20:58:00+00:00",
-   "id": 25,
-   "related": []
   },
   {
    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -333,9 +567,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-08T17:01:51+00:00",
-   "id": 26,
+   "id": 40,
    "related": [
-    27
+    41
    ]
   },
   {
@@ -345,10 +579,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-08T16:48:19+00:00",
-   "id": 27,
+   "id": 41,
    "related": [
-    41,
-    26
+    40
    ]
   },
   {
@@ -358,8 +591,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-08T16:05:05+00:00",
-   "id": 28,
-   "related": []
+   "id": 42,
+   "related": [
+    12
+   ]
   },
   {
    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
@@ -368,7 +603,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-08T16:03:50+00:00",
-   "id": 29,
+   "id": 43,
    "related": []
   },
   {
@@ -378,11 +613,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-08T14:32:57+00:00",
-   "id": 30,
+   "id": 44,
    "related": [
-    4,
-    39,
-    12
+    31,
+    35,
+    36,
+    1
    ]
   },
   {
@@ -392,7 +628,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-08T10:30:00+00:00",
-   "id": 31,
+   "id": 45,
    "related": []
   },
   {
@@ -402,9 +638,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-08T05:00:16+00:00",
-   "id": 32,
+   "id": 46,
    "related": [
-    34
+    48
    ]
   },
   {
@@ -414,12 +650,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T20:42:19+00:00",
-   "id": 33,
+   "id": 47,
    "related": [
-    5,
-    13,
     12,
-    15
+    24,
+    13,
+    26
    ]
   },
   {
@@ -429,9 +665,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T18:47:10+00:00",
-   "id": 34,
+   "id": 48,
    "related": [
-    32
+    46
    ]
   },
   {
@@ -441,8 +677,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T18:13:00+00:00",
-   "id": 35,
-   "related": []
+   "id": 49,
+   "related": [
+    0
+   ]
   },
   {
    "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
@@ -451,9 +689,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T16:04:00+00:00",
-   "id": 36,
+   "id": 50,
    "related": [
-    42
+    55
    ]
   },
   {
@@ -463,10 +701,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T15:18:30+00:00",
-   "id": 37,
+   "id": 51,
    "related": [
-    22,
-    21
+    0,
+    39,
+    38
    ]
   },
   {
@@ -476,10 +715,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T10:30:00+00:00",
-   "id": 38,
-   "related": [
-    6
-   ]
+   "id": 52,
+   "related": []
   },
   {
    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
@@ -488,12 +725,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-07T10:03:02+00:00",
-   "id": 39,
+   "id": 53,
    "related": [
-    13,
-    19,
     30,
-    18
+    37,
+    11,
+    31
    ]
   },
   {
@@ -503,21 +740,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T10:00:00+00:00",
-   "id": 40,
+   "id": 54,
    "related": []
-  },
-  {
-   "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-   "summary": "The New York Stock Exchange and the Nasdaq have enabled investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
-   "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-07T09:19:21+00:00",
-   "id": 41,
-   "related": [
-    27,
-    21
-   ]
   },
   {
    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -526,34 +750,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T00:52:54+00:00",
-   "id": 42,
+   "id": 55,
    "related": [
-    21,
-    36
+    38,
+    50
    ]
-  },
-  {
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-06T15:06:45+00:00",
-   "id": 43,
-   "related": [
-    23,
-    17
-   ]
-  },
-  {
-   "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-   "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
-   "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-06T14:47:28+00:00",
-   "id": 44,
-   "related": []
   }
  ]
 }
