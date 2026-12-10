@@ -1,47 +1,337 @@
 {
- "updated": "2026-12-09T23:00:17.343043+00:00",
+ "updated": "2026-12-10T12:25:58.510867+00:00",
  "items": [
   {
-   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Spotify, Adobe, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-09T22:52:00+00:00",
+   "date": "2026-12-10T12:11:00+00:00",
    "id": 0,
    "related": [
-    39,
-    51,
-    49,
-    38
+    6,
+    4,
+    1,
+    17
    ]
   },
   {
-   "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
-   "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
-   "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on Munich Re, Commerzbank, Nib Holdings and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-09T22:45:00+00:00",
+   "date": "2026-12-10T12:07:00+00:00",
    "id": 1,
    "related": [
-    35,
-    21,
-    44,
+    6,
+    4,
+    0
+   ]
+  },
+  {
+   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+   "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T12:01:00+00:00",
+   "id": 2,
+   "related": [
+    25,
+    30,
+    41,
+    23
+   ]
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-10T12:00:01+00:00",
+   "id": 3,
+   "related": []
+  },
+  {
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "summary": "Find insight on BP, National Grid, Drax and more in the latest Market Talks covering Energy and Utilities.",
+   "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T11:55:00+00:00",
+   "id": 4,
+   "related": [
+    6,
+    1,
+    0
+   ]
+  },
+  {
+   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+   "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T11:50:00+00:00",
+   "id": 5,
+   "related": [
+    16
+   ]
+  },
+  {
+   "title": "Basic Materials Roundup: Market Talk",
+   "summary": "Find insight on Rio Tinto, Genesis Minerals and more in the latest Market Talks covering Basic Materials.",
+   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T11:46:00+00:00",
+   "id": 6,
+   "related": [
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "title": "’Tis the Season to Scoop Up Losing Stocks",
+   "summary": "Plus, Nvidia’s buzzer beater",
+   "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T11:32:00+00:00",
+   "id": 7,
+   "related": [
+    8
+   ]
+  },
+  {
+   "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+   "summary": "Plus, Nvidia cuts Jensen Huang’s pay to $1, and JetBlue hits financial turbulence.",
+   "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T11:01:00+00:00",
+   "id": 8,
+   "related": [
+    47,
+    7,
+    46
+   ]
+  },
+  {
+   "title": "Do High Interest Rates Actually Bring Down Prices?",
+   "summary": "The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:43:20+00:00",
+   "id": 9,
+   "related": [
+    39,
+    23,
+    33,
+    25
+   ]
+  },
+  {
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:42:00+00:00",
+   "id": 10,
+   "related": [
+    41
+   ]
+  },
+  {
+   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+   "summary": "Plays on the nuclear fuel have fallen with tech stocks, even as long-term demand remains robust.",
+   "link": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:30:00+00:00",
+   "id": 11,
+   "related": []
+  },
+  {
+   "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:16:00+00:00",
+   "id": 12,
+   "related": [
+    14
+   ]
+  },
+  {
+   "title": "Tools to Measure the Economy Are Getting an Upgrade",
+   "summary": "Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:04:24+00:00",
+   "id": 13,
+   "related": [
+    54,
+    16
+   ]
+  },
+  {
+   "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+   "summary": "A historic piece of New York’s Upper East Side is up for grabs for the first time in 30 years as the grand townhouse that once belonged to legendary jewelry Pierre Cartier has hit the market for $65 million.",
+   "link": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:03:00+00:00",
+   "id": 14,
+   "related": [
+    12,
+    20
+   ]
+  },
+  {
+   "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T10:02:00+00:00",
+   "id": 15,
+   "related": [
+    17,
+    37,
+    16,
     36
    ]
   },
   {
-   "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-   "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
-   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "title": "Stock Market Today: Stock Futures Fall After Data-Center Firm Flags Financing Holdup",
+   "summary": "Data likely to show November inflation cooled, but annual rate still seen high at 3.7%",
+   "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T09:58:08+00:00",
+   "id": 16,
+   "related": [
+    37,
+    32,
+    15,
+    25
+   ]
+  },
+  {
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-09T22:38:00+00:00",
-   "id": 2,
+   "date": "2026-12-10T09:28:00+00:00",
+   "id": 17,
    "related": [
-    13,
-    21
+    15,
+    0
+   ]
+  },
+  {
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T07:24:51+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T02:00:00+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
+   "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-10T02:00:00+00:00",
+   "id": 20,
+   "related": [
+    44,
+    14
+   ]
+  },
+  {
+   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T01:45:00+00:00",
+   "id": 21,
+   "related": []
+  },
+  {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-10T01:05:00+00:00",
+   "id": 22,
+   "related": [
+    15
+   ]
+  },
+  {
+   "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "summary": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-10T00:44:30+00:00",
+   "id": 23,
+   "related": [
+    25,
+    33,
+    45,
+    30
+   ]
+  },
+  {
+   "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+   "summary": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
+   "link": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-10T00:19:27+00:00",
+   "id": 24,
+   "related": []
+  },
+  {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-09T22:59:12+00:00",
+   "id": 25,
+   "related": [
+    2,
+    23,
+    33,
+    37
    ]
   },
   {
@@ -51,20 +341,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T22:38:00+00:00",
-   "id": 3,
-   "related": [
-    35,
-    9
-   ]
-  },
-  {
-   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:33:00+00:00",
-   "id": 4,
+   "id": 26,
    "related": []
   },
   {
@@ -74,12 +351,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T22:33:00+00:00",
-   "id": 5,
+   "id": 27,
    "related": [
-    14,
-    20,
-    36,
-    1
+    15,
+    28,
+    35
    ]
   },
   {
@@ -89,78 +365,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-09T22:31:06+00:00",
-   "id": 6,
+   "id": 28,
    "related": [
-    37,
-    14,
-    24,
-    11
-   ]
-  },
-  {
-   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:27:00+00:00",
-   "id": 7,
-   "related": [
-    11,
-    14,
-    53,
-    28
-   ]
-  },
-  {
-   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-   "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
-   "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:27:00+00:00",
-   "id": 8,
-   "related": []
-  },
-  {
-   "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
-   "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
-   "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:27:00+00:00",
-   "id": 9,
-   "related": [
-    26,
-    36,
-    3
-   ]
-  },
-  {
-   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:24:00+00:00",
-   "id": 10,
-   "related": [
-    20
-   ]
-  },
-  {
-   "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-   "summary": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
-   "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:23:08+00:00",
-   "id": 11,
-   "related": [
-    22,
-    37,
-    7,
-    14
+    45,
+    35,
+    23,
+    55
    ]
   },
   {
@@ -170,12 +380,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T22:22:08+00:00",
-   "id": 12,
+   "id": 29,
    "related": [
+    41,
+    55,
     30,
-    47,
-    13,
-    37
+    45
    ]
   },
   {
@@ -185,80 +395,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-09T22:10:57+00:00",
-   "id": 13,
+   "id": 30,
    "related": [
-    28,
-    12,
-    11,
-    14
-   ]
-  },
-  {
-   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:10:00+00:00",
-   "id": 14,
-   "related": [
-    7,
-    11,
-    13,
-    20
-   ]
-  },
-  {
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:04:00+00:00",
-   "id": 15,
-   "related": [
-    16
-   ]
-  },
-  {
-   "title": "Financial Services Roundup: Market Talk",
-   "summary": "Find insight on Apollo’s leadership reshuffle, Bitcoin ETFs and more in the latest Market Talks covering Financial Services.",
-   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:04:00+00:00",
-   "id": 16,
-   "related": [
-    15,
-    32
-   ]
-  },
-  {
-   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T21:55:00+00:00",
-   "id": 17,
-   "related": [
-    18,
-    36,
-    26,
-    25
-   ]
-  },
-  {
-   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-   "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
-   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-09T21:48:00+00:00",
-   "id": 18,
-   "related": [
-    17,
-    28
+    2,
+    25,
+    39,
+    29
    ]
   },
   {
@@ -268,24 +410,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-09T21:38:45+00:00",
-   "id": 19,
+   "id": 31,
    "related": [
-    37
-   ]
-  },
-  {
-   "title": "Fed Hikes Rates",
-   "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
-   "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T21:20:00+00:00",
-   "id": 20,
-   "related": [
-    14,
-    10,
-    5,
-    36
+    45,
+    16
    ]
   },
   {
@@ -295,12 +423,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T20:37:20+00:00",
-   "id": 21,
+   "id": 32,
    "related": [
-    1,
-    37,
-    11,
-    2
+    9,
+    45,
+    23,
+    16
    ]
   },
   {
@@ -309,13 +437,13 @@
    "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-09T19:35:28+00:00",
-   "id": 22,
+   "date": "2026-12-09T19:35:29+00:00",
+   "id": 33,
    "related": [
-    29,
-    11,
-    27,
-    30
+    40,
+    25,
+    23,
+    38
    ]
   },
   {
@@ -325,12 +453,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-09T19:17:00+00:00",
-   "id": 23,
+   "id": 34,
    "related": [
-    29,
-    28,
-    13,
-    12
+    40,
+    39,
+    30,
+    29
    ]
   },
   {
@@ -340,12 +468,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T19:09:07+00:00",
-   "id": 24,
+   "id": 35,
    "related": [
-    47,
-    13,
-    6,
-    26
+    55,
+    30,
+    28,
+    25
    ]
   },
   {
@@ -355,10 +483,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T19:08:18+00:00",
-   "id": 25,
+   "id": 36,
    "related": [
-    29,
-    17
+    40,
+    9,
+    15
    ]
   },
   {
@@ -368,12 +497,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T19:07:49+00:00",
-   "id": 26,
+   "id": 37,
    "related": [
-    36,
-    9,
-    47,
-    32
+    25,
+    16,
+    55,
+    15
    ]
   },
   {
@@ -383,12 +512,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T19:05:35+00:00",
-   "id": 27,
+   "id": 38,
    "related": [
-    22,
-    11,
-    30,
-    47
+    33,
+    25,
+    9,
+    23
    ]
   },
   {
@@ -398,12 +527,12 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-09T19:00:00+00:00",
-   "id": 28,
+   "id": 39,
    "related": [
-    29,
-    23,
-    13,
-    11
+    40,
+    34,
+    30,
+    9
    ]
   },
   {
@@ -413,12 +542,12 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-09T19:00:00+00:00",
-   "id": 29,
+   "id": 40,
    "related": [
-    28,
-    23,
-    22,
-    25
+    39,
+    34,
+    33,
+    36
    ]
   },
   {
@@ -428,12 +557,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-09T18:32:24+00:00",
-   "id": 30,
+   "id": 41,
    "related": [
-    12,
-    53,
-    22,
-    37
+    29,
+    2,
+    33,
+    45
    ]
   },
   {
@@ -443,25 +572,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-09T17:41:15+00:00",
-   "id": 31,
+   "id": 42,
    "related": [
-    53,
-    44,
-    37,
-    30
-   ]
-  },
-  {
-   "title": "Apollo Elevates John Zito in CEO Succession Plan",
-   "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
-   "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T16:54:00+00:00",
-   "id": 32,
-   "related": [
-    26,
-    16
+    52,
+    25,
+    45,
+    2
    ]
   },
   {
@@ -470,8 +586,8 @@
    "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-09T14:59:41+00:00",
-   "id": 33,
+   "date": "2026-12-09T14:59:42+00:00",
+   "id": 43,
    "related": []
   },
   {
@@ -481,39 +597,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-09T14:35:28+00:00",
-   "id": 34,
+   "id": 44,
    "related": [
-    12
-   ]
-  },
-  {
-   "title": "This Successful Index Is Due for Another Run",
-   "summary": "Plus, get set for a halfhearted Fed hike",
-   "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T11:28:00+00:00",
-   "id": 35,
-   "related": [
-    1,
-    44,
-    3,
-    20
-   ]
-  },
-  {
-   "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike",
-   "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
-   "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-09T10:11:52+00:00",
-   "id": 36,
-   "related": [
-    26,
-    53,
-    17,
-    44
+    20,
+    29
    ]
   },
   {
@@ -523,12 +610,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-09T03:15:59+00:00",
-   "id": 37,
+   "id": 45,
    "related": [
-    11,
-    53,
-    12,
-    6
+    23,
+    29,
+    28,
+    41
    ]
   },
   {
@@ -538,12 +625,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-09T02:19:47+00:00",
-   "id": 38,
+   "id": 46,
    "related": [
-    55,
-    0,
-    39,
-    51
+    8,
+    47
    ]
   },
   {
@@ -553,11 +638,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-09T01:00:00+00:00",
-   "id": 39,
+   "id": 47,
    "related": [
-    0,
-    51,
-    38
+    8,
+    46
    ]
   },
   {
@@ -567,9 +651,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-08T17:01:51+00:00",
-   "id": 40,
+   "id": 48,
    "related": [
-    41
+    49
    ]
   },
   {
@@ -579,9 +663,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-08T16:48:19+00:00",
-   "id": 41,
+   "id": 49,
    "related": [
-    40
+    48
    ]
   },
   {
@@ -591,9 +675,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-08T16:05:05+00:00",
-   "id": 42,
+   "id": 50,
    "related": [
-    12
+    25,
+    29,
+    2
    ]
   },
   {
@@ -603,7 +689,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-08T16:03:50+00:00",
-   "id": 43,
+   "id": 51,
    "related": []
   },
   {
@@ -613,12 +699,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-08T14:32:57+00:00",
-   "id": 44,
+   "id": 52,
    "related": [
-    31,
-    35,
-    36,
-    1
+    42,
+    25,
+    2,
+    30
    ]
   },
   {
@@ -628,8 +714,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-08T10:30:00+00:00",
-   "id": 45,
-   "related": []
+   "id": 53,
+   "related": [
+    16
+   ]
   },
   {
    "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
@@ -638,9 +726,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-08T05:00:16+00:00",
-   "id": 46,
+   "id": 54,
    "related": [
-    48
+    13
    ]
   },
   {
@@ -650,24 +738,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-07T20:42:19+00:00",
-   "id": 47,
+   "id": 55,
    "related": [
-    12,
-    24,
-    13,
-    26
-   ]
-  },
-  {
-   "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
-   "summary": "As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.",
-   "link": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-07T18:47:10+00:00",
-   "id": 48,
-   "related": [
-    46
+    29,
+    35,
+    25,
+    2
    ]
   },
   {
@@ -677,10 +753,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T18:13:00+00:00",
-   "id": 49,
-   "related": [
-    0
-   ]
+   "id": 56,
+   "related": []
   },
   {
    "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
@@ -689,72 +763,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-07T16:04:00+00:00",
-   "id": 50,
-   "related": [
-    55
-   ]
-  },
-  {
-   "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-   "summary": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
-   "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-07T15:18:30+00:00",
-   "id": 51,
-   "related": [
-    0,
-    39,
-    38
-   ]
-  },
-  {
-   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-   "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
-   "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-07T10:30:00+00:00",
-   "id": 52,
+   "id": 57,
    "related": []
-  },
-  {
-   "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-   "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
-   "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-07T10:03:02+00:00",
-   "id": 53,
-   "related": [
-    30,
-    37,
-    11,
-    31
-   ]
-  },
-  {
-   "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
-   "summary": "The London-based lender said that mobile banking services are running in the majority of its markets, including Singapore and Hong Kong.",
-   "link": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-07T10:00:00+00:00",
-   "id": 54,
-   "related": []
-  },
-  {
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-07T00:52:54+00:00",
-   "id": 55,
-   "related": [
-    38,
-    50
-   ]
   }
  ]
 }
