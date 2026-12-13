@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-12T22:54:43.433221+00:00",
+ "updated": "2026-12-13T11:57:28.803411+00:00",
  "items": [
+  {
+   "title": "One Company Has Cracked the Code to Selling Luxury Online",
+   "summary": "Online bargains for luxury goods are getting harder to find while this retailer is keeping things high-end.",
+   "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-13T10:30:00+00:00",
+   "id": 0,
+   "related": []
+  },
+  {
+   "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+   "summary": "There are good reasons for the Fed to stay calm when tech stocks plunge.",
+   "link": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-13T10:30:00+00:00",
+   "id": 1,
+   "related": [
+    39,
+    21
+   ]
+  },
+  {
+   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+   "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-13T08:20:03+00:00",
+   "id": 2,
+   "related": [
+    5
+   ]
+  },
+  {
+   "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+   "summary": "His company is facing a mammoth debt payment in May and rival groups of bondholders are gearing up for a battle.",
+   "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-13T02:00:00+00:00",
+   "id": 3,
+   "related": []
+  },
+  {
+   "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+   "summary": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
+   "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-13T01:00:00+00:00",
+   "id": 4,
+   "related": [
+    5,
+    21,
+    30
+   ]
+  },
+  {
+   "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+   "summary": "As the artificial-intelligence trade unravels, investors are piling into old-economy stalwarts.",
+   "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-13T00:00:00+00:00",
+   "id": 5,
+   "related": [
+    21,
+    4,
+    25,
+    30
+   ]
+  },
+  {
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-12T23:00:00+00:00",
+   "id": 6,
+   "related": [
+    46,
+    13
+   ]
+  },
   {
    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
@@ -8,7 +95,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T22:45:00+00:00",
-   "id": 0,
+   "id": 7,
    "related": []
   },
   {
@@ -18,10 +105,8 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T22:30:00+00:00",
-   "id": 1,
-   "related": [
-    34
-   ]
+   "id": 8,
+   "related": []
   },
   {
    "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
@@ -30,9 +115,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-12T20:09:35+00:00",
-   "id": 2,
+   "id": 9,
    "related": [
-    50
+    52
    ]
   },
   {
@@ -42,10 +127,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T19:50:00+00:00",
-   "id": 3,
+   "id": 10,
    "related": [
-    24,
-    40
+    30,
+    42
    ]
   },
   {
@@ -55,9 +140,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T19:16:00+00:00",
-   "id": 4,
+   "id": 11,
    "related": [
-    8
+    15
    ]
   },
   {
@@ -67,11 +152,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T18:41:00+00:00",
-   "id": 5,
+   "id": 12,
    "related": [
-    42,
-    14,
-    34
+    44,
+    20
    ]
   },
   {
@@ -81,8 +165,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T18:28:00+00:00",
-   "id": 6,
-   "related": []
+   "id": 13,
+   "related": [
+    6
+   ]
   },
   {
    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -91,10 +177,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-12T18:00:01+00:00",
-   "id": 7,
+   "id": 14,
    "related": [
-    53,
-    30
+    35,
+    5
    ]
   },
   {
@@ -104,9 +190,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T17:57:00+00:00",
-   "id": 8,
+   "id": 15,
    "related": [
-    4
+    11
    ]
   },
   {
@@ -116,7 +202,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T17:45:00+00:00",
-   "id": 9,
+   "id": 16,
    "related": []
   },
   {
@@ -126,23 +212,8 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-12T17:27:00+00:00",
-   "id": 10,
+   "id": 17,
    "related": []
-  },
-  {
-   "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-   "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-   "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-12T17:00:00+00:00",
-   "id": 11,
-   "related": [
-    24,
-    15,
-    12,
-    36
-   ]
   },
   {
    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -151,11 +222,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-12T16:00:01+00:00",
-   "id": 12,
+   "id": 18,
    "related": [
-    38,
-    36,
-    11
+    40,
+    38
    ]
   },
   {
@@ -165,10 +235,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-12T10:01:38+00:00",
-   "id": 13,
+   "id": 19,
    "related": [
-    37,
-    26
+    39,
+    32
    ]
   },
   {
@@ -178,9 +248,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-12T10:01:04+00:00",
-   "id": 14,
+   "id": 20,
    "related": [
-    5
+    12
    ]
   },
   {
@@ -190,12 +260,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T22:13:00+00:00",
-   "id": 15,
+   "id": 21,
    "related": [
-    24,
-    36,
-    11,
-    19
+    5,
+    30,
+    4,
+    38
    ]
   },
   {
@@ -205,7 +275,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T22:04:00+00:00",
-   "id": 16,
+   "id": 22,
    "related": []
   },
   {
@@ -215,10 +285,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T21:53:00+00:00",
-   "id": 17,
+   "id": 23,
    "related": [
-    18,
-    29
+    24,
+    34
    ]
   },
   {
@@ -228,10 +298,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T21:53:00+00:00",
-   "id": 18,
+   "id": 24,
    "related": [
-    29,
-    17
+    34,
+    23
    ]
   },
   {
@@ -241,12 +311,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T21:40:00+00:00",
-   "id": 19,
+   "id": 25,
    "related": [
-    21,
-    51,
-    42,
-    15
+    27,
+    5,
+    44,
+    21
    ]
   },
   {
@@ -256,9 +326,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T21:37:04+00:00",
-   "id": 20,
+   "id": 26,
    "related": [
-    26
+    32
    ]
   },
   {
@@ -268,11 +338,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T21:37:00+00:00",
-   "id": 21,
+   "id": 27,
    "related": [
-    19,
-    42,
-    34
+    25,
+    44
    ]
   },
   {
@@ -282,9 +351,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T21:17:50+00:00",
-   "id": 22,
+   "id": 28,
    "related": [
-    42
+    44
    ]
   },
   {
@@ -294,9 +363,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-11T20:37:45+00:00",
-   "id": 23,
+   "id": 29,
    "related": [
-    36
+    38
    ]
   },
   {
@@ -306,12 +375,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-11T19:52:02+00:00",
-   "id": 24,
+   "id": 30,
    "related": [
-    3,
-    15,
-    11,
-    39
+    10,
+    21,
+    5,
+    41
    ]
   },
   {
@@ -321,7 +390,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T18:38:08+00:00",
-   "id": 25,
+   "id": 31,
    "related": []
   },
   {
@@ -331,11 +400,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T18:29:48+00:00",
-   "id": 26,
+   "id": 32,
    "related": [
-    20,
-    13,
-    37
+    26,
+    19,
+    39
    ]
   },
   {
@@ -345,20 +414,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T18:14:15+00:00",
-   "id": 27,
+   "id": 33,
    "related": [
-    49
+    51
    ]
-  },
-  {
-   "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
-   "summary": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
-   "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-11T18:12:00+00:00",
-   "id": 28,
-   "related": []
   },
   {
    "title": "Health Care Roundup: Market Talk",
@@ -367,10 +426,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T17:29:00+00:00",
-   "id": 29,
+   "id": 34,
    "related": [
-    18,
-    17
+    24,
+    23
    ]
   },
   {
@@ -380,21 +439,10 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-11T16:00:00+00:00",
-   "id": 30,
+   "id": 35,
    "related": [
-    7,
-    53
+    14
    ]
-  },
-  {
-   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-   "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-11T15:53:44+00:00",
-   "id": 31,
-   "related": []
   },
   {
    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
@@ -403,33 +451,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T14:32:03+00:00",
-   "id": 32,
+   "id": 36,
    "related": []
-  },
-  {
-   "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
-   "summary": "Investment scams often rely on the trust salespeople build up with their neighbors.",
-   "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-11T14:00:00+00:00",
-   "id": 33,
-   "related": []
-  },
-  {
-   "title": "The CEO Is a Total Dork. That’s Good.",
-   "summary": "Plus, investors had nowhere to hide",
-   "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-11T11:35:00+00:00",
-   "id": 34,
-   "related": [
-    21,
-    1,
-    19,
-    5
-   ]
   },
   {
    "title": "What Past CEO Scandals Say About Nvidia’s Future",
@@ -438,7 +461,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T10:30:00+00:00",
-   "id": 35,
+   "id": 37,
    "related": []
   },
   {
@@ -448,12 +471,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-11T10:06:26+00:00",
-   "id": 36,
+   "id": 38,
    "related": [
-    53,
-    51,
-    38,
-    15
+    40,
+    21,
+    29,
+    18
    ]
   },
   {
@@ -463,10 +486,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T10:04:24+00:00",
-   "id": 37,
+   "id": 39,
    "related": [
-    13,
-    26
+    1,
+    19,
+    32
    ]
   },
   {
@@ -476,10 +500,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-11T10:01:40+00:00",
-   "id": 38,
+   "id": 40,
    "related": [
-    12,
-    36
+    18,
+    38
    ]
   },
   {
@@ -489,9 +513,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-11T01:35:49+00:00",
-   "id": 39,
+   "id": 41,
    "related": [
-    24
+    5,
+    30
    ]
   },
   {
@@ -501,11 +526,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-10T22:57:36+00:00",
-   "id": 40,
+   "id": 42,
    "related": [
-    50,
-    42,
-    3
+    52,
+    44,
+    10
    ]
   },
   {
@@ -515,7 +540,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-10T22:39:27+00:00",
-   "id": 41,
+   "id": 43,
    "related": []
   },
   {
@@ -525,12 +550,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-10T22:11:47+00:00",
-   "id": 42,
+   "id": 44,
    "related": [
-    21,
-    19,
-    5,
-    40
+    27,
+    25,
+    12,
+    42
    ]
   },
   {
@@ -540,7 +565,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-10T21:12:47+00:00",
-   "id": 43,
+   "id": 45,
    "related": []
   },
   {
@@ -550,9 +575,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-10T19:51:51+00:00",
-   "id": 44,
+   "id": 46,
    "related": [
-    50
+    6,
+    52
    ]
   },
   {
@@ -562,9 +588,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-10T17:44:48+00:00",
-   "id": 45,
+   "id": 47,
    "related": [
-    47
+    49
    ]
   },
   {
@@ -574,7 +600,7 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-10T16:51:27+00:00",
-   "id": 46,
+   "id": 48,
    "related": []
   },
   {
@@ -584,9 +610,9 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-10T16:45:00+00:00",
-   "id": 47,
+   "id": 49,
    "related": [
-    45
+    47
    ]
   },
   {
@@ -596,7 +622,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-10T15:29:00+00:00",
-   "id": 48,
+   "id": 50,
    "related": []
   },
   {
@@ -606,10 +632,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-10T15:04:52+00:00",
-   "id": 49,
+   "id": 51,
    "related": [
-    53,
-    27
+    33
    ]
   },
   {
@@ -619,49 +644,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-10T12:52:50+00:00",
-   "id": 50,
-   "related": [
-    40,
-    44,
-    2
-   ]
-  },
-  {
-   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
-   "summary": "Plays on the nuclear fuel have fallen with tech stocks, even as long-term demand remains robust.",
-   "link": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-10T10:30:00+00:00",
-   "id": 51,
-   "related": [
-    36,
-    19
-   ]
-  },
-  {
-   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
-   "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-10T02:00:00+00:00",
    "id": 52,
-   "related": []
-  },
-  {
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-09T22:59:12+00:00",
-   "id": 53,
    "related": [
-    49,
-    36,
-    7,
-    30
+    42,
+    46,
+    9
    ]
   }
  ]
