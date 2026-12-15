@@ -1,118 +1,349 @@
 {
- "updated": "2026-12-14T23:09:57.016460+00:00",
+ "updated": "2026-12-15T12:15:56.590409+00:00",
  "items": [
   {
-   "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-   "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
-   "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "summary": "Find insight on Stellantis, MDA Space, Maserati and more in the latest Market Talks covering Auto and Transport.",
+   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T12:05:00+00:00",
+   "id": 0,
+   "related": [
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "summary": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.",
+   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-14T22:12:00+00:00",
-   "id": 0,
-   "related": []
+   "date": "2026-12-15T12:02:00+00:00",
+   "id": 1,
+   "related": [
+    39,
+    11,
+    32,
+    21
+   ]
   },
   {
    "title": "Health Care Roundup: Market Talk",
-   "summary": "Find insight on Bausch Health, Novo Nordisk, AstraZeneca and more in the latest Market Talks covering Health Care.",
-   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f9a25083?mod=rss_markets_main",
+   "summary": "Find insight on AstraZeneca, Novo Nordisk, Sunway Healthcare and more in the latest Market Talks covering Health Care.",
+   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T22:03:00+00:00",
-   "id": 1,
-   "related": [
-    2,
-    4,
-    5
-   ]
-  },
-  {
-   "title": "Financial Services Roundup: Market Talk",
-   "summary": "Find insight on Zurich Insurance, Hannover Re, Aegon and more in the latest Market Talks covering Financial Services.",
-   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-756f5a85?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T22:01:00+00:00",
+   "date": "2026-12-15T12:01:00+00:00",
    "id": 2,
    "related": [
-    1,
+    0,
     4,
     5
    ]
   },
   {
-   "title": "Why this stock-market correction still hasn’t hit bottom",
-   "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
-   "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+   "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-14T21:59:00+00:00",
+   "date": "2026-12-15T11:53:00+00:00",
    "id": 3,
    "related": [
-    29
+    43,
+    16,
+    6,
+    5
    ]
   },
   {
    "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on Oracle, Anthropic, Enghouse Systems and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main",
+   "summary": "Find insight on DeepSeek, Oracle, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T21:56:00+00:00",
+   "date": "2026-12-15T11:43:00+00:00",
    "id": 4,
    "related": [
+    0,
     2,
-    1,
-    9,
-    29
+    5,
+    16
    ]
   },
   {
-   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-   "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
-   "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on Banco Santander, Bank of Japan, National Australia Bank and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T21:52:00+00:00",
+   "date": "2026-12-15T11:38:00+00:00",
    "id": 5,
    "related": [
-    29,
+    0,
+    4,
     2,
+    3
+   ]
+  },
+  {
+   "title": "Stock Volatility Forces a Rethink on Retirement Portfolios",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/investing/stock-volatility-forces-a-rethink-on-retirement-portfolios-23fd2489?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T11:30:00+00:00",
+   "id": 6,
+   "related": [
+    25,
+    20,
+    3,
+    43
+   ]
+  },
+  {
+   "title": "More Americans Are Raiding 401(k) Piggy Banks",
+   "summary": "Plus, Oracle brings glad tidings",
+   "link": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T11:29:00+00:00",
+   "id": 7,
+   "related": [
+    27
+   ]
+  },
+  {
+   "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+   "summary": "Tesla’s stock saw a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the continent.",
+   "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T11:17:00+00:00",
+   "id": 8,
+   "related": [
+    28
+   ]
+  },
+  {
+   "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+   "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+   "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T11:03:14+00:00",
+   "id": 9,
+   "related": [
+    10
+   ]
+  },
+  {
+   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "summary": "The final tally of his estate reads much like his investment decisions.",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T10:30:00+00:00",
+   "id": 10,
+   "related": [
+    20,
+    9
+   ]
+  },
+  {
+   "title": "Risky Loans to Software Companies Are Getting Battered",
+   "summary": "Write-downs on IT company debt hit a six-year high as AI tools proliferate.",
+   "link": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T10:30:00+00:00",
+   "id": 11,
+   "related": [
+    39,
     1
    ]
   },
   {
-   "title": "What to Know About the U.S. Blockade of Cuba",
-   "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis, and is pressing Cuba’s leaders to go into exile.",
-   "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-   "source": "NYT Business",
+   "title": "Oracle Sits on an AI Knife-Edge",
+   "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+   "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T21:46:30+00:00",
-   "id": 6,
-   "related": [
-    22,
-    17
-   ]
-  },
-  {
-   "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-   "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
-   "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:39:00+00:00",
-   "id": 7,
+   "date": "2026-12-15T10:30:00+00:00",
+   "id": 12,
    "related": []
   },
   {
-   "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-   "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
-   "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+   "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
+   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-14T21:30:00+00:00",
-   "id": 8,
+   "date": "2026-12-15T10:16:00+00:00",
+   "id": 13,
    "related": [
-    24
+    35,
+    32
+   ]
+  },
+  {
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "summary": "“My career was in finance, so I am savvier than many about money.”",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T10:15:00+00:00",
+   "id": 14,
+   "related": []
+  },
+  {
+   "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+   "summary": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+   "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T10:00:52+00:00",
+   "id": 15,
+   "related": []
+  },
+  {
+   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
+   "summary": "Results reassured on AI compute demand from Big Tech",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T09:54:37+00:00",
+   "id": 16,
+   "related": [
+    4,
+    17,
+    26,
+    3
+   ]
+  },
+  {
+   "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+   "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T09:34:00+00:00",
+   "id": 17,
+   "related": [
+    16,
+    39
+   ]
+  },
+  {
+   "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+   "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+   "link": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T08:51:00+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "What to Expect From Trump and Xi’s Next Meeting",
+   "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+   "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T08:13:14+00:00",
+   "id": 19,
+   "related": [
+    28
+   ]
+  },
+  {
+   "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+   "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T03:32:34+00:00",
+   "id": 20,
+   "related": [
+    10,
+    6
+   ]
+  },
+  {
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T03:30:00+00:00",
+   "id": 21,
+   "related": [
+    28,
+    37,
+    40,
+    1
+   ]
+  },
+  {
+   "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+   "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
+   "link": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T02:31:28+00:00",
+   "id": 22,
+   "related": [
+    26,
+    16,
+    5
+   ]
+  },
+  {
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T02:15:00+00:00",
+   "id": 23,
+   "related": []
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T01:15:00+00:00",
+   "id": 24,
+   "related": []
+  },
+  {
+   "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+   "summary": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares.",
+   "link": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T00:30:00+00:00",
+   "id": 25,
+   "related": [
+    6
+   ]
+  },
+  {
+   "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+   "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T00:06:26+00:00",
+   "id": 26,
+   "related": [
+    22,
+    16
    ]
   },
   {
@@ -122,93 +353,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T21:29:00+00:00",
-   "id": 9,
+   "id": 27,
    "related": [
-    25,
     4,
-    13
+    7
    ]
-  },
-  {
-   "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-   "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
-   "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:25:00+00:00",
-   "id": 10,
-   "related": [
-    27,
-    11
-   ]
-  },
-  {
-   "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-   "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
-   "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:23:00+00:00",
-   "id": 11,
-   "related": [
-    34,
-    27,
-    10
-   ]
-  },
-  {
-   "title": "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
-   "summary": "Some of the biggest individual gifts will be given to his wife and children as well as select Berkshire colleagues.",
-   "link": "https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:23:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-   "summary": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.",
-   "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:13:00+00:00",
-   "id": 13,
-   "related": [
-    9
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-   "summary": "Treasury yields edged down as persistent inflation raised concerns among investors about the growth impact of anticipated further Federal Reserve interest-rate hikes.",
-   "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:02:00+00:00",
-   "id": 14,
-   "related": [
-    22
-   ]
-  },
-  {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:01:00+00:00",
-   "id": 15,
-   "related": []
-  },
-  {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-14T20:30:00+00:00",
-   "id": 16,
-   "related": []
   },
   {
    "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
@@ -217,11 +366,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-14T19:18:48+00:00",
-   "id": 17,
+   "id": 28,
    "related": [
-    34,
-    6,
-    21
+    21,
+    19,
+    8
    ]
   },
   {
@@ -231,7 +380,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T18:42:00+00:00",
-   "id": 18,
+   "id": 29,
    "related": []
   },
   {
@@ -241,8 +390,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-14T17:38:50+00:00",
-   "id": 19,
-   "related": []
+   "id": 30,
+   "related": [
+    34,
+    35
+   ]
   },
   {
    "title": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
@@ -251,44 +403,59 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T15:49:00+00:00",
-   "id": 20,
+   "id": 31,
    "related": []
   },
   {
-   "title": "What to Expect From Trump and Xi’s Next Meeting",
-   "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
-   "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
-   "source": "NYT Business",
+   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "source": "CNBC Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T13:29:57+00:00",
-   "id": 21,
+   "date": "2026-12-14T14:35:08+00:00",
+   "id": 32,
    "related": [
-    17
+    1,
+    13
    ]
   },
   {
-   "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
-   "summary": "Antares has raised nearly $1 billion this year in an effort to deliver reactors to the U.S. military beginning in 2028.",
-   "link": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "source": "CNBC Markets",
    "tier": "주요언론",
-   "date": "2026-12-14T12:00:00+00:00",
-   "id": 22,
+   "date": "2026-12-14T14:31:33+00:00",
+   "id": 33,
    "related": [
-    6,
-    14
+    37
    ]
   },
   {
-   "title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
-   "summary": "Hapag-Lloyd hopes the new terms will ease the Israeli government’s national-security concerns and pave the way for it to agree to the deal.",
-   "link": "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "source": "CNBC Economy",
    "tier": "주요언론",
-   "date": "2026-12-14T11:41:00+00:00",
-   "id": 23,
+   "date": "2026-12-14T14:21:00+00:00",
+   "id": 34,
    "related": [
-    34
+    35,
+    30
+   ]
+  },
+  {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-14T13:08:20+00:00",
+   "id": 35,
+   "related": [
+    34,
+    13,
+    30
    ]
   },
   {
@@ -298,33 +465,21 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-14T11:40:20+00:00",
-   "id": 24,
-   "related": [
-    8
-   ]
-  },
-  {
-   "title": "Your Hot Growth Stocks Are Officially in the Bargain Bin",
-   "summary": "Plus, the AI boom’s weakest link",
-   "link": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T11:31:00+00:00",
-   "id": 25,
-   "related": [
-    9,
-    32
-   ]
-  },
-  {
-   "title": "A Market Downturn Could Change the Math for New Retirees",
-   "summary": "Plus, a bungled attack signals a new phase in Iran’s covert war, and the G-20 pumps up the new epicenter for wealth and power.",
-   "link": "https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T10:53:00+00:00",
-   "id": 26,
+   "id": 36,
    "related": []
+  },
+  {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-14T11:07:32+00:00",
+   "id": 37,
+   "related": [
+    33,
+    21
+   ]
   },
   {
    "title": "2027 Will Be the Year of the Chip-Backed Bond",
@@ -333,47 +488,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T10:30:00+00:00",
-   "id": 27,
-   "related": [
-    10,
-    11
-   ]
-  },
-  {
-   "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-   "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-   "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-14T10:01:39+00:00",
-   "id": 28,
+   "id": 38,
    "related": []
-  },
-  {
-   "title": "Stock Market Today: Stocks Drop to Start the Week",
-   "summary": "Dow falls nearly 500 points; Oracle stock moves higher afterhours",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T09:54:23+00:00",
-   "id": 29,
-   "related": [
-    4,
-    3,
-    5
-   ]
-  },
-  {
-   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-13T17:56:47+00:00",
-   "id": 30,
-   "related": [
-    34
-   ]
   },
   {
    "title": "One Company Has Cracked the Code to Selling Luxury Online",
@@ -382,8 +498,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-13T10:30:00+00:00",
-   "id": 31,
-   "related": []
+   "id": 39,
+   "related": [
+    11,
+    1,
+    17
+   ]
   },
   {
    "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
@@ -392,9 +512,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-13T08:20:04+00:00",
-   "id": 32,
+   "id": 40,
    "related": [
-    25
+    21
    ]
   },
   {
@@ -404,33 +524,32 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-12T20:09:35+00:00",
-   "id": 33,
+   "id": 41,
    "related": []
   },
   {
-   "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-   "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-   "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-   "source": "NYT Business",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "source": "CNBC Markets",
    "tier": "주요언론",
-   "date": "2026-12-12T10:01:38+00:00",
-   "id": 34,
+   "date": "2026-12-12T18:00:01+00:00",
+   "id": 42,
+   "related": []
+  },
+  {
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-12T16:00:01+00:00",
+   "id": 43,
    "related": [
-    11,
-    17,
-    23,
-    30
+    3,
+    16,
+    6
    ]
-  },
-  {
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-   "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-12T10:01:04+00:00",
-   "id": 35,
-   "related": []
   }
  ]
 }
