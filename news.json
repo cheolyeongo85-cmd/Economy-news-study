@@ -1,107 +1,344 @@
 {
- "updated": "2026-12-15T12:15:56.590409+00:00",
+ "updated": "2026-12-15T23:04:30.076400+00:00",
  "items": [
   {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Find insight on Stellantis, MDA Space, Maserati and more in the latest Market Talks covering Auto and Transport.",
-   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Warren Buffett’s will: Radical transparency or TMI?",
+   "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-15T12:05:00+00:00",
+   "date": "2026-12-15T22:48:00+00:00",
    "id": 0,
    "related": [
-    4,
-    2,
-    5
+    22,
+    34
    ]
   },
   {
-   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "summary": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.",
-   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+   "summary": "Plus, Trump is considering Bill Pulte for U.N. ambassador, and the secret to cheaper business-class flights.",
+   "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-15T12:02:00+00:00",
+   "date": "2026-12-15T22:35:00+00:00",
    "id": 1,
    "related": [
-    39,
-    11,
-    32,
-    21
+    10,
+    8
+   ]
+  },
+  {
+   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T22:30:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T22:20:00+00:00",
+   "id": 3,
+   "related": [
+    30
    ]
   },
   {
    "title": "Health Care Roundup: Market Talk",
-   "summary": "Find insight on AstraZeneca, Novo Nordisk, Sunway Healthcare and more in the latest Market Talks covering Health Care.",
+   "summary": "Find insight on AstraZeneca, Novartis and more in the latest Market Talks covering Health Care.",
    "link": "https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-15T12:01:00+00:00",
-   "id": 2,
-   "related": [
-    0,
-    4,
-    5
-   ]
-  },
-  {
-   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
-   "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
-   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T11:53:00+00:00",
-   "id": 3,
-   "related": [
-    43,
-    16,
-    6,
-    5
-   ]
-  },
-  {
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on DeepSeek, Oracle, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-15T11:43:00+00:00",
+   "date": "2026-12-15T22:03:00+00:00",
    "id": 4,
    "related": [
-    0,
-    2,
+    7,
     5,
-    16
+    6
    ]
   },
   {
    "title": "Financial Services Roundup: Market Talk",
-   "summary": "Find insight on Banco Santander, Bank of Japan, National Australia Bank and more in the latest Market Talks covering Financial Services.",
+   "summary": "Find insight on Pinnacle Investment Management, bitcoin and more in the latest Market Talks covering Financial Services.",
    "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-15T11:38:00+00:00",
+   "date": "2026-12-15T22:02:00+00:00",
    "id": 5,
    "related": [
-    0,
+    7,
     4,
-    2,
-    3
+    6
    ]
   },
   {
-   "title": "Stock Volatility Forces a Rethink on Retirement Portfolios",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/stock-volatility-forces-a-rethink-on-retirement-portfolios-23fd2489?mod=rss_markets_main",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Oracle, Cloudflare, Nokia and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-15T11:30:00+00:00",
+   "date": "2026-12-15T22:02:00+00:00",
    "id": 6,
    "related": [
-    25,
-    20,
-    3,
-    43
+    7,
+    4,
+    5,
+    10
+   ]
+  },
+  {
+   "title": "Auto & Transport Roundup: Market Talk",
+   "summary": "Find insight on MDA Space, Stellantis and more in the latest Market Talks covering Auto and Transport.",
+   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T22:02:00+00:00",
+   "id": 7,
+   "related": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+   "summary": "Stocks settled lower as investors closed the year out with anxiety around artificial-intelligence and inflation.",
+   "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:47:00+00:00",
+   "id": 8,
+   "related": [
+    10,
+    32,
+    1,
+    20
+   ]
+  },
+  {
+   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+   "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+   "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:44:00+00:00",
+   "id": 9,
+   "related": []
+  },
+  {
+   "title": "Dow Drifts Into Red Amid Inflation Fears",
+   "summary": "Plus, Oracle’s surge fails to lift tech stocks.",
+   "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:27:00+00:00",
+   "id": 10,
+   "related": [
+    8,
+    1,
+    32,
+    27
+   ]
+  },
+  {
+   "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+   "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:24:00+00:00",
+   "id": 11,
+   "related": [
+    6,
+    33,
+    38,
+    23
+   ]
+  },
+  {
+   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:08:00+00:00",
+   "id": 12,
+   "related": [
+    26,
+    29,
+    47,
+    8
+   ]
+  },
+  {
+   "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+   "summary": "The Galleri test just received approval from the Food and Drug Administration.",
+   "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:07:00+00:00",
+   "id": 13,
+   "related": []
+  },
+  {
+   "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+   "summary": "“The bottom line is we are in a downtrend,” says Interactive Brokers’ Steve Sosnick.",
+   "link": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T21:04:00+00:00",
+   "id": 14,
+   "related": [
+    22,
+    32
+   ]
+  },
+  {
+   "title": "What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.",
+   "summary": "“I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”",
+   "link": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T20:40:00+00:00",
+   "id": 15,
+   "related": []
+  },
+  {
+   "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+   "summary": "Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured.",
+   "link": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-15T20:37:00+00:00",
+   "id": 16,
+   "related": []
+  },
+  {
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T20:34:26+00:00",
+   "id": 17,
+   "related": [
+    42,
+    45,
+    8
+   ]
+  },
+  {
+   "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+   "summary": "Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.",
+   "link": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T20:28:00+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+   "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
+   "link": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T20:13:01+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+   "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T19:25:23+00:00",
+   "id": 20,
+   "related": [
+    37,
+    8,
+    12
+   ]
+  },
+  {
+   "title": "The economy isn't doing Main Street many favors",
+   "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-15T17:00:32+00:00",
+   "id": 21,
+   "related": []
+  },
+  {
+   "title": "The Wild Bets Feeding the Stock-Market Frenzy",
+   "summary": "Plus, remembering Warren Buffett, and a Ponzi schemer goes to prison",
+   "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-15T16:00:00+00:00",
+   "id": 22,
+   "related": [
+    34,
+    0,
+    14,
+    32
+   ]
+  },
+  {
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-15T15:45:12+00:00",
+   "id": 23,
+   "related": [
+    32,
+    11,
+    45
+   ]
+  },
+  {
+   "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+   "summary": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+   "link": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T15:44:03+00:00",
+   "id": 24,
+   "related": []
+  },
+  {
+   "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+   "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+   "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T13:59:20+00:00",
+   "id": 25,
+   "related": []
+  },
+  {
+   "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+   "summary": "The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.",
+   "link": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-15T13:05:17+00:00",
+   "id": 26,
+   "related": [
+    12,
+    10,
+    6,
+    32
    ]
   },
   {
@@ -111,21 +348,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-15T11:29:00+00:00",
-   "id": 7,
+   "id": 27,
    "related": [
-    27
-   ]
-  },
-  {
-   "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
-   "summary": "Tesla’s stock saw a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the continent.",
-   "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T11:17:00+00:00",
-   "id": 8,
-   "related": [
-    28
+    10
    ]
   },
   {
@@ -135,23 +360,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T11:03:14+00:00",
-   "id": 9,
-   "related": [
-    10
-   ]
-  },
-  {
-   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "summary": "The final tally of his estate reads much like his investment decisions.",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T10:30:00+00:00",
-   "id": 10,
-   "related": [
-    20,
-    9
-   ]
+   "id": 28,
+   "related": []
   },
   {
    "title": "Risky Loans to Software Companies Are Getting Battered",
@@ -160,10 +370,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-15T10:30:00+00:00",
-   "id": 11,
+   "id": 29,
    "related": [
-    39,
-    1
+    47,
+    12
    ]
   },
   {
@@ -173,31 +383,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-15T10:30:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-   "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
-   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T10:16:00+00:00",
-   "id": 13,
+   "id": 30,
    "related": [
-    35,
-    32
+    3
    ]
-  },
-  {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
-   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T10:15:00+00:00",
-   "id": 14,
-   "related": []
   },
   {
    "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
@@ -206,46 +395,23 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T10:00:52+00:00",
-   "id": 15,
+   "id": 31,
    "related": []
   },
   {
-   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
-   "summary": "Results reassured on AI compute demand from Big Tech",
+   "title": "Stock Market Today: Dow Drifts Into Red for Year; Oracle Shares Rally",
+   "summary": "Wholesale price pressures ease, but investors worry inflation's still too hot for the Fed's liking",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-15T09:54:37+00:00",
-   "id": 16,
+   "id": 32,
    "related": [
-    4,
-    17,
-    26,
-    3
+    10,
+    8,
+    23,
+    46
    ]
-  },
-  {
-   "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-   "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T09:34:00+00:00",
-   "id": 17,
-   "related": [
-    16,
-    39
-   ]
-  },
-  {
-   "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-   "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
-   "link": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T08:51:00+00:00",
-   "id": 18,
-   "related": []
   },
   {
    "title": "What to Expect From Trump and Xi’s Next Meeting",
@@ -254,9 +420,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T08:13:14+00:00",
-   "id": 19,
+   "id": 33,
    "related": [
-    28
+    11,
+    38
    ]
   },
   {
@@ -266,10 +433,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T03:32:34+00:00",
-   "id": 20,
+   "id": 34,
    "related": [
-    10,
-    6
+    22,
+    0
    ]
   },
   {
@@ -279,12 +446,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T03:30:00+00:00",
-   "id": 21,
+   "id": 35,
    "related": [
-    28,
-    37,
-    40,
-    1
+    38,
+    12,
+    45
    ]
   },
   {
@@ -294,43 +460,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T02:31:28+00:00",
-   "id": 22,
+   "id": 36,
    "related": [
-    26,
-    16,
-    5
-   ]
-  },
-  {
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T02:15:00+00:00",
-   "id": 23,
-   "related": []
-  },
-  {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-15T01:15:00+00:00",
-   "id": 24,
-   "related": []
-  },
-  {
-   "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
-   "summary": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares.",
-   "link": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-15T00:30:00+00:00",
-   "id": 25,
-   "related": [
-    6
+    37
    ]
   },
   {
@@ -340,23 +472,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T00:06:26+00:00",
-   "id": 26,
+   "id": 37,
    "related": [
-    22,
-    16
-   ]
-  },
-  {
-   "title": "Tech Leads Stocks Lower",
-   "summary": "Plus, world leaders gather and Anthropic rises.",
-   "link": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T21:29:00+00:00",
-   "id": 27,
-   "related": [
-    4,
-    7
+    36,
+    20
    ]
   },
   {
@@ -366,11 +485,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-14T19:18:48+00:00",
-   "id": 28,
+   "id": 38,
    "related": [
-    21,
-    19,
-    8
+    35,
+    33,
+    11
    ]
   },
   {
@@ -380,7 +499,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T18:42:00+00:00",
-   "id": 29,
+   "id": 39,
    "related": []
   },
   {
@@ -390,21 +509,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-14T17:38:50+00:00",
-   "id": 30,
+   "id": 40,
    "related": [
-    34,
-    35
+    43,
+    44
    ]
-  },
-  {
-   "title": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
-   "summary": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains.",
-   "link": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T15:49:00+00:00",
-   "id": 31,
-   "related": []
   },
   {
    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
@@ -413,10 +522,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-14T14:35:08+00:00",
-   "id": 32,
+   "id": 41,
    "related": [
-    1,
-    13
+    12
    ]
   },
   {
@@ -426,9 +534,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-14T14:31:33+00:00",
-   "id": 33,
+   "id": 42,
    "related": [
-    37
+    17,
+    45
    ]
   },
   {
@@ -438,10 +547,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-14T14:21:00+00:00",
-   "id": 34,
+   "id": 43,
    "related": [
-    35,
-    30
+    44,
+    40
    ]
   },
   {
@@ -451,22 +560,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-14T13:08:20+00:00",
-   "id": 35,
+   "id": 44,
    "related": [
-    34,
-    13,
-    30
+    43,
+    40
    ]
-  },
-  {
-   "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-   "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-   "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-14T11:40:20+00:00",
-   "id": 36,
-   "related": []
   },
   {
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -475,10 +573,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-14T11:07:32+00:00",
-   "id": 37,
+   "id": 45,
    "related": [
-    33,
-    21
+    17,
+    42,
+    35,
+    23
    ]
   },
   {
@@ -488,8 +588,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T10:30:00+00:00",
-   "id": 38,
-   "related": []
+   "id": 46,
+   "related": [
+    32
+   ]
   },
   {
    "title": "One Company Has Cracked the Code to Selling Luxury Online",
@@ -498,57 +600,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-13T10:30:00+00:00",
-   "id": 39,
+   "id": 47,
    "related": [
-    11,
-    1,
-    17
-   ]
-  },
-  {
-   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-   "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-13T08:20:04+00:00",
-   "id": 40,
-   "related": [
-    21
-   ]
-  },
-  {
-   "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-   "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-   "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-12T20:09:35+00:00",
-   "id": 41,
-   "related": []
-  },
-  {
-   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-12T18:00:01+00:00",
-   "id": 42,
-   "related": []
-  },
-  {
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-12T16:00:01+00:00",
-   "id": 43,
-   "related": [
-    3,
-    16,
-    6
+    29,
+    12
    ]
   }
  ]
