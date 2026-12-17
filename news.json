@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-16T22:26:33.007997+00:00",
+ "updated": "2026-12-17T11:25:22.598718+00:00",
  "items": [
+  {
+   "title": "We’re Watching the Wrong Stock Market Target",
+   "summary": "Plus, can Micron keep it going?",
+   "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T11:16:00+00:00",
+   "id": 0,
+   "related": [
+    33,
+    9,
+    2,
+    8
+   ]
+  },
+  {
+   "title": "The Perils of Pressuring the Fed",
+   "summary": "Plus, America’s falling birthrate, Epstein in the boardroom, and how higher energy costs raise non-energy prices.",
+   "link": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:59:00+00:00",
+   "id": 1,
+   "related": [
+    44
+   ]
+  },
+  {
+   "title": "The Search for Value in the Stock Market Has Become Really Weird",
+   "summary": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
+   "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:30:00+00:00",
+   "id": 2,
+   "related": [
+    8,
+    29,
+    0,
+    9
+   ]
+  },
+  {
+   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+   "summary": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
+   "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:30:00+00:00",
+   "id": 3,
+   "related": [
+    44
+   ]
+  },
+  {
+   "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+   "summary": "“My wife thinks I would be foolish to give him the money.”",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:15:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+   "summary": "Dealmaking surged to $5.61 trillion in 2026—its second-highest level on record—as a wave of AI and technology megadeals helped offset a decline in the number of transactions.",
+   "link": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:05:00+00:00",
+   "id": 5,
+   "related": [
+    15,
+    2
+   ]
+  },
+  {
+   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:04:18+00:00",
+   "id": 6,
+   "related": []
+  },
+  {
+   "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
+   "summary": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.",
+   "link": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-17T10:02:20+00:00",
+   "id": 7,
+   "related": [
+    21,
+    39
+   ]
+  },
+  {
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-17T09:51:00+00:00",
+   "id": 8,
+   "related": [
+    2,
+    0,
+    9,
+    31
+   ]
+  },
+  {
+   "title": "Stock Market Today: Nasdaq Futures Jump on Tech Optimism",
+   "summary": "Dow, S&P 500 and Nasdaq-100 futures rise after a flurry of chip deals restore some optimism in the tech sector",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T09:48:10+00:00",
+   "id": 9,
+   "related": [
+    0,
+    37,
+    52,
+    2
+   ]
+  },
+  {
+   "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+   "summary": "U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens.",
+   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T09:46:00+00:00",
+   "id": 10,
+   "related": [
+    11,
+    21
+   ]
+  },
+  {
+   "title": "Gold Rebounds But Remains Below $3,700 an Ounce",
+   "summary": "Gold prices rose after hitting a two-week low in the previous session, when a strong dollar and rising Treasury yields weighed on prices.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T09:16:00+00:00",
+   "id": 11,
+   "related": [
+    10,
+    44
+   ]
+  },
+  {
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-17T08:56:23+00:00",
+   "id": 12,
+   "related": [
+    38
+   ]
+  },
+  {
+   "title": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
+   "summary": "The U.S district court in New York ruled that the money—along with accrued interest—must be moved to a U.S. settlement fund to pay judgment creditors.",
+   "link": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T08:35:00+00:00",
+   "id": 13,
+   "related": []
+  },
+  {
+   "title": "Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down",
+   "summary": "The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.",
+   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-17T08:30:19+00:00",
+   "id": 14,
+   "related": [
+    28
+   ]
+  },
+  {
+   "title": "Iran War Pushed Global Coal Use to a Record High",
+   "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-17T06:00:06+00:00",
+   "id": 15,
+   "related": [
+    5
+   ]
+  },
+  {
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-17T05:07:40+00:00",
+   "id": 16,
+   "related": [
+    42,
+    43,
+    52
+   ]
+  },
+  {
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-17T03:52:12+00:00",
+   "id": 17,
+   "related": [
+    38
+   ]
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-17T01:30:00+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-17T01:16:00+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-17T01:15:00+00:00",
+   "id": 20,
+   "related": []
+  },
+  {
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-17T00:01:01+00:00",
+   "id": 21,
+   "related": [
+    39,
+    7,
+    27,
+    55
+   ]
+  },
+  {
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-16T23:48:39+00:00",
+   "id": 22,
+   "related": [
+    24,
+    31,
+    54
+   ]
+  },
+  {
+   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-16T23:27:00+00:00",
+   "id": 23,
+   "related": [
+    28
+   ]
+  },
+  {
+   "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+   "summary": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
+   "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-16T22:49:00+00:00",
+   "id": 24,
+   "related": [
+    22,
+    31
+   ]
+  },
+  {
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-16T22:48:00+00:00",
+   "id": 25,
+   "related": []
+  },
+  {
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-16T22:46:00+00:00",
+   "id": 26,
+   "related": []
+  },
+  {
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-16T22:44:02+00:00",
+   "id": 27,
+   "related": [
+    21
+   ]
+  },
   {
    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
    "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
@@ -8,37 +352,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-16T22:11:21+00:00",
-   "id": 0,
+   "id": 28,
    "related": [
-    37,
-    38
-   ]
-  },
-  {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Find insight on Volkswagen, Forvia Hella, TKMS and more in the latest Market Talks covering Auto and Transport.",
-   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-944ad1e6?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:58:00+00:00",
-   "id": 1,
-   "related": [
-    4,
-    2
-   ]
-  },
-  {
-   "title": "Basic Materials Roundup: Market Talk",
-   "summary": "Find insight on gold futures, First Majestic Silver’s planned acquisition of Endeavour Silver and more in the latest Market Talks covering Basic Materials.",
-   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:56:00+00:00",
-   "id": 2,
-   "related": [
-    4,
-    1,
-    45
+    23,
+    14,
+    46
    ]
   },
   {
@@ -48,33 +366,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-16T21:54:00+00:00",
-   "id": 3,
-   "related": []
-  },
-  {
-   "title": "Financial Services Roundup: Market Talk",
-   "summary": "Find insight on bitcoin, Lloyds Banking Group and more in the latest Market Talks covering Financial Services.",
-   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:52:00+00:00",
-   "id": 4,
+   "id": 29,
    "related": [
-    1,
-    2
-   ]
-  },
-  {
-   "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-   "summary": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
-   "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:50:00+00:00",
-   "id": 5,
-   "related": [
-    16,
-    7
+    2,
+    21
    ]
   },
   {
@@ -84,12 +379,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-16T21:41:00+00:00",
-   "id": 6,
+   "id": 30,
    "related": [
-    33,
-    19,
-    29,
-    37
+    42,
+    38
    ]
   },
   {
@@ -99,12 +392,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-16T21:27:10+00:00",
-   "id": 7,
+   "id": 31,
    "related": [
-    5,
-    48,
-    16,
-    21
+    24,
+    22,
+    35,
+    8
    ]
   },
   {
@@ -114,30 +407,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-16T21:19:07+00:00",
-   "id": 8,
+   "id": 32,
    "related": []
-  },
-  {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:15:00+00:00",
-   "id": 9,
-   "related": []
-  },
-  {
-   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-   "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-   "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:13:00+00:00",
-   "id": 10,
-   "related": [
-    28
-   ]
   },
   {
    "title": "Tech Stocks Bounce Back",
@@ -146,31 +417,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-16T21:13:00+00:00",
-   "id": 11,
+   "id": 33,
    "related": [
-    28,
-    36
+    0,
+    45
    ]
-  },
-  {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T21:00:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T20:46:00+00:00",
-   "id": 13,
-   "related": []
   },
   {
    "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
@@ -179,82 +430,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-16T20:46:00+00:00",
-   "id": 14,
+   "id": 34,
    "related": []
-  },
-  {
-   "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
-   "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
-   "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T20:23:00+00:00",
-   "id": 15,
-   "related": []
-  },
-  {
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T20:13:36+00:00",
-   "id": 16,
-   "related": [
-    5,
-    7,
-    49
-   ]
-  },
-  {
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T19:37:50+00:00",
-   "id": 17,
-   "related": []
-  },
-  {
-   "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
-   "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-   "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T19:12:00+00:00",
-   "id": 18,
-   "related": [
-    19
-   ]
-  },
-  {
-   "title": "Here’s how to get your spark back at work",
-   "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
-   "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T19:04:00+00:00",
-   "id": 19,
-   "related": [
-    18,
-    6,
-    36
-   ]
-  },
-  {
-   "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-   "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
-   "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-16T18:49:00+00:00",
-   "id": 20,
-   "related": [
-    54,
-    28,
-    45
-   ]
   },
   {
    "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
@@ -263,35 +440,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-16T18:43:00+00:00",
-   "id": 21,
+   "id": 35,
    "related": [
-    25,
-    23,
-    7
-   ]
-  },
-  {
-   "title": "The Dollar Is On an AI-Fueled Bull Run",
-   "summary": "The U.S. currency is at its highest level in almost two years. Call it the ‘”chipdollar.”",
-   "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T17:55:00+00:00",
-   "id": 22,
-   "related": []
-  },
-  {
-   "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-   "summary": "U.S. prosecutors and the SEC have been investigating whether Walter and his businesses committed fraud by concealing connections while borrowing billions from insurers he controls.",
-   "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T17:08:00+00:00",
-   "id": 23,
-   "related": [
-    25,
-    21,
-    32
+    31
    ]
   },
   {
@@ -301,30 +452,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-16T14:15:31+00:00",
-   "id": 24,
-   "related": []
-  },
-  {
-   "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
-   "summary": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
-   "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T11:46:00+00:00",
-   "id": 25,
-   "related": [
-    21,
-    23
-   ]
-  },
-  {
-   "title": "JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/jd-vance-backs-companies-giving-workers-ownership-stakes-to-build-wealth-1e9589a6?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T11:31:00+00:00",
-   "id": 26,
+   "id": 36,
    "related": []
   },
   {
@@ -334,22 +462,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-16T10:30:00+00:00",
-   "id": 27,
-   "related": []
-  },
-  {
-   "title": "Stock Market Today: Stocks Bounce Back After Two-Day Decline",
-   "summary": "Tech-heavy Nasdaq reverses recent losses, jumps 1.5%",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T09:58:07+00:00",
-   "id": 28,
+   "id": 37,
    "related": [
-    11,
-    20,
-    36,
-    10
+    9
    ]
   },
   {
@@ -359,9 +474,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-16T01:30:39+00:00",
-   "id": 29,
+   "id": 38,
    "related": [
-    6
+    17,
+    30,
+    2,
+    12
    ]
   },
   {
@@ -371,10 +489,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T20:34:26+00:00",
-   "id": 30,
+   "id": 39,
    "related": [
-    50,
-    53
+    55,
+    21,
+    7
    ]
   },
   {
@@ -384,7 +503,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T20:28:00+00:00",
-   "id": 31,
+   "id": 40,
    "related": []
   },
   {
@@ -394,10 +513,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T20:13:02+00:00",
-   "id": 32,
-   "related": [
-    23
-   ]
+   "id": 41,
+   "related": []
   },
   {
    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -406,10 +523,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T19:25:23+00:00",
-   "id": 33,
+   "id": 42,
    "related": [
-    45,
-    6
+    52,
+    30,
+    21,
+    16
    ]
   },
   {
@@ -419,8 +538,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-15T17:00:32+00:00",
-   "id": 34,
-   "related": []
+   "id": 43,
+   "related": [
+    16
+   ]
   },
   {
    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -429,9 +550,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-15T15:45:12+00:00",
-   "id": 35,
+   "id": 44,
    "related": [
-    53
+    1,
+    3,
+    11
    ]
   },
   {
@@ -441,24 +564,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T15:44:03+00:00",
-   "id": 36,
+   "id": 45,
    "related": [
-    19,
-    11,
-    28
-   ]
-  },
-  {
-   "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-   "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-   "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-15T13:59:21+00:00",
-   "id": 37,
-   "related": [
-    0,
-    6
+    33,
+    9
    ]
   },
   {
@@ -468,9 +577,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T13:05:17+00:00",
-   "id": 38,
+   "id": 46,
    "related": [
-    0
+    28
    ]
   },
   {
@@ -480,7 +589,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-15T10:30:00+00:00",
-   "id": 39,
+   "id": 47,
    "related": []
   },
   {
@@ -490,20 +599,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T10:00:52+00:00",
-   "id": 40,
+   "id": 48,
    "related": []
-  },
-  {
-   "title": "What to Expect From Trump and Xi’s Next Meeting",
-   "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
-   "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-15T08:13:14+00:00",
-   "id": 41,
-   "related": [
-    46
-   ]
   },
   {
    "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
@@ -512,7 +609,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T03:32:34+00:00",
-   "id": 42,
+   "id": 49,
    "related": []
   },
   {
@@ -522,11 +619,8 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T03:30:00+00:00",
-   "id": 43,
-   "related": [
-    46,
-    53
-   ]
+   "id": 50,
+   "related": []
   },
   {
    "title": "States Sue Federal Regulator Over New Prediction Market Rule",
@@ -535,9 +629,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-15T02:31:28+00:00",
-   "id": 44,
+   "id": 51,
    "related": [
-    45
+    52,
+    9
    ]
   },
   {
@@ -547,25 +642,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-15T00:06:26+00:00",
-   "id": 45,
+   "id": 52,
    "related": [
-    44,
-    33,
-    20,
-    2
-   ]
-  },
-  {
-   "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-   "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-   "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-14T19:18:48+00:00",
-   "id": 46,
-   "related": [
-    43,
-    41
+    51,
+    42,
+    9,
+    16
    ]
   },
   {
@@ -575,22 +657,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-14T18:42:00+00:00",
-   "id": 47,
+   "id": 53,
    "related": []
-  },
-  {
-   "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-   "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
-   "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-14T17:38:50+00:00",
-   "id": 48,
-   "related": [
-    51,
-    7,
-    52
-   ]
   },
   {
    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
@@ -599,9 +667,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-14T14:35:08+00:00",
-   "id": 49,
+   "id": 54,
    "related": [
-    16
+    22
    ]
   },
   {
@@ -611,10 +679,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-14T14:31:33+00:00",
-   "id": 50,
+   "id": 55,
    "related": [
-    30,
-    53
+    39,
+    21
    ]
   },
   {
@@ -624,10 +692,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-14T14:21:00+00:00",
-   "id": 51,
+   "id": 56,
    "related": [
-    52,
-    48
+    57
    ]
   },
   {
@@ -637,37 +704,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-14T13:08:20+00:00",
-   "id": 52,
+   "id": 57,
    "related": [
-    51,
-    48
-   ]
-  },
-  {
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-14T11:07:32+00:00",
-   "id": 53,
-   "related": [
-    30,
-    50,
-    43,
-    35
-   ]
-  },
-  {
-   "title": "2027 Will Be the Year of the Chip-Backed Bond",
-   "summary": "Shorter-term financing backed by chips could help the market adjust.",
-   "link": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-14T10:30:00+00:00",
-   "id": 54,
-   "related": [
-    20
+    56
    ]
   }
  ]
