@@ -1,26 +1,104 @@
 {
- "updated": "2026-12-19T15:39:23.706774+00:00",
+ "updated": "2026-12-20T00:27:05.709026+00:00",
  "items": [
+  {
+   "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+   "summary": "An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.",
+   "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-20T00:00:00+00:00",
+   "id": 0,
+   "related": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T23:00:00+00:00",
+   "id": 1,
+   "related": []
+  },
   {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "summary": "“He’s promised to pay me back in full by the end of March.”",
    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-19T15:30:00+00:00",
-   "id": 0,
+   "date": "2026-12-19T22:00:00+00:00",
+   "id": 2,
    "related": [
-    4
+    10
    ]
   },
   {
-   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T22:00:00+00:00",
+   "id": 3,
+   "related": [
+    6,
+    11
+   ]
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T21:30:00+00:00",
+   "id": 4,
+   "related": [
+    43,
+    23
+   ]
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T20:15:00+00:00",
+   "id": 5,
+   "related": []
+  },
+  {
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T20:00:00+00:00",
+   "id": 6,
+   "related": [
+    3
+   ]
+  },
+  {
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-19T19:31:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
    "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-19T15:13:00+00:00",
-   "id": 1,
+   "id": 8,
    "related": []
   },
   {
@@ -30,17 +108,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-19T15:00:00+00:00",
-   "id": 2,
-   "related": []
-  },
-  {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T15:00:00+00:00",
-   "id": 3,
+   "id": 9,
    "related": []
   },
   {
@@ -50,9 +118,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-19T15:00:00+00:00",
-   "id": 4,
+   "id": 10,
    "related": [
-    0
+    2
    ]
   },
   {
@@ -62,67 +130,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-19T14:45:52+00:00",
-   "id": 5,
+   "id": 11,
    "related": [
-    14
-   ]
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T14:30:00+00:00",
-   "id": 6,
-   "related": [
-    54,
-    42,
-    22,
-    56
-   ]
-  },
-  {
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T14:00:00+00:00",
-   "id": 7,
-   "related": [
-    42,
-    32,
-    23,
-    21
-   ]
-  },
-  {
-   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T13:31:00+00:00",
-   "id": 8,
-   "related": [
-    30,
-    26,
-    27,
-    21
-   ]
-  },
-  {
-   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-   "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T13:20:00+00:00",
-   "id": 9,
-   "related": [
-    33,
-    21
+    15,
+    3
    ]
   },
   {
@@ -132,23 +143,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-19T13:00:05+00:00",
-   "id": 10,
+   "id": 12,
    "related": [
-    7,
-    54,
-    52,
-    57
+    53
    ]
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T13:00:00+00:00",
-   "id": 11,
-   "related": []
   },
   {
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -157,10 +155,8 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-19T04:28:46+00:00",
-   "id": 12,
-   "related": [
-    55
-   ]
+   "id": 13,
+   "related": []
   },
   {
    "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
@@ -169,10 +165,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-19T00:00:00+00:00",
-   "id": 13,
-   "related": [
-    54
-   ]
+   "id": 14,
+   "related": []
   },
   {
    "title": "Luigi Mangione Sentenced in CEO Killing",
@@ -181,9 +175,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T22:52:00+00:00",
-   "id": 14,
+   "id": 15,
    "related": [
-    5
+    11
    ]
   },
   {
@@ -193,12 +187,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T22:43:03+00:00",
-   "id": 15,
+   "id": 16,
    "related": [
-    41,
-    34,
-    37,
-    25
+    42,
+    35,
+    38,
+    26
    ]
   },
   {
@@ -208,10 +202,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T22:39:00+00:00",
-   "id": 16,
+   "id": 17,
    "related": [
-    20,
-    36
+    21,
+    37
    ]
   },
   {
@@ -221,7 +215,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T22:24:00+00:00",
-   "id": 17,
+   "id": 18,
    "related": []
   },
   {
@@ -231,7 +225,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:34:00+00:00",
-   "id": 18,
+   "id": 19,
    "related": []
   },
   {
@@ -241,9 +235,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:32:00+00:00",
-   "id": 19,
+   "id": 20,
    "related": [
-    44
+    45
    ]
   },
   {
@@ -253,9 +247,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:31:00+00:00",
-   "id": 20,
+   "id": 21,
    "related": [
-    16
+    17
    ]
   },
   {
@@ -265,12 +259,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T21:26:28+00:00",
-   "id": 21,
+   "id": 22,
    "related": [
-    7,
-    31,
-    23,
-    24
+    32,
+    24,
+    25,
+    31
    ]
   },
   {
@@ -280,12 +274,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T20:49:02+00:00",
-   "id": 22,
+   "id": 23,
    "related": [
+    46,
     45,
     44,
-    43,
-    39
+    40
    ]
   },
   {
@@ -295,12 +289,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T19:54:20+00:00",
-   "id": 23,
+   "id": 24,
    "related": [
-    7,
-    31,
-    21,
-    42
+    32,
+    22,
+    43,
+    25
    ]
   },
   {
@@ -310,12 +304,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T17:11:02+00:00",
-   "id": 24,
+   "id": 25,
    "related": [
-    31,
-    54,
-    42,
-    7
+    32,
+    43,
+    22,
+    47
    ]
   },
   {
@@ -325,12 +319,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T15:40:40+00:00",
-   "id": 25,
+   "id": 26,
    "related": [
-    30,
-    26,
-    50,
-    8
+    31,
+    27,
+    51,
+    28
    ]
   },
   {
@@ -340,12 +334,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T14:00:00+00:00",
-   "id": 26,
+   "id": 27,
    "related": [
-    30,
-    8,
-    21,
-    25
+    31,
+    22,
+    26
    ]
   },
   {
@@ -355,11 +348,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T10:30:00+00:00",
-   "id": 27,
+   "id": 28,
    "related": [
-    8,
-    25,
-    54
+    26
    ]
   },
   {
@@ -369,7 +360,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T10:30:00+00:00",
-   "id": 28,
+   "id": 29,
    "related": []
   },
   {
@@ -379,7 +370,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T10:00:07+00:00",
-   "id": 29,
+   "id": 30,
    "related": []
   },
   {
@@ -389,12 +380,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T09:49:04+00:00",
-   "id": 30,
+   "id": 31,
    "related": [
-    8,
-    26,
-    21,
-    25
+    27,
+    22,
+    26
    ]
   },
   {
@@ -404,12 +394,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T07:50:02+00:00",
-   "id": 31,
+   "id": 32,
    "related": [
-    23,
     24,
-    21,
-    42
+    25,
+    22,
+    43
    ]
   },
   {
@@ -419,12 +409,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-18T03:58:03+00:00",
-   "id": 32,
+   "id": 33,
    "related": [
-    42,
-    7,
-    40,
-    31
+    43,
+    41,
+    32,
+    24
    ]
   },
   {
@@ -434,10 +424,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T02:41:20+00:00",
-   "id": 33,
+   "id": 34,
    "related": [
-    21,
-    9
+    22
    ]
   },
   {
@@ -447,10 +436,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T02:34:47+00:00",
-   "id": 34,
+   "id": 35,
    "related": [
-    41,
-    15
+    42,
+    16
    ]
   },
   {
@@ -460,7 +449,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T00:16:00+00:00",
-   "id": 35,
+   "id": 36,
    "related": []
   },
   {
@@ -470,9 +459,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T21:13:52+00:00",
-   "id": 36,
+   "id": 37,
    "related": [
-    16
+    17
    ]
   },
   {
@@ -482,11 +471,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T20:50:30+00:00",
-   "id": 37,
+   "id": 38,
    "related": [
-    15,
-    39,
-    41
+    16,
+    40,
+    42
    ]
   },
   {
@@ -496,7 +485,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T20:30:58+00:00",
-   "id": 38,
+   "id": 39,
    "related": []
   },
   {
@@ -506,12 +495,12 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-17T20:30:00+00:00",
-   "id": 39,
+   "id": 40,
    "related": [
+    46,
     45,
-    44,
-    22,
-    37
+    23,
+    38
    ]
   },
   {
@@ -521,10 +510,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-17T19:40:59+00:00",
-   "id": 40,
+   "id": 41,
    "related": [
-    42,
-    32
+    43,
+    33
    ]
   },
   {
@@ -534,11 +523,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T19:22:20+00:00",
-   "id": 41,
+   "id": 42,
    "related": [
-    15,
-    34,
-    37
+    16,
+    35,
+    38
    ]
   },
   {
@@ -548,12 +537,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T19:06:38+00:00",
-   "id": 42,
+   "id": 43,
    "related": [
-    54,
-    32,
-    7,
-    46
+    33,
+    47,
+    25,
+    32
    ]
   },
   {
@@ -563,9 +552,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-17T16:53:00+00:00",
-   "id": 43,
+   "id": 44,
    "related": [
-    22
+    23
    ]
   },
   {
@@ -575,12 +564,12 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-17T16:00:00+00:00",
-   "id": 44,
+   "id": 45,
    "related": [
-    45,
-    39,
-    22,
-    19
+    46,
+    40,
+    23,
+    20
    ]
   },
   {
@@ -590,11 +579,11 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-17T16:00:00+00:00",
-   "id": 45,
+   "id": 46,
    "related": [
-    44,
-    39,
-    22
+    45,
+    40,
+    23
    ]
   },
   {
@@ -604,12 +593,12 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-17T15:09:51+00:00",
-   "id": 46,
+   "id": 47,
    "related": [
-    42,
-    54,
-    47,
-    24
+    43,
+    48,
+    25,
+    51
    ]
   },
   {
@@ -619,12 +608,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-17T15:06:04+00:00",
-   "id": 47,
+   "id": 48,
    "related": [
-    46,
-    54,
-    42,
-    24
+    47,
+    43,
+    25
    ]
   },
   {
@@ -634,7 +622,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-17T14:30:01+00:00",
-   "id": 48,
+   "id": 49,
    "related": []
   },
   {
@@ -644,7 +632,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-17T13:51:23+00:00",
-   "id": 49,
+   "id": 50,
    "related": []
   },
   {
@@ -654,12 +642,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-17T10:30:00+00:00",
-   "id": 50,
+   "id": 51,
    "related": [
-    46,
-    25,
-    42,
-    23
+    47,
+    26,
+    43,
+    24
    ]
   },
   {
@@ -669,10 +657,8 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-17T08:56:23+00:00",
-   "id": 51,
-   "related": [
-    7
-   ]
+   "id": 52,
+   "related": []
   },
   {
    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -681,9 +667,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-17T05:07:40+00:00",
-   "id": 52,
+   "id": 53,
    "related": [
-    10
+    12
    ]
   },
   {
@@ -693,75 +679,7 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-17T03:52:12+00:00",
-   "id": 53,
-   "related": []
-  },
-  {
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-17T00:01:01+00:00",
    "id": 54,
-   "related": [
-    42,
-    24,
-    46,
-    47
-   ]
-  },
-  {
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T23:48:39+00:00",
-   "id": 55,
-   "related": [
-    56,
-    22,
-    12
-   ]
-  },
-  {
-   "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-   "summary": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
-   "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T22:49:00+00:00",
-   "id": 56,
-   "related": [
-    55,
-    6,
-    22
-   ]
-  },
-  {
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T22:44:02+00:00",
-   "id": 57,
-   "related": [
-    54,
-    42,
-    26,
-    10
-   ]
-  },
-  {
-   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-16T22:11:21+00:00",
-   "id": 58,
    "related": []
   }
  ]
