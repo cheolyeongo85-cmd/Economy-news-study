@@ -1,71 +1,286 @@
 {
- "updated": "2026-12-21T00:53:56.468865+00:00",
+ "updated": "2026-12-21T20:00:07.403674+00:00",
  "items": [
-  {
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-20T20:59:44+00:00",
-   "id": 0,
-   "related": [
-    21
-   ]
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-20T17:05:00+00:00",
-   "id": 1,
-   "related": []
-  },
   {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-20T16:45:00+00:00",
-   "id": 2,
+   "date": "2026-12-21T19:30:00+00:00",
+   "id": 0,
    "related": [
-    14,
-    16
+    30
    ]
   },
   {
-   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-   "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-20T15:01:00+00:00",
+   "date": "2026-12-21T19:08:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T18:50:52+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T18:32:00+00:00",
    "id": 3,
    "related": [
-    34
+    9
    ]
   },
   {
-   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-   "summary": "All investors want for Christmas is to break even in December.",
-   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "A.I. Is Slowing the Hiring of Young Workers",
+   "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+   "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+   "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-20T14:59:00+00:00",
+   "date": "2026-12-21T18:19:04+00:00",
    "id": 4,
    "related": []
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+   "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-20T14:00:00+00:00",
+   "date": "2026-12-21T18:16:00+00:00",
    "id": 5,
+   "related": [
+    23
+   ]
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T18:15:00+00:00",
+   "id": 6,
+   "related": []
+  },
+  {
+   "title": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
+   "summary": "The actual ‘Santa Claus rally’ doesn’t arrive until Christmas, just like the big man himself",
+   "link": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T18:03:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T18:02:00+00:00",
+   "id": 8,
+   "related": []
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T17:45:00+00:00",
+   "id": 9,
+   "related": [
+    3
+   ]
+  },
+  {
+   "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+   "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T17:39:00+00:00",
+   "id": 10,
+   "related": [
+    36,
+    23,
+    16
+   ]
+  },
+  {
+   "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+   "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
+   "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-21T17:32:00+00:00",
+   "id": 11,
+   "related": [
+    36
+   ]
+  },
+  {
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on ETFs, Banco Bilbao Vizcaya Argentaria and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T17:24:00+00:00",
+   "id": 12,
+   "related": [
+    16
+   ]
+  },
+  {
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T16:36:03+00:00",
+   "id": 13,
+   "related": []
+  },
+  {
+   "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
+   "summary": "U.S. Treasury yields were higher compared to Friday’s settle. BMO’s rates strategy team said the beginning of 2027 will likely be defined by the typical bearish seasonals.",
+   "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T15:32:00+00:00",
+   "id": 14,
+   "related": [
+    36
+   ]
+  },
+  {
+   "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+   "summary": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
+   "link": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-21T13:18:07+00:00",
+   "id": 15,
+   "related": [
+    16,
+    26
+   ]
+  },
+  {
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Tencent, SICC, WiseTech and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T12:08:00+00:00",
+   "id": 16,
+   "related": [
+    12,
+    15,
+    10
+   ]
+  },
+  {
+   "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+   "summary": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
+   "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T12:06:00+00:00",
+   "id": 17,
+   "related": [
+    36,
+    26
+   ]
+  },
+  {
+   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+   "summary": "DuPont agreed to acquire healthcare packaging company Nelipak from investment firm Kohlberg for about $1.63 billion in an all-cash deal.",
+   "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T12:01:00+00:00",
+   "id": 18,
+   "related": []
+  },
+  {
+   "title": "The Mighty Dollar Will Dent Corporate Profits",
+   "summary": "Plus, Santa came early for stocks",
+   "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T11:41:00+00:00",
+   "id": 19,
+   "related": []
+  },
+  {
+   "title": "When Investors Try To Make Sense of the Unpredictable",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T11:25:00+00:00",
+   "id": 20,
+   "related": []
+  },
+  {
+   "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+   "summary": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
+   "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T10:30:00+00:00",
+   "id": 21,
+   "related": []
+  },
+  {
+   "title": "America’s Drugmakers Can’t Quit China",
+   "summary": "The industry found a cheaper, faster way to develop drugs. Washington wants to make it harder.",
+   "link": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T10:30:00+00:00",
+   "id": 22,
+   "related": []
+  },
+  {
+   "title": "Stock Market Today: Stocks Extend Winning Streak, but AI Jitters Persist",
+   "summary": "Nasdaq advances but many AI-related stocks decline",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-21T10:02:57+00:00",
+   "id": 23,
+   "related": [
+    36,
+    5,
+    10
+   ]
+  },
+  {
+   "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
+   "summary": "A reader is frustrated by a workplace party dress code.",
+   "link": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-21T10:01:46+00:00",
+   "id": 24,
    "related": []
   },
   {
@@ -74,24 +289,35 @@
    "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-20T14:00:00+00:00",
-   "id": 6,
+   "date": "2026-12-21T02:21:00+00:00",
+   "id": 25,
    "related": [
-    19,
     33
    ]
   },
   {
-   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "summary": "Contrarian analysts continue to believe the market’s trend is down",
-   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+   "summary": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
+   "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-20T13:00:00+00:00",
-   "id": 7,
+   "date": "2026-12-21T01:00:00+00:00",
+   "id": 26,
    "related": [
-    36,
-    28
+    15,
+    17
+   ]
+  },
+  {
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-20T20:59:44+00:00",
+   "id": 27,
+   "related": [
+    34
    ]
   },
   {
@@ -101,21 +327,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-20T12:13:04+00:00",
-   "id": 8,
+   "id": 28,
    "related": []
-  },
-  {
-   "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
-   "summary": "Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.",
-   "link": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-20T12:02:00+00:00",
-   "id": 9,
-   "related": [
-    11,
-    29
-   ]
   },
   {
    "title": "Nike’s Comeback Remains a Shot in the Dark",
@@ -124,65 +337,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-20T10:30:00+00:00",
-   "id": 10,
+   "id": 29,
    "related": []
-  },
-  {
-   "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
-   "summary": "The agents managed my portfolio for weeks. Their strategies ranged from conservative to YOLO.",
-   "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-20T00:00:00+00:00",
-   "id": 11,
-   "related": [
-    9,
-    15
-   ]
-  },
-  {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T23:00:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "summary": "“He’s promised to pay me back in full by the end of March.”",
-   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T22:00:00+00:00",
-   "id": 13,
-   "related": []
-  },
-  {
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T20:00:00+00:00",
-   "id": 14,
-   "related": [
-    2
-   ]
-  },
-  {
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-19T19:31:00+00:00",
-   "id": 15,
-   "related": [
-    11
-   ]
   },
   {
    "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
@@ -191,10 +347,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-19T14:45:52+00:00",
-   "id": 16,
+   "id": 30,
    "related": [
-    20,
-    2
+    0
    ]
   },
   {
@@ -204,7 +359,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-19T13:00:05+00:00",
-   "id": 17,
+   "id": 31,
    "related": []
   },
   {
@@ -214,7 +369,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-19T04:28:46+00:00",
-   "id": 18,
+   "id": 32,
    "related": []
   },
   {
@@ -224,21 +379,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-19T00:00:00+00:00",
-   "id": 19,
+   "id": 33,
    "related": [
-    6
-   ]
-  },
-  {
-   "title": "Luigi Mangione Sentenced in CEO Killing",
-   "summary": "",
-   "link": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T22:52:00+00:00",
-   "id": 20,
-   "related": [
-    16
+    25
    ]
   },
   {
@@ -248,59 +391,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T22:43:03+00:00",
-   "id": 21,
+   "id": 34,
    "related": [
-    40,
-    31,
-    0,
-    33
+    27
    ]
-  },
-  {
-   "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-   "summary": "Plus, the Santa Claus Rally came early",
-   "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T22:39:00+00:00",
-   "id": 22,
-   "related": [
-    27,
-    24
-   ]
-  },
-  {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Find insight on Uber, and more in the latest Market Talks covering basic materials.",
-   "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T22:24:00+00:00",
-   "id": 23,
-   "related": []
-  },
-  {
-   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-   "summary": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T21:49:00+00:00",
-   "id": 24,
-   "related": [
-    27,
-    22
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-   "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T21:34:00+00:00",
-   "id": 25,
-   "related": []
   },
   {
    "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
@@ -309,21 +403,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:32:00+00:00",
-   "id": 26,
+   "id": 35,
    "related": []
-  },
-  {
-   "title": "Stocks Gain To Close out the Week",
-   "summary": "Plus, Micron dips and consumer confidence improves",
-   "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T21:31:00+00:00",
-   "id": 27,
-   "related": [
-    24,
-    22
-   ]
   },
   {
    "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
@@ -332,12 +413,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T21:26:28+00:00",
-   "id": 28,
+   "id": 36,
    "related": [
-    37,
-    30,
-    32,
-    36
+    17,
+    10,
+    23,
+    11
    ]
   },
   {
@@ -347,156 +428,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T20:49:02+00:00",
-   "id": 29,
-   "related": [
-    9
-   ]
-  },
-  {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T19:54:20+00:00",
-   "id": 30,
-   "related": [
-    37,
-    28,
-    32,
-    38
-   ]
-  },
-  {
-   "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-   "summary": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
-   "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T19:00:00+00:00",
-   "id": 31,
-   "related": [
-    21,
-    40
-   ]
-  },
-  {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T17:11:02+00:00",
-   "id": 32,
-   "related": [
-    37,
-    28,
-    30
-   ]
-  },
-  {
-   "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
-   "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
-   "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-18T15:40:40+00:00",
-   "id": 33,
-   "related": [
-    36,
-    28,
-    21,
-    6
-   ]
-  },
-  {
-   "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-   "summary": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
-   "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T10:30:00+00:00",
-   "id": 34,
-   "related": [
-    3
-   ]
-  },
-  {
-   "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
-   "summary": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of “The Last Dance,” about the Chicago Bulls dynasty.",
-   "link": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-18T10:00:07+00:00",
-   "id": 35,
-   "related": []
-  },
-  {
-   "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
-   "summary": "Nasdaq jumps nearly 2% despite Micron falling after cautious guidance",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T09:49:04+00:00",
-   "id": 36,
-   "related": [
-    7,
-    28,
-    33
-   ]
-  },
-  {
-   "title": "Japan Declares Its Deflationary Days Over",
-   "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
-   "link": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-18T07:50:02+00:00",
    "id": 37,
-   "related": [
-    30,
-    32,
-    28,
-    38
-   ]
-  },
-  {
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-18T03:58:03+00:00",
-   "id": 38,
-   "related": [
-    37,
-    30
-   ]
-  },
-  {
-   "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
-   "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
-   "link": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-18T02:41:20+00:00",
-   "id": 39,
-   "related": [
-    28
-   ]
-  },
-  {
-   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-   "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-18T02:34:47+00:00",
-   "id": 40,
-   "related": [
-    21,
-    31
-   ]
+   "related": []
   }
  ]
 }
