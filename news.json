@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-20T15:54:59.123825+00:00",
+ "updated": "2026-12-21T00:53:56.468865+00:00",
  "items": [
+  {
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-20T20:59:44+00:00",
+   "id": 0,
+   "related": [
+    21
+   ]
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-20T17:05:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-20T16:45:00+00:00",
+   "id": 2,
+   "related": [
+    14,
+    16
+   ]
+  },
   {
    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
    "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
@@ -8,9 +43,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-20T15:01:00+00:00",
-   "id": 0,
+   "id": 3,
    "related": [
-    32
+    34
    ]
   },
   {
@@ -20,7 +55,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-20T14:59:00+00:00",
-   "id": 1,
+   "id": 4,
    "related": []
   },
   {
@@ -30,7 +65,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-20T14:00:00+00:00",
-   "id": 2,
+   "id": 5,
    "related": []
   },
   {
@@ -40,23 +75,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-20T14:00:00+00:00",
-   "id": 3,
+   "id": 6,
    "related": [
     19,
-    31
-   ]
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-20T13:30:00+00:00",
-   "id": 4,
-   "related": [
-    45,
-    27
+    33
    ]
   },
   {
@@ -66,23 +88,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-20T13:00:00+00:00",
-   "id": 5,
+   "id": 7,
    "related": [
-    34,
-    26
-   ]
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-20T13:00:00+00:00",
-   "id": 6,
-   "related": [
-    14,
-    16
+    36,
+    28
    ]
   },
   {
@@ -91,8 +100,8 @@
    "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-20T12:13:03+00:00",
-   "id": 7,
+   "date": "2026-12-20T12:13:04+00:00",
+   "id": 8,
    "related": []
   },
   {
@@ -102,10 +111,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-20T12:02:00+00:00",
-   "id": 8,
+   "id": 9,
    "related": [
     11,
-    27
+    29
    ]
   },
   {
@@ -115,21 +124,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-20T10:30:00+00:00",
-   "id": 9,
-   "related": []
-  },
-  {
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-20T10:00:38+00:00",
    "id": 10,
-   "related": [
-    41,
-    21
-   ]
+   "related": []
   },
   {
    "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
@@ -140,8 +136,7 @@
    "date": "2026-12-20T00:00:00+00:00",
    "id": 11,
    "related": [
-    39,
-    8,
+    9,
     15
    ]
   },
@@ -174,7 +169,7 @@
    "date": "2026-12-19T20:00:00+00:00",
    "id": 14,
    "related": [
-    6
+    2
    ]
   },
   {
@@ -199,7 +194,7 @@
    "id": 16,
    "related": [
     20,
-    6
+    2
    ]
   },
   {
@@ -231,7 +226,7 @@
    "date": "2026-12-19T00:00:00+00:00",
    "id": 19,
    "related": [
-    3
+    6
    ]
   },
   {
@@ -255,10 +250,10 @@
    "date": "2026-12-18T22:43:03+00:00",
    "id": 21,
    "related": [
-    44,
-    29,
     40,
-    10
+    31,
+    0,
+    33
    ]
   },
   {
@@ -270,7 +265,8 @@
    "date": "2026-12-18T22:39:00+00:00",
    "id": 22,
    "related": [
-    39
+    27,
+    24
    ]
   },
   {
@@ -284,13 +280,26 @@
    "related": []
   },
   {
+   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+   "summary": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence.",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-18T21:49:00+00:00",
+   "id": 24,
+   "related": [
+    27,
+    22
+   ]
+  },
+  {
    "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
    "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
    "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:34:00+00:00",
-   "id": 24,
+   "id": 25,
    "related": []
   },
   {
@@ -300,9 +309,20 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T21:32:00+00:00",
-   "id": 25,
+   "id": 26,
+   "related": []
+  },
+  {
+   "title": "Stocks Gain To Close out the Week",
+   "summary": "Plus, Micron dips and consumer confidence improves",
+   "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-18T21:31:00+00:00",
+   "id": 27,
    "related": [
-    47
+    24,
+    22
    ]
   },
   {
@@ -312,12 +332,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T21:26:28+00:00",
-   "id": 26,
+   "id": 28,
    "related": [
-    35,
-    28,
+    37,
     30,
-    34
+    32,
+    36
    ]
   },
   {
@@ -327,12 +347,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T20:49:02+00:00",
-   "id": 27,
+   "id": 29,
    "related": [
-    48,
-    47,
-    46,
-    42
+    9
    ]
   },
   {
@@ -342,12 +359,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T19:54:20+00:00",
-   "id": 28,
+   "id": 30,
    "related": [
-    35,
-    26,
-    45,
-    30
+    37,
+    28,
+    32,
+    38
    ]
   },
   {
@@ -357,7 +374,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T19:00:00+00:00",
-   "id": 29,
+   "id": 31,
    "related": [
     21,
     40
@@ -370,12 +387,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-18T17:11:02+00:00",
-   "id": 30,
+   "id": 32,
    "related": [
-    35,
-    45,
-    26,
-    28
+    37,
+    28,
+    30
    ]
   },
   {
@@ -385,12 +401,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T15:40:40+00:00",
-   "id": 31,
+   "id": 33,
    "related": [
-    34,
-    26,
+    36,
+    28,
     21,
-    3
+    6
    ]
   },
   {
@@ -400,9 +416,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T10:30:00+00:00",
-   "id": 32,
+   "id": 34,
    "related": [
-    0
+    3
    ]
   },
   {
@@ -412,7 +428,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T10:00:07+00:00",
-   "id": 33,
+   "id": 35,
    "related": []
   },
   {
@@ -422,11 +438,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-18T09:49:04+00:00",
-   "id": 34,
+   "id": 36,
    "related": [
-    5,
-    26,
-    31
+    7,
+    28,
+    33
    ]
   },
   {
@@ -436,12 +452,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T07:50:02+00:00",
-   "id": 35,
+   "id": 37,
    "related": [
-    28,
     30,
-    26,
-    45
+    32,
+    28,
+    38
    ]
   },
   {
@@ -451,12 +467,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-18T03:58:03+00:00",
-   "id": 36,
+   "id": 38,
    "related": [
-    45,
-    43,
-    35,
-    28
+    37,
+    30
    ]
   },
   {
@@ -466,156 +480,22 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-18T02:41:20+00:00",
-   "id": 37,
-   "related": [
-    26
-   ]
-  },
-  {
-   "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-   "summary": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
-   "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-18T00:16:00+00:00",
-   "id": 38,
-   "related": []
-  },
-  {
-   "title": "Stocks Rally After Weeks of Steep Losses",
-   "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
-   "link": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-17T21:13:52+00:00",
    "id": 39,
    "related": [
-    22,
-    11
-   ]
-  },
-  {
-   "title": "Senators Ask Nvidia’s Board and Others to Testify",
-   "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
-   "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-17T20:50:30+00:00",
-   "id": 40,
-   "related": [
-    21,
-    42,
-    44,
-    29
-   ]
-  },
-  {
-   "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-   "summary": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
-   "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-17T20:30:58+00:00",
-   "id": 41,
-   "related": [
-    10
-   ]
-  },
-  {
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "source": "Federal Reserve",
-   "tier": "공식기관",
-   "date": "2026-12-17T20:30:00+00:00",
-   "id": 42,
-   "related": [
-    48,
-    47,
-    27,
-    40
-   ]
-  },
-  {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-17T19:40:59+00:00",
-   "id": 43,
-   "related": [
-    45,
-    36
-   ]
-  },
-  {
-   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-   "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
-   "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-17T19:22:20+00:00",
-   "id": 44,
-   "related": [
-    21,
-    40
-   ]
-  },
-  {
-   "title": "European Central Bank Raises Rates for Third Time This Year",
-   "summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-   "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-17T19:06:38+00:00",
-   "id": 45,
-   "related": [
-    36,
-    30,
-    35,
     28
    ]
   },
   {
-   "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
-   "summary": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
-   "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-17T16:53:00+00:00",
-   "id": 46,
+   "date": "2026-12-18T02:34:47+00:00",
+   "id": 40,
    "related": [
-    27
-   ]
-  },
-  {
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "source": "Federal Reserve",
-   "tier": "공식기관",
-   "date": "2026-12-17T16:00:00+00:00",
-   "id": 47,
-   "related": [
-    48,
-    42,
-    27,
-    25
-   ]
-  },
-  {
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "source": "Federal Reserve",
-   "tier": "공식기관",
-   "date": "2026-12-17T16:00:00+00:00",
-   "id": 48,
-   "related": [
-    47,
-    42,
-    27
+    21,
+    31
    ]
   }
  ]
