@@ -1,34 +1,83 @@
 {
- "updated": "2026-12-22T17:47:21.631478+00:00",
+ "updated": "2026-12-23T01:56:43.274948+00:00",
  "items": [
   {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Find insight on MDA Space, Hyundai Motor India and more in the latest Market Talks covering Auto and Transport.",
-   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main",
-   "source": "WSJ Markets",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+   "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+   "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-22T17:33:00+00:00",
+   "date": "2026-12-23T01:11:17+00:00",
    "id": 0,
    "related": [
-    5,
-    4,
-    1
+    7,
+    23,
+    3
    ]
   },
   {
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on AI, Evercore ISI, the Export Controls Modernization Act and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T01:00:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T00:30:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks",
+   "summary": "Japanese stocks were lower amid concerns about higher energy costs and caution ahead of U.S. inflation data due later Wednesday.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-22T17:33:00+00:00",
-   "id": 1,
+   "date": "2026-12-23T00:24:00+00:00",
+   "id": 3,
    "related": [
-    5,
-    4,
-    0,
-    21
+    23,
+    7,
+    0
    ]
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T00:16:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T00:10:00+00:00",
+   "id": 5,
+   "related": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T00:01:00+00:00",
+   "id": 6,
+   "related": []
   },
   {
    "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
@@ -36,36 +85,39 @@
    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-22T17:30:00+00:00",
-   "id": 2,
+   "date": "2026-12-22T22:45:00+00:00",
+   "id": 7,
    "related": [
-    21,
-    8,
-    15
+    0,
+    23,
+    3
    ]
   },
   {
-   "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-   "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T17:29:00+00:00",
-   "id": 3,
-   "related": []
-  },
-  {
-   "title": "Health Care Roundup: Market Talk",
-   "summary": "Find insight on UnitedHealth Group, AbbVie, AstraZeneca and more in the latest Market Talks covering Health Care.",
-   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "summary": "Find insight on MDA Space, Hyundai Motor India and more in the latest Market Talks covering Auto and Transport.",
+   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-22T17:26:00+00:00",
-   "id": 4,
+   "date": "2026-12-22T22:03:00+00:00",
+   "id": 8,
    "related": [
-    5,
-    0,
-    1
+    10,
+    16,
+    11
+   ]
+  },
+  {
+   "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+   "summary": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices.",
+   "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-22T22:01:00+00:00",
+   "id": 9,
+   "related": [
+    32,
+    15
    ]
   },
   {
@@ -74,47 +126,38 @@
    "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-22T17:26:00+00:00",
-   "id": 5,
+   "date": "2026-12-22T21:55:00+00:00",
+   "id": 10,
    "related": [
-    4,
-    0,
-    1
+    16,
+    11,
+    8
    ]
   },
   {
-   "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-   "summary": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
-   "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Nvidia, AI, Evercore ISI and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-22T17:12:00+00:00",
-   "id": 6,
+   "date": "2026-12-22T21:54:00+00:00",
+   "id": 11,
    "related": [
-    11
+    10,
+    16,
+    8,
+    23
    ]
   },
   {
-   "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-   "summary": "Protect yourself — and your family members — and limit any damage.",
-   "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-22T17:02:00+00:00",
-   "id": 7,
+   "date": "2026-12-22T21:45:00+00:00",
+   "id": 12,
    "related": []
-  },
-  {
-   "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-   "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
-   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T16:40:00+00:00",
-   "id": 8,
-   "related": [
-    2
-   ]
   },
   {
    "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
@@ -122,53 +165,45 @@
    "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-22T16:25:00+00:00",
-   "id": 9,
-   "related": []
-  },
-  {
-   "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-   "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
-   "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T16:11:00+00:00",
-   "id": 10,
-   "related": [
-    24
-   ]
-  },
-  {
-   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
-   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T16:10:00+00:00",
-   "id": 11,
-   "related": [
-    6
-   ]
-  },
-  {
-   "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T15:31:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-22T15:29:00+00:00",
+   "date": "2026-12-22T21:18:00+00:00",
    "id": 13,
    "related": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-22T21:00:00+00:00",
+   "id": 14,
+   "related": []
+  },
+  {
+   "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+   "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-22T21:00:00+00:00",
+   "id": 15,
+   "related": [
+    9
+   ]
+  },
+  {
+   "title": "Health Care Roundup: Market Talk",
+   "summary": "Find insight on UnitedHealth Group, AbbVie, AstraZeneca and more in the latest Market Talks covering Health Care.",
+   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-22T17:26:00+00:00",
+   "id": 16,
+   "related": [
+    10,
+    11,
+    8
+   ]
   },
   {
    "title": "Christmas tree indicator points to cautious consumer spending",
@@ -177,23 +212,8 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-22T15:27:35+00:00",
-   "id": 14,
+   "id": 17,
    "related": []
-  },
-  {
-   "title": "Chip Restrictions Send Tech Stocks Lower",
-   "summary": "Tech stocks are snapping a four-day winning streak following the approval of further restrictions on the export of advanced microchips and manufacturing equipment to U.S. adversaries.",
-   "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-22T14:58:00+00:00",
-   "id": 15,
-   "related": [
-    21,
-    25,
-    29,
-    1
-   ]
   },
   {
    "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -202,7 +222,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T14:29:00+00:00",
-   "id": 16,
+   "id": 18,
    "related": []
   },
   {
@@ -212,10 +232,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-22T12:36:42+00:00",
-   "id": 17,
-   "related": [
-    31
-   ]
+   "id": 19,
+   "related": []
   },
   {
    "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
@@ -224,9 +242,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T11:35:00+00:00",
-   "id": 18,
+   "id": 20,
    "related": [
-    25
+    27
    ]
   },
   {
@@ -236,7 +254,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T10:53:00+00:00",
-   "id": 19,
+   "id": 21,
    "related": []
   },
   {
@@ -246,22 +264,22 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T10:30:00+00:00",
-   "id": 20,
+   "id": 22,
    "related": []
   },
   {
-   "title": "Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower",
-   "summary": "Nasdaq drops more than 1.5%",
+   "title": "Stock Market News, Dec. 22, 2026: Chip Restrictions Send Tech Stocks Lower",
+   "summary": "Nvidia debt downgraded, Nasdaq drops 1%",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T09:56:07+00:00",
-   "id": 21,
+   "id": 23,
    "related": [
-    15,
-    2,
-    25,
-    29
+    11,
+    3,
+    7,
+    27
    ]
   },
   {
@@ -271,7 +289,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-22T05:53:00+00:00",
-   "id": 22,
+   "id": 24,
    "related": []
   },
   {
@@ -281,9 +299,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-22T02:48:32+00:00",
-   "id": 23,
+   "id": 25,
    "related": [
-    24
+    26
    ]
   },
   {
@@ -293,10 +311,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-22T01:08:17+00:00",
-   "id": 24,
+   "id": 26,
    "related": [
-    10,
-    23
+    25
    ]
   },
   {
@@ -306,12 +323,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-21T21:24:00+00:00",
-   "id": 25,
+   "id": 27,
    "related": [
+    20,
     31,
-    18,
-    21,
-    29
+    23,
+    32
    ]
   },
   {
@@ -321,7 +338,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-21T21:05:55+00:00",
-   "id": 26,
+   "id": 28,
    "related": []
   },
   {
@@ -331,7 +348,7 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-21T21:00:00+00:00",
-   "id": 27,
+   "id": 29,
    "related": []
   },
   {
@@ -341,7 +358,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-21T18:19:04+00:00",
-   "id": 28,
+   "id": 30,
    "related": []
   },
   {
@@ -351,12 +368,11 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-21T13:18:08+00:00",
-   "id": 29,
+   "id": 31,
    "related": [
-    25,
-    21,
-    1,
-    15
+    27,
+    23,
+    11
    ]
   },
   {
@@ -366,22 +382,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-21T12:06:00+00:00",
-   "id": 30,
+   "id": 32,
    "related": [
-    25
-   ]
-  },
-  {
-   "title": "The Mighty Dollar Will Dent Corporate Profits",
-   "summary": "Plus, Santa came early for stocks",
-   "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-21T11:41:00+00:00",
-   "id": 31,
-   "related": [
-    25,
-    17
+    27,
+    9
    ]
   },
   {
@@ -391,7 +395,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-21T10:30:00+00:00",
-   "id": 32,
+   "id": 33,
    "related": []
   },
   {
@@ -401,7 +405,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-21T10:01:46+00:00",
-   "id": 33,
+   "id": 34,
    "related": []
   },
   {
@@ -411,7 +415,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-20T20:59:44+00:00",
-   "id": 34,
+   "id": 35,
    "related": []
   },
   {
@@ -421,7 +425,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-20T12:13:04+00:00",
-   "id": 35,
+   "id": 36,
    "related": []
   },
   {
@@ -431,7 +435,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-20T10:30:00+00:00",
-   "id": 36,
+   "id": 37,
    "related": []
   }
  ]
