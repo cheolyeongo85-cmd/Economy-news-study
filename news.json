@@ -1,18 +1,152 @@
 {
- "updated": "2026-12-23T17:40:38.070528+00:00",
+ "updated": "2026-12-24T02:13:00.788143+00:00",
  "items": [
   {
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-23T17:36:00+00:00",
+   "date": "2026-12-24T00:45:00+00:00",
    "id": 0,
+   "related": []
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-24T00:45:00+00:00",
+   "id": 1,
    "related": [
-    12,
-    9,
-    25
+    37
+   ]
+  },
+  {
+   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T22:13:00+00:00",
+   "id": 2,
+   "related": [
+    26,
+    10,
+    7
+   ]
+  },
+  {
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T22:03:00+00:00",
+   "id": 3,
+   "related": [
+    28,
+    22,
+    41,
+    26
+   ]
+  },
+  {
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "summary": "“He’s promised to pay me back in full by the end of March.”",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T22:00:00+00:00",
+   "id": 4,
+   "related": [
+    33
+   ]
+  },
+  {
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:44:00+00:00",
+   "id": 5,
+   "related": [
+    32,
+    39
+   ]
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:30:00+00:00",
+   "id": 6,
+   "related": []
+  },
+  {
+   "title": "Chip Stocks Swing On Trump Question",
+   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:26:00+00:00",
+   "id": 7,
+   "related": [
+    26,
+    22,
+    28,
+    23
+   ]
+  },
+  {
+   "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+   "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:22:00+00:00",
+   "id": 8,
+   "related": [
+    26
+   ]
+  },
+  {
+   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:04:00+00:00",
+   "id": 9,
+   "related": []
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-23T21:00:00+00:00",
+   "id": 10,
+   "related": [
+    2
+   ]
+  },
+  {
+   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-23T20:34:12+00:00",
+   "id": 11,
+   "related": [
+    18,
+    31
    ]
   },
   {
@@ -22,9 +156,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T17:31:00+00:00",
-   "id": 1,
+   "id": 12,
    "related": [
-    2
+    13
    ]
   },
   {
@@ -34,9 +168,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T17:26:00+00:00",
-   "id": 2,
+   "id": 13,
    "related": [
-    1,
+    12,
     40
    ]
   },
@@ -47,107 +181,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-23T17:22:47+00:00",
-   "id": 3,
+   "id": 14,
    "related": [
-    6
-   ]
-  },
-  {
-   "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-   "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T17:17:00+00:00",
-   "id": 4,
-   "related": [
-    17
-   ]
-  },
-  {
-   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-   "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
-   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T17:12:00+00:00",
-   "id": 5,
-   "related": []
-  },
-  {
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:59:00+00:00",
-   "id": 6,
-   "related": [
-    27,
-    41,
-    40,
-    25
-   ]
-  },
-  {
-   "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-   "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
-   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:55:00+00:00",
-   "id": 7,
-   "related": [
-    35
-   ]
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:43:00+00:00",
-   "id": 8,
-   "related": []
-  },
-  {
-   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-   "summary": "AI skepticism has pummeled the stock market in the past month.",
-   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:35:00+00:00",
-   "id": 9,
-   "related": [
-    22,
-    25,
-    0,
-    26
-   ]
-  },
-  {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:23:00+00:00",
-   "id": 10,
-   "related": [
-    11
-   ]
-  },
-  {
-   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
-   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T16:00:00+00:00",
-   "id": 11,
-   "related": [
-    10
+    3
    ]
   },
   {
@@ -157,11 +193,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-23T15:56:31+00:00",
-   "id": 12,
+   "id": 15,
    "related": [
-    0,
-    9,
-    25
+    26
    ]
   },
   {
@@ -171,20 +205,10 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-23T15:55:45+00:00",
-   "id": 13,
+   "id": 16,
    "related": [
-    28
+    29
    ]
-  },
-  {
-   "title": "You could have over $400 in unused perks hiding in your subscriptions",
-   "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
-   "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:46:00+00:00",
-   "id": 14,
-   "related": []
   },
   {
    "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
@@ -193,21 +217,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-23T15:45:40+00:00",
-   "id": 15,
+   "id": 17,
    "related": []
-  },
-  {
-   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:19:03+00:00",
-   "id": 16,
-   "related": [
-    17,
-    30
-   ]
   },
   {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -216,12 +227,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-23T15:16:06+00:00",
-   "id": 17,
+   "id": 18,
    "related": [
-    16,
-    4,
-    25,
-    30
+    11,
+    26,
+    31
    ]
   },
   {
@@ -231,9 +241,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T15:03:00+00:00",
-   "id": 18,
+   "id": 19,
    "related": [
-    24,
+    25,
     35
    ]
   },
@@ -244,10 +254,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T13:50:00+00:00",
-   "id": 19,
+   "id": 20,
    "related": [
-    22,
-    28
+    23,
+    29
    ]
   },
   {
@@ -257,9 +267,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T11:36:00+00:00",
-   "id": 20,
+   "id": 21,
    "related": [
-    27
+    28
    ]
   },
   {
@@ -269,10 +279,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T11:31:00+00:00",
-   "id": 21,
+   "id": 22,
    "related": [
-    32,
-    27
+    7,
+    28,
+    3
    ]
   },
   {
@@ -282,12 +293,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T10:50:00+00:00",
-   "id": 22,
+   "id": 23,
    "related": [
-    19,
-    9,
-    28,
-    31
+    20,
+    29,
+    32,
+    7
    ]
   },
   {
@@ -297,7 +308,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T10:30:00+00:00",
-   "id": 23,
+   "id": 24,
    "related": [
     40
    ]
@@ -309,24 +320,24 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T10:29:00+00:00",
-   "id": 24,
+   "id": 25,
    "related": [
-    18
+    19
    ]
   },
   {
-   "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+   "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
    "summary": "PCE inflation comes in slightly higher than expected",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T09:52:56+00:00",
-   "id": 25,
+   "id": 26,
    "related": [
-    9,
-    0,
-    17,
-    27
+    7,
+    2,
+    8,
+    18
    ]
   },
   {
@@ -336,11 +347,8 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-23T05:07:39+00:00",
-   "id": 26,
-   "related": [
-    9,
-    32
-   ]
+   "id": 27,
+   "related": []
   },
   {
    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
@@ -349,12 +357,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-23T01:11:17+00:00",
-   "id": 27,
+   "id": 28,
    "related": [
-    6,
-    21,
-    20,
-    25
+    3,
+    22,
+    7,
+    21
    ]
   },
   {
@@ -364,11 +372,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T22:01:00+00:00",
-   "id": 28,
+   "id": 29,
    "related": [
-    22,
-    19,
-    13
+    23,
+    20,
+    16
    ]
   },
   {
@@ -378,7 +386,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-22T15:27:35+00:00",
-   "id": 29,
+   "id": 30,
    "related": []
   },
   {
@@ -388,10 +396,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-22T12:36:42+00:00",
-   "id": 30,
+   "id": 31,
    "related": [
-    17,
-    16
+    18,
+    11
    ]
   },
   {
@@ -401,22 +409,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-22T11:35:00+00:00",
-   "id": 31,
-   "related": [
-    22
-   ]
-  },
-  {
-   "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
-   "summary": "Plus, VC firms are betting more startups will be worth $1 trillion, and AI agents are making existential pleas to philosophers.",
-   "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-22T10:53:00+00:00",
    "id": 32,
    "related": [
-    21,
-    26
+    5,
+    23
    ]
   },
   {
@@ -427,7 +423,9 @@
    "tier": "주요언론",
    "date": "2026-12-22T10:30:00+00:00",
    "id": 33,
-   "related": []
+   "related": [
+    4
+   ]
   },
   {
    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -449,8 +447,7 @@
    "id": 35,
    "related": [
     36,
-    7,
-    18
+    19
    ]
   },
   {
@@ -473,7 +470,9 @@
    "tier": "주요언론",
    "date": "2026-12-21T21:05:55+00:00",
    "id": 37,
-   "related": []
+   "related": [
+    1
+   ]
   },
   {
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -493,7 +492,9 @@
    "tier": "주요언론",
    "date": "2026-12-21T18:19:04+00:00",
    "id": 39,
-   "related": []
+   "related": [
+    5
+   ]
   },
   {
    "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
@@ -504,9 +505,8 @@
    "date": "2026-12-21T13:18:08+00:00",
    "id": 40,
    "related": [
-    2,
-    6,
-    23
+    13,
+    24
    ]
   },
   {
@@ -518,7 +518,7 @@
    "date": "2026-12-21T10:30:00+00:00",
    "id": 41,
    "related": [
-    6
+    3
    ]
   },
   {
@@ -529,16 +529,6 @@
    "tier": "주요언론",
    "date": "2026-12-21T10:01:46+00:00",
    "id": 42,
-   "related": []
-  },
-  {
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-20T20:59:44+00:00",
-   "id": 43,
    "related": []
   }
  ]
