@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-25T17:27:37.545387+00:00",
+ "updated": "2026-12-26T02:00:29.962465+00:00",
  "items": [
+  {
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-25T22:56:26+00:00",
+   "id": 0,
+   "related": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-25T20:30:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-25T20:12:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-25T19:15:00+00:00",
+   "id": 3,
+   "related": []
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-25T18:33:00+00:00",
+   "id": 4,
+   "related": []
+  },
   {
    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
    "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
@@ -8,7 +58,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T15:34:32+00:00",
-   "id": 0,
+   "id": 5,
    "related": []
   },
   {
@@ -18,20 +68,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T15:19:00+00:00",
-   "id": 1,
+   "id": 6,
    "related": [
     29
    ]
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T14:30:00+00:00",
-   "id": 2,
-   "related": []
   },
   {
    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -40,20 +80,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T13:30:00+00:00",
-   "id": 3,
+   "id": 7,
    "related": [
-    5
+    8
    ]
-  },
-  {
-   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T12:30:00+00:00",
-   "id": 4,
-   "related": []
   },
   {
    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -62,22 +92,21 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T11:30:00+00:00",
-   "id": 5,
+   "id": 8,
    "related": [
-    3
+    7
    ]
   },
   {
-   "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+   "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
    "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
    "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T10:30:00+00:00",
-   "id": 6,
+   "id": 9,
    "related": [
-    28,
-    33
+    28
    ]
   },
   {
@@ -87,17 +116,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T10:05:00+00:00",
-   "id": 7,
-   "related": []
-  },
-  {
-   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-25T10:00:50+00:00",
-   "id": 8,
+   "id": 10,
    "related": []
   },
   {
@@ -107,9 +126,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-24T21:03:00+00:00",
-   "id": 9,
+   "id": 11,
    "related": [
-    13
+    14
    ]
   },
   {
@@ -119,7 +138,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-24T21:00:00+00:00",
-   "id": 10,
+   "id": 12,
    "related": [
     33,
     22
@@ -132,17 +151,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-24T20:30:00+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-24T19:30:00+00:00",
-   "id": 12,
+   "id": 13,
    "related": []
   },
   {
@@ -152,21 +161,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-24T19:09:46+00:00",
-   "id": 13,
-   "related": [
-    9
-   ]
-  },
-  {
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-24T19:08:00+00:00",
    "id": 14,
    "related": [
-    24
+    11
    ]
   },
   {
@@ -179,8 +176,7 @@
    "id": 15,
    "related": [
     19,
-    16,
-    37
+    16
    ]
   },
   {
@@ -230,8 +226,7 @@
    "id": 19,
    "related": [
     16,
-    15,
-    37
+    15
    ]
   },
   {
@@ -264,7 +259,7 @@
    "id": 22,
    "related": [
     16,
-    10
+    12
    ]
   },
   {
@@ -275,9 +270,7 @@
    "tier": "주요언론",
    "date": "2026-12-24T06:41:17+00:00",
    "id": 23,
-   "related": [
-    37
-   ]
+   "related": []
   },
   {
    "title": "Chip Stocks Swing On Trump Question",
@@ -288,9 +281,7 @@
    "date": "2026-12-23T21:26:00+00:00",
    "id": 24,
    "related": [
-    16,
-    14,
-    37
+    16
    ]
   },
   {
@@ -336,7 +327,7 @@
    "date": "2026-12-23T15:56:31+00:00",
    "id": 28,
    "related": [
-    6,
+    9,
     16
    ]
   },
@@ -349,7 +340,7 @@
    "date": "2026-12-23T15:55:45+00:00",
    "id": 29,
    "related": [
-    1
+    6
    ]
   },
   {
@@ -393,8 +384,7 @@
    "date": "2026-12-23T13:50:00+00:00",
    "id": 33,
    "related": [
-    10,
-    6
+    12
    ]
   },
   {
@@ -405,9 +395,7 @@
    "tier": "주요언론",
    "date": "2026-12-23T11:36:00+00:00",
    "id": 34,
-   "related": [
-    37
-   ]
+   "related": []
   },
   {
    "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
@@ -428,21 +416,6 @@
    "date": "2026-12-23T05:07:39+00:00",
    "id": 36,
    "related": []
-  },
-  {
-   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-   "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-23T01:11:17+00:00",
-   "id": 37,
-   "related": [
-    23,
-    15,
-    19,
-    24
-   ]
   }
  ]
 }
