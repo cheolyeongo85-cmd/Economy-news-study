@@ -1,14 +1,86 @@
 {
- "updated": "2026-12-26T02:00:29.962465+00:00",
+ "updated": "2026-12-26T16:43:45.894680+00:00",
  "items": [
+  {
+   "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T15:42:00+00:00",
+   "id": 0,
+   "related": []
+  },
+  {
+   "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+   "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-26T15:31:45+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T15:10:00+00:00",
+   "id": 2,
+   "related": [
+    9
+   ]
+  },
+  {
+   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T14:04:00+00:00",
+   "id": 3,
+   "related": []
+  },
+  {
+   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T13:01:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T12:35:00+00:00",
+   "id": 5,
+   "related": []
+  },
+  {
+   "title": "Do We Really Need All Those Pickleball Courts?",
+   "summary": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
+   "link": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-26T10:01:08+00:00",
+   "id": 6,
+   "related": []
+  },
   {
    "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
    "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
    "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-25T22:56:26+00:00",
-   "id": 0,
+   "date": "2026-12-25T22:56:27+00:00",
+   "id": 7,
    "related": []
   },
   {
@@ -18,7 +90,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T20:30:00+00:00",
-   "id": 1,
+   "id": 8,
    "related": []
   },
   {
@@ -28,8 +100,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T20:12:00+00:00",
-   "id": 2,
-   "related": []
+   "id": 9,
+   "related": [
+    2
+   ]
   },
   {
    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -38,7 +112,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T19:15:00+00:00",
-   "id": 3,
+   "id": 10,
    "related": []
   },
   {
@@ -48,7 +122,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T18:33:00+00:00",
-   "id": 4,
+   "id": 11,
    "related": []
   },
   {
@@ -58,7 +132,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T15:34:32+00:00",
-   "id": 5,
+   "id": 12,
    "related": []
   },
   {
@@ -68,10 +142,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T15:19:00+00:00",
-   "id": 6,
-   "related": [
-    29
-   ]
+   "id": 13,
+   "related": []
   },
   {
    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -80,22 +152,8 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-25T13:30:00+00:00",
-   "id": 7,
-   "related": [
-    8
-   ]
-  },
-  {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T11:30:00+00:00",
-   "id": 8,
-   "related": [
-    7
-   ]
+   "id": 14,
+   "related": []
   },
   {
    "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
@@ -104,67 +162,8 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T10:30:00+00:00",
-   "id": 9,
-   "related": [
-    28
-   ]
-  },
-  {
-   "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-   "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-   "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T10:05:00+00:00",
-   "id": 10,
+   "id": 15,
    "related": []
-  },
-  {
-   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-24T21:03:00+00:00",
-   "id": 11,
-   "related": [
-    14
-   ]
-  },
-  {
-   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-24T21:00:00+00:00",
-   "id": 12,
-   "related": [
-    33,
-    22
-   ]
-  },
-  {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-24T20:30:00+00:00",
-   "id": 13,
-   "related": []
-  },
-  {
-   "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-   "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-   "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-24T19:09:46+00:00",
-   "id": 14,
-   "related": [
-    11
-   ]
   },
   {
    "title": "U.S. Stocks Climb as Santa Rally Window Opens",
@@ -173,11 +172,23 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T18:42:00+00:00",
-   "id": 15,
+   "id": 16,
    "related": [
-    19,
-    16
+    21,
+    22,
+    18,
+    28
    ]
+  },
+  {
+   "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
+   "summary": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T18:37:00+00:00",
+   "id": 17,
+   "related": []
   },
   {
    "title": "Trade Truce Helps Extend Stock Rally",
@@ -186,12 +197,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T18:21:00+00:00",
-   "id": 16,
+   "id": 18,
    "related": [
-    19,
-    15,
-    24,
-    22
+    22,
+    21,
+    16,
+    29
    ]
   },
   {
@@ -201,9 +212,9 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-24T17:34:55+00:00",
-   "id": 17,
+   "id": 19,
    "related": [
-    31
+    23
    ]
   },
   {
@@ -213,8 +224,22 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-24T16:34:28+00:00",
-   "id": 18,
+   "id": 20,
    "related": []
+  },
+  {
+   "title": "Stocks Rise After U.S., China Extend Trade Truce",
+   "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T15:34:00+00:00",
+   "id": 21,
+   "related": [
+    16,
+    22,
+    18
+   ]
   },
   {
    "title": "Four Charts That Defined Investing This Year",
@@ -223,10 +248,23 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T11:21:00+00:00",
-   "id": 19,
+   "id": 22,
    "related": [
-    16,
-    15
+    18,
+    21,
+    16
+   ]
+  },
+  {
+   "title": "FTSE 100 Set for Sixth Straight Year of Gains",
+   "summary": "The FTSE 100 index is set for a sixth straight year of gains, a feat achieved just once before, according to Wealth Club.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T11:15:00+00:00",
+   "id": 23,
+   "related": [
+    19
    ]
   },
   {
@@ -236,7 +274,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:44:00+00:00",
-   "id": 20,
+   "id": 24,
    "related": []
   },
   {
@@ -246,7 +284,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:30:00+00:00",
-   "id": 21,
+   "id": 25,
    "related": []
   },
   {
@@ -256,10 +294,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:30:00+00:00",
-   "id": 22,
+   "id": 26,
    "related": [
-    16,
-    12
+    18
    ]
   },
   {
@@ -269,8 +306,21 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-24T06:41:17+00:00",
-   "id": 23,
+   "id": 27,
    "related": []
+  },
+  {
+   "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+   "summary": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.",
+   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T05:29:00+00:00",
+   "id": 28,
+   "related": [
+    16,
+    29
+   ]
   },
   {
    "title": "Chip Stocks Swing On Trump Question",
@@ -279,9 +329,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T21:26:00+00:00",
-   "id": 24,
+   "id": 29,
    "related": [
-    16
+    18,
+    28
    ]
   },
   {
@@ -291,9 +342,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T17:31:00+00:00",
-   "id": 25,
+   "id": 30,
    "related": [
-    26
+    31
    ]
   },
   {
@@ -303,9 +354,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-23T17:26:00+00:00",
-   "id": 26,
+   "id": 31,
    "related": [
-    25
+    30
    ]
   },
   {
@@ -315,106 +366,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-23T17:22:48+00:00",
-   "id": 27,
-   "related": []
-  },
-  {
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:56:31+00:00",
-   "id": 28,
-   "related": [
-    9,
-    16
-   ]
-  },
-  {
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:55:45+00:00",
-   "id": 29,
-   "related": [
-    6
-   ]
-  },
-  {
-   "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
-   "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
-   "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:45:40+00:00",
-   "id": 30,
-   "related": []
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:16:06+00:00",
-   "id": 31,
-   "related": [
-    17
-   ]
-  },
-  {
-   "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-   "summary": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
-   "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T15:03:00+00:00",
    "id": 32,
-   "related": []
-  },
-  {
-   "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
-   "summary": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
-   "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T13:50:00+00:00",
-   "id": 33,
-   "related": [
-    12
-   ]
-  },
-  {
-   "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T11:36:00+00:00",
-   "id": 34,
-   "related": []
-  },
-  {
-   "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
-   "summary": "Shares have cooled after a spectacular rally, but rising threats from Russia and growing demand for air defense and military technology could fuel another wave of growth.",
-   "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T10:30:00+00:00",
-   "id": 35,
-   "related": []
-  },
-  {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "source": "CNBC Economy",
-   "tier": "주요언론",
-   "date": "2026-12-23T05:07:39+00:00",
-   "id": 36,
    "related": []
   }
  ]
