@@ -1,15 +1,111 @@
 {
- "updated": "2026-12-26T16:43:45.894680+00:00",
+ "updated": "2026-12-27T01:10:23.485392+00:00",
  "items": [
   {
-   "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2026-12-26T15:42:00+00:00",
+   "date": "2026-12-26T19:58:00+00:00",
    "id": 0,
    "related": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T19:30:00+00:00",
+   "id": 1,
+   "related": [
+    9
+   ]
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T19:15:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:45:00+00:00",
+   "id": 3,
+   "related": []
+  },
+  {
+   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+   "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:38:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:30:00+00:00",
+   "id": 5,
+   "related": []
+  },
+  {
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:15:00+00:00",
+   "id": 6,
+   "related": []
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:12:00+00:00",
+   "id": 7,
+   "related": [
+    22
+   ]
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T18:00:00+00:00",
+   "id": 8,
+   "related": []
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-26T17:56:00+00:00",
+   "id": 9,
+   "related": [
+    1
+   ]
   },
   {
    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -18,49 +114,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-26T15:31:45+00:00",
-   "id": 1,
-   "related": []
-  },
-  {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-26T15:10:00+00:00",
-   "id": 2,
-   "related": [
-    9
-   ]
-  },
-  {
-   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-26T14:04:00+00:00",
-   "id": 3,
-   "related": []
-  },
-  {
-   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-26T13:01:00+00:00",
-   "id": 4,
-   "related": []
-  },
-  {
-   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-26T12:35:00+00:00",
-   "id": 5,
+   "id": 10,
    "related": []
   },
   {
@@ -70,7 +124,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-26T10:01:08+00:00",
-   "id": 6,
+   "id": 11,
    "related": []
   },
   {
@@ -80,49 +134,17 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T22:56:27+00:00",
-   "id": 7,
+   "id": 12,
    "related": []
   },
   {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Opinion | The Benefit of High Credit-Card Interest",
+   "summary": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
+   "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-25T20:30:00+00:00",
-   "id": 8,
-   "related": []
-  },
-  {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T20:12:00+00:00",
-   "id": 9,
-   "related": [
-    2
-   ]
-  },
-  {
-   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T19:15:00+00:00",
-   "id": 10,
-   "related": []
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T18:33:00+00:00",
-   "id": 11,
+   "date": "2026-12-25T20:00:00+00:00",
+   "id": 13,
    "related": []
   },
   {
@@ -132,7 +154,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T15:34:32+00:00",
-   "id": 12,
+   "id": 14,
    "related": []
   },
   {
@@ -142,17 +164,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T15:19:00+00:00",
-   "id": 13,
-   "related": []
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-25T13:30:00+00:00",
-   "id": 14,
+   "id": 15,
    "related": []
   },
   {
@@ -162,7 +174,17 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T10:30:00+00:00",
-   "id": 15,
+   "id": 16,
+   "related": []
+  },
+  {
+   "title": "Basic Materials Roundup: Market Talk",
+   "summary": "Find insight on gold futures and more in the latest Market Talks covering Basic Materials.",
+   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T22:32:00+00:00",
+   "id": 17,
    "related": []
   },
   {
@@ -172,12 +194,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T18:42:00+00:00",
-   "id": 16,
+   "id": 18,
    "related": [
-    21,
-    22,
-    18,
-    28
+    24,
+    25,
+    20,
+    31
    ]
   },
   {
@@ -187,7 +209,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T18:37:00+00:00",
-   "id": 17,
+   "id": 19,
    "related": []
   },
   {
@@ -197,11 +219,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T18:21:00+00:00",
-   "id": 18,
+   "id": 20,
    "related": [
-    22,
-    21,
-    16,
+    25,
+    24,
+    18,
     29
    ]
   },
@@ -212,9 +234,22 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-24T17:34:55+00:00",
-   "id": 19,
+   "id": 21,
    "related": [
-    23
+    26
+   ]
+  },
+  {
+   "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+   "summary": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
+   "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-24T16:50:00+00:00",
+   "id": 22,
+   "related": [
+    7,
+    31
    ]
   },
   {
@@ -224,7 +259,7 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-24T16:34:28+00:00",
-   "id": 20,
+   "id": 23,
    "related": []
   },
   {
@@ -234,11 +269,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T15:34:00+00:00",
-   "id": 21,
+   "id": 24,
    "related": [
-    16,
-    22,
-    18
+    18,
+    25,
+    20
    ]
   },
   {
@@ -248,11 +283,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T11:21:00+00:00",
-   "id": 22,
+   "id": 25,
    "related": [
-    18,
-    21,
-    16
+    20,
+    24,
+    18
    ]
   },
   {
@@ -262,9 +297,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T11:15:00+00:00",
-   "id": 23,
+   "id": 26,
    "related": [
-    19
+    21
    ]
   },
   {
@@ -274,7 +309,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:44:00+00:00",
-   "id": 24,
+   "id": 27,
    "related": []
   },
   {
@@ -284,7 +319,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:30:00+00:00",
-   "id": 25,
+   "id": 28,
    "related": []
   },
   {
@@ -294,9 +329,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T10:30:00+00:00",
-   "id": 26,
+   "id": 29,
    "related": [
-    18
+    20
    ]
   },
   {
@@ -306,7 +341,7 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-24T06:41:17+00:00",
-   "id": 27,
+   "id": 30,
    "related": []
   },
   {
@@ -316,58 +351,11 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-24T05:29:00+00:00",
-   "id": 28,
-   "related": [
-    16,
-    29
-   ]
-  },
-  {
-   "title": "Chip Stocks Swing On Trump Question",
-   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T21:26:00+00:00",
-   "id": 29,
-   "related": [
-    18,
-    28
-   ]
-  },
-  {
-   "title": "Auto & Transport Roundup: Market Talk",
-   "summary": "Find insight on J&T Express, Japanese production and more in the latest Market Talks covering Auto and Transport.",
-   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T17:31:00+00:00",
-   "id": 30,
-   "related": [
-    31
-   ]
-  },
-  {
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on Anthropic, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-23T17:26:00+00:00",
    "id": 31,
    "related": [
-    30
+    18,
+    22
    ]
-  },
-  {
-   "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-   "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-   "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-23T17:22:48+00:00",
-   "id": 32,
-   "related": []
   }
  ]
 }
