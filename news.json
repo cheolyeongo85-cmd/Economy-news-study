@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-27T17:12:42.281589+00:00",
+ "updated": "2026-12-28T01:56:11.889100+00:00",
  "items": [
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-28T01:22:23+00:00",
+   "id": 0,
+   "related": [
+    23
+   ]
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T01:02:00+00:00",
+   "id": 1,
+   "related": [
+    13
+   ]
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T00:30:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+   "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T00:29:00+00:00",
+   "id": 3,
+   "related": [
+    5,
+    17
+   ]
+  },
+  {
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T00:15:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+   "summary": "Oil fell amid year-end-holiday-thinned trade, but may be supported by tensions in the Middle East.",
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-27T23:55:00+00:00",
+   "id": 5,
+   "related": [
+    3
+   ]
+  },
+  {
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-27T22:56:00+00:00",
+   "id": 6,
+   "related": []
+  },
+  {
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-27T21:54:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+   "summary": "A South Carolina state judge usurps the authority of a British company’s board.",
+   "link": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-27T21:42:00+00:00",
+   "id": 8,
+   "related": [
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Opinion | How Founder CEOs Avoid Accountability",
+   "summary": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
+   "link": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-27T21:38:00+00:00",
+   "id": 9,
+   "related": [
+    8,
+    10
+   ]
+  },
+  {
+   "title": "Opinion | A Proxy Adviser Conflict Exposed",
+   "summary": "A new House report reveals how ISS exploits its market power.",
+   "link": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-27T20:45:00+00:00",
+   "id": 10,
+   "related": [
+    9,
+    8
+   ]
+  },
+  {
+   "title": "Opinion | Rhode Island’s Pension Reform Success",
+   "summary": "Gina Raimondo dared to make changes that helped workers and taxpayers.",
+   "link": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-27T20:40:00+00:00",
+   "id": 11,
+   "related": []
+  },
+  {
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-27T18:29:00+00:00",
+   "id": 12,
+   "related": [
+    17
+   ]
+  },
   {
    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
@@ -8,9 +158,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-27T17:00:00+00:00",
-   "id": 0,
+   "id": 13,
    "related": [
-    14
+    1
    ]
   },
   {
@@ -20,10 +170,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T16:49:00+00:00",
-   "id": 1,
+   "id": 14,
    "related": [
-    16,
-    10
+    23,
+    18
    ]
   },
   {
@@ -33,7 +183,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-27T16:45:00+00:00",
-   "id": 2,
+   "id": 15,
    "related": []
   },
   {
@@ -43,17 +193,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-27T16:25:00+00:00",
-   "id": 3,
-   "related": []
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T15:30:00+00:00",
-   "id": 4,
+   "id": 16,
    "related": []
   },
   {
@@ -63,56 +203,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-27T15:25:00+00:00",
-   "id": 5,
+   "id": 17,
    "related": [
-    23,
-    9
-   ]
-  },
-  {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T14:15:00+00:00",
-   "id": 6,
-   "related": []
-  },
-  {
-   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T14:00:00+00:00",
-   "id": 7,
-   "related": [
-    27,
-    16
-   ]
-  },
-  {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T13:15:00+00:00",
-   "id": 8,
-   "related": []
-  },
-  {
-   "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-   "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T13:15:00+00:00",
-   "id": 9,
-   "related": [
-    24,
-    5
+    12,
+    30,
+    3
    ]
   },
   {
@@ -122,9 +217,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T12:18:00+00:00",
-   "id": 10,
+   "id": 18,
    "related": [
-    1
+    14
    ]
   },
   {
@@ -134,7 +229,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T10:30:00+00:00",
-   "id": 11,
+   "id": 19,
    "related": []
   },
   {
@@ -144,7 +239,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T10:30:00+00:00",
-   "id": 12,
+   "id": 20,
    "related": []
   },
   {
@@ -153,21 +248,9 @@
    "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-27T10:00:40+00:00",
-   "id": 13,
+   "date": "2026-12-27T10:00:41+00:00",
+   "id": 21,
    "related": []
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T06:27:00+00:00",
-   "id": 14,
-   "related": [
-    0
-   ]
   },
   {
    "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
@@ -176,7 +259,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T02:00:00+00:00",
-   "id": 15,
+   "id": 22,
    "related": []
   },
   {
@@ -186,10 +269,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T02:00:00+00:00",
-   "id": 16,
+   "id": 23,
    "related": [
-    1,
-    7
+    14,
+    0
    ]
   },
   {
@@ -199,7 +282,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-26T15:31:45+00:00",
-   "id": 17,
+   "id": 24,
    "related": []
   },
   {
@@ -209,7 +292,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-26T10:01:08+00:00",
-   "id": 18,
+   "id": 25,
    "related": []
   },
   {
@@ -219,7 +302,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T22:56:27+00:00",
-   "id": 19,
+   "id": 26,
    "related": []
   },
   {
@@ -229,7 +312,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T20:00:00+00:00",
-   "id": 20,
+   "id": 27,
    "related": []
   },
   {
@@ -239,7 +322,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T15:34:32+00:00",
-   "id": 21,
+   "id": 28,
    "related": []
   },
   {
@@ -249,7 +332,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T15:19:00+00:00",
-   "id": 22,
+   "id": 29,
    "related": []
   },
   {
@@ -259,90 +342,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-25T10:30:00+00:00",
-   "id": 23,
-   "related": [
-    5
-   ]
-  },
-  {
-   "title": "Basic Materials Roundup: Market Talk",
-   "summary": "Find insight on gold futures and more in the latest Market Talks covering Basic Materials.",
-   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T22:32:00+00:00",
-   "id": 24,
-   "related": [
-    9,
-    26
-   ]
-  },
-  {
-   "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
-   "summary": "Crude futures ended the holiday-shortened week moderately higher as easing concerns about Middle East military escalation offset worries about increased attacks on shipping in the Persian Gulf.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T19:17:00+00:00",
-   "id": 25,
-   "related": []
-  },
-  {
-   "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
-   "summary": "U.S. natural gas futures fell for a second straight session with the market looking past the Christmas holiday to relatively mild weather expected into early January.",
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T18:53:00+00:00",
-   "id": 26,
-   "related": [
-    24
-   ]
-  },
-  {
-   "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-   "summary": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T18:42:00+00:00",
-   "id": 27,
-   "related": [
-    29,
-    7
-   ]
-  },
-  {
-   "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
-   "summary": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T18:37:00+00:00",
-   "id": 28,
-   "related": []
-  },
-  {
-   "title": "Trade Truce Helps Extend Stock Rally",
-   "summary": "Plus, Anthropic gains and yields stay high",
-   "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-24T18:21:00+00:00",
-   "id": 29,
-   "related": [
-    27
-   ]
-  },
-  {
-   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-24T17:34:55+00:00",
    "id": 30,
-   "related": []
+   "related": [
+    17
+   ]
   }
  ]
 }
