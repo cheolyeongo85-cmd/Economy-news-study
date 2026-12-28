@@ -1,166 +1,353 @@
 {
- "updated": "2026-12-28T01:56:11.889100+00:00",
+ "updated": "2026-12-28T21:16:23.033815+00:00",
  "items": [
+  {
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T20:59:00+00:00",
+   "id": 0,
+   "related": [
+    14
+   ]
+  },
+  {
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T20:55:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+   "summary": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil.",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T19:49:00+00:00",
+   "id": 2,
+   "related": [
+    22,
+    24,
+    17,
+    7
+   ]
+  },
+  {
+   "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "summary": "When picking dividend stocks, look beyond simply the yield",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T19:31:00+00:00",
+   "id": 3,
+   "related": [
+    24,
+    19,
+    22,
+    2
+   ]
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T19:15:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-28T19:03:14+00:00",
+   "id": 5,
+   "related": [
+    25,
+    24
+   ]
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T19:00:00+00:00",
+   "id": 6,
+   "related": [
+    8
+   ]
+  },
+  {
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T18:13:00+00:00",
+   "id": 7,
+   "related": [
+    24,
+    22,
+    2,
+    19
+   ]
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T17:45:00+00:00",
+   "id": 8,
+   "related": [
+    6,
+    12
+   ]
+  },
+  {
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T17:31:11+00:00",
+   "id": 9,
+   "related": [
+    20
+   ]
+  },
+  {
+   "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+   "summary": "The precious metal usually fell with the S&P 500 since September.",
+   "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T17:23:00+00:00",
+   "id": 10,
+   "related": [
+    20,
+    21
+   ]
+  },
+  {
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T17:06:00+00:00",
+   "id": 11,
+   "related": []
+  },
+  {
+   "title": "The retirement cost families aren’t talking about",
+   "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
+   "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T16:55:00+00:00",
+   "id": 12,
+   "related": [
+    13,
+    8
+   ]
+  },
+  {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-28T15:58:00+00:00",
+   "id": 13,
+   "related": [
+    12
+   ]
+  },
+  {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T14:33:25+00:00",
+   "id": 14,
+   "related": [
+    0,
+    22,
+    7
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+   "summary": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
+   "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T14:15:00+00:00",
+   "id": 15,
+   "related": []
+  },
+  {
+   "title": "Profiting From Wild Swings in Asian Markets",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T11:31:00+00:00",
+   "id": 16,
+   "related": []
+  },
+  {
+   "title": "Trump’s Military Attack on Cuba",
+   "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
+   "link": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T11:01:00+00:00",
+   "id": 17,
+   "related": [
+    22,
+    2,
+    7,
+    24
+   ]
+  },
+  {
+   "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+   "summary": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+   "link": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T10:30:00+00:00",
+   "id": 18,
+   "related": [
+    28
+   ]
+  },
+  {
+   "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+   "summary": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones.",
+   "link": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T10:30:00+00:00",
+   "id": 19,
+   "related": [
+    7,
+    3,
+    24,
+    22
+   ]
+  },
+  {
+   "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+   "summary": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
+   "link": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T10:30:00+00:00",
+   "id": 20,
+   "related": [
+    21,
+    10,
+    22,
+    9
+   ]
+  },
+  {
+   "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "summary": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
+   "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-28T10:01:52+00:00",
+   "id": 21,
+   "related": [
+    20,
+    10,
+    22
+   ]
+  },
+  {
+   "title": "Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower",
+   "summary": "Trump's decision not to veto legislation weighs on semiconductor stocks",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T09:45:58+00:00",
+   "id": 22,
+   "related": [
+    2,
+    17,
+    7,
+    20
+   ]
+  },
+  {
+   "title": "Hotel Stocks Mostly Up After Cuba Strikes",
+   "summary": "Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient after the U.S. launched strikes on Cuba.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T09:40:00+00:00",
+   "id": 23,
+   "related": [
+    24,
+    22,
+    2
+   ]
+  },
+  {
+   "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+   "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
+   "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T05:12:00+00:00",
+   "id": 24,
+   "related": [
+    2,
+    7,
+    3,
+    19
+   ]
+  },
+  {
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "source": "CNBC Economy",
+   "tier": "주요언론",
+   "date": "2026-12-28T03:51:54+00:00",
+   "id": 25,
+   "related": [
+    22,
+    5
+   ]
+  },
   {
    "title": "Japan’s megabanks are betting billions on India’s credit boom",
    "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "source": "CNBC Economy",
    "tier": "주요언론",
-   "date": "2026-12-28T01:22:23+00:00",
-   "id": 0,
+   "date": "2026-12-28T02:01:54+00:00",
+   "id": 26,
    "related": [
-    23
-   ]
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-28T01:02:00+00:00",
-   "id": 1,
-   "related": [
-    13
-   ]
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-28T00:30:00+00:00",
-   "id": 2,
-   "related": []
-  },
-  {
-   "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
-   "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T00:29:00+00:00",
-   "id": 3,
-   "related": [
-    5,
-    17
-   ]
-  },
-  {
-   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-28T00:15:00+00:00",
-   "id": 4,
-   "related": []
-  },
-  {
-   "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
-   "summary": "Oil fell amid year-end-holiday-thinned trade, but may be supported by tensions in the Middle East.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T23:55:00+00:00",
-   "id": 5,
-   "related": [
-    3
-   ]
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T22:56:00+00:00",
-   "id": 6,
-   "related": []
-  },
-  {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T21:54:00+00:00",
-   "id": 7,
-   "related": []
-  },
-  {
-   "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
-   "summary": "A South Carolina state judge usurps the authority of a British company’s board.",
-   "link": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T21:42:00+00:00",
-   "id": 8,
-   "related": [
-    9,
-    10
-   ]
-  },
-  {
-   "title": "Opinion | How Founder CEOs Avoid Accountability",
-   "summary": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
-   "link": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T21:38:00+00:00",
-   "id": 9,
-   "related": [
-    8,
-    10
-   ]
-  },
-  {
-   "title": "Opinion | A Proxy Adviser Conflict Exposed",
-   "summary": "A new House report reveals how ISS exploits its market power.",
-   "link": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T20:45:00+00:00",
-   "id": 10,
-   "related": [
-    9,
-    8
-   ]
-  },
-  {
-   "title": "Opinion | Rhode Island’s Pension Reform Success",
-   "summary": "Gina Raimondo dared to make changes that helped workers and taxpayers.",
-   "link": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T20:40:00+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T18:29:00+00:00",
-   "id": 12,
-   "related": [
-    17
-   ]
-  },
-  {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T17:00:00+00:00",
-   "id": 13,
-   "related": [
-    1
+    31
    ]
   },
   {
@@ -170,44 +357,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T16:49:00+00:00",
-   "id": 14,
+   "id": 27,
    "related": [
-    23,
-    18
-   ]
-  },
-  {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T16:45:00+00:00",
-   "id": 15,
-   "related": []
-  },
-  {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
-   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T16:25:00+00:00",
-   "id": 16,
-   "related": []
-  },
-  {
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-27T15:25:00+00:00",
-   "id": 17,
-   "related": [
-    12,
-    30,
-    3
+    31,
+    28
    ]
   },
   {
@@ -217,9 +370,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T12:18:00+00:00",
-   "id": 18,
+   "id": 28,
    "related": [
-    14
+    27,
+    18
    ]
   },
   {
@@ -229,17 +383,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T10:30:00+00:00",
-   "id": 19,
-   "related": []
-  },
-  {
-   "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-   "summary": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
-   "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T10:30:00+00:00",
-   "id": 20,
+   "id": 29,
    "related": []
   },
   {
@@ -249,17 +393,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-27T10:00:41+00:00",
-   "id": 21,
-   "related": []
-  },
-  {
-   "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
-   "summary": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
-   "link": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T02:00:00+00:00",
-   "id": 22,
+   "id": 30,
    "related": []
   },
   {
@@ -269,10 +403,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T02:00:00+00:00",
-   "id": 23,
+   "id": 31,
    "related": [
-    14,
-    0
+    27,
+    26
    ]
   },
   {
@@ -281,8 +415,8 @@
    "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-26T15:31:45+00:00",
-   "id": 24,
+   "date": "2026-12-26T15:31:46+00:00",
+   "id": 32,
    "related": []
   },
   {
@@ -292,7 +426,7 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-26T10:01:08+00:00",
-   "id": 25,
+   "id": 33,
    "related": []
   },
   {
@@ -302,50 +436,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-25T22:56:27+00:00",
-   "id": 26,
+   "id": 34,
    "related": []
-  },
-  {
-   "title": "Opinion | The Benefit of High Credit-Card Interest",
-   "summary": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
-   "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-25T20:00:00+00:00",
-   "id": 27,
-   "related": []
-  },
-  {
-   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-   "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-   "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-25T15:34:32+00:00",
-   "id": 28,
-   "related": []
-  },
-  {
-   "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-   "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-25T15:19:00+00:00",
-   "id": 29,
-   "related": []
-  },
-  {
-   "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-   "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
-   "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-25T10:30:00+00:00",
-   "id": 30,
-   "related": [
-    17
-   ]
   }
  ]
 }
