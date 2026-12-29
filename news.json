@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-28T21:16:23.033815+00:00",
+ "updated": "2026-12-29T04:07:15.817322+00:00",
  "items": [
+  {
+   "title": "Singapore Dollar Consolidates Amid Holiday-Thinned Trading",
+   "summary": "The Singapore dollar consolidated against its U.S. counterpart amid year-end-holiday-thinned trading.",
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-29T03:28:00+00:00",
+   "id": 0,
+   "related": [
+    24
+   ]
+  },
+  {
+   "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+   "summary": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies.",
+   "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-29T03:00:00+00:00",
+   "id": 1,
+   "related": [
+    21
+   ]
+  },
+  {
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-29T02:39:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
+   "summary": "Asian equities rose Tuesday morning amid hopes that the U.S. attack on Cuba will not escalate into a broader conflict.",
+   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-29T02:09:00+00:00",
+   "id": 3,
+   "related": [
+    5,
+    12,
+    8,
+    23
+   ]
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-29T01:30:00+00:00",
+   "id": 4,
+   "related": []
+  },
+  {
+   "title": "Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won’t Escalate",
+   "summary": "The Nikkei Stock Average rose 0.7% in early trade on hopes that the U.S. strike on Cuba won’t escalate into a larger conflict.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-29T01:24:00+00:00",
+   "id": 5,
+   "related": [
+    3,
+    8,
+    27,
+    9
+   ]
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-29T01:15:00+00:00",
+   "id": 6,
+   "related": [
+    18
+   ]
+  },
+  {
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-29T00:50:00+00:00",
+   "id": 7,
+   "related": []
+  },
+  {
+   "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+   "summary": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T21:39:00+00:00",
+   "id": 8,
+   "related": [
+    27,
+    12,
+    5,
+    9
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
+   "summary": "Treasury yields were little changed as investors avoided riskier trades following a strike on a Cuban military facility.",
+   "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-28T21:14:00+00:00",
+   "id": 9,
+   "related": [
+    8,
+    12,
+    5,
+    23
+   ]
+  },
   {
    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
    "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
@@ -8,9 +134,10 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T20:59:00+00:00",
-   "id": 0,
+   "id": 10,
    "related": [
-    14
+    22,
+    16
    ]
   },
   {
@@ -20,7 +147,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T20:55:00+00:00",
-   "id": 1,
+   "id": 11,
    "related": []
   },
   {
@@ -30,12 +157,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T19:49:00+00:00",
-   "id": 2,
+   "id": 12,
    "related": [
-    22,
-    24,
-    17,
-    7
+    27,
+    8,
+    23,
+    17
    ]
   },
   {
@@ -45,12 +172,12 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T19:31:00+00:00",
-   "id": 3,
+   "id": 13,
    "related": [
-    24,
-    19,
-    22,
-    2
+    25,
+    27,
+    12,
+    17
    ]
   },
   {
@@ -60,7 +187,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T19:15:00+00:00",
-   "id": 4,
+   "id": 14,
    "related": []
   },
   {
@@ -70,22 +197,21 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-28T19:03:14+00:00",
-   "id": 5,
+   "id": 15,
    "related": [
-    25,
-    24
+    28
    ]
   },
   {
-   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
+   "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress.",
+   "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-28T19:00:00+00:00",
-   "id": 6,
+   "date": "2026-12-28T18:31:00+00:00",
+   "id": 16,
    "related": [
-    8
+    10
    ]
   },
   {
@@ -95,12 +221,12 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T18:13:00+00:00",
-   "id": 7,
+   "id": 17,
    "related": [
-    24,
-    22,
-    2,
-    19
+    27,
+    12,
+    25,
+    23
    ]
   },
   {
@@ -110,10 +236,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2026-12-28T17:45:00+00:00",
-   "id": 8,
+   "id": 18,
    "related": [
-    6,
-    12
+    6
    ]
   },
   {
@@ -123,9 +248,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-28T17:31:11+00:00",
-   "id": 9,
+   "id": 19,
    "related": [
-    20
+    5
    ]
   },
   {
@@ -135,45 +260,23 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T17:23:00+00:00",
-   "id": 10,
+   "id": 20,
    "related": [
-    20,
-    21
+    26
    ]
   },
   {
-   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal",
+   "summary": "The lower midmarket private-equity firm is exiting its stake after about four years.",
+   "link": "https://www.wsj.com/pro/private-equity/trivest-partners-sells-linebridge-stake-to-gryphon-investors-as-part-of-835-million-deal-7418f8c0?mod=rss_markets_main",
+   "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-28T17:06:00+00:00",
-   "id": 11,
-   "related": []
-  },
-  {
-   "title": "The retirement cost families aren’t talking about",
-   "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-   "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-28T16:55:00+00:00",
-   "id": 12,
+   "date": "2026-12-28T15:00:00+00:00",
+   "id": 21,
    "related": [
-    13,
-    8
-   ]
-  },
-  {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-28T15:58:00+00:00",
-   "id": 13,
-   "related": [
-    12
+    8,
+    1,
+    26
    ]
   },
   {
@@ -183,32 +286,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-28T14:33:25+00:00",
-   "id": 14,
+   "id": 22,
    "related": [
-    0,
-    22,
-    7
+    10,
+    27,
+    17
    ]
-  },
-  {
-   "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
-   "summary": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
-   "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T14:15:00+00:00",
-   "id": 15,
-   "related": []
-  },
-  {
-   "title": "Profiting From Wild Swings in Asian Markets",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T11:31:00+00:00",
-   "id": 16,
-   "related": []
   },
   {
    "title": "Trump’s Military Attack on Cuba",
@@ -217,12 +300,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T11:01:00+00:00",
-   "id": 17,
+   "id": 23,
    "related": [
-    22,
-    2,
-    7,
-    24
+    27,
+    12,
+    17,
+    3
    ]
   },
   {
@@ -232,9 +315,9 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T10:30:00+00:00",
-   "id": 18,
+   "id": 24,
    "related": [
-    28
+    0
    ]
   },
   {
@@ -244,27 +327,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T10:30:00+00:00",
-   "id": 19,
+   "id": 25,
    "related": [
-    7,
-    3,
-    24,
-    22
-   ]
-  },
-  {
-   "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
-   "summary": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
-   "link": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T10:30:00+00:00",
-   "id": 20,
-   "related": [
-    21,
-    10,
-    22,
-    9
+    17,
+    13,
+    27,
+    12
    ]
   },
   {
@@ -274,55 +342,26 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-28T10:01:52+00:00",
-   "id": 21,
+   "id": 26,
    "related": [
     20,
-    10,
-    22
+    27,
+    21
    ]
   },
   {
-   "title": "Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower",
+   "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
    "summary": "Trump's decision not to veto legislation weighs on semiconductor stocks",
    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T09:45:58+00:00",
-   "id": 22,
+   "id": 27,
    "related": [
-    2,
-    17,
-    7,
-    20
-   ]
-  },
-  {
-   "title": "Hotel Stocks Mostly Up After Cuba Strikes",
-   "summary": "Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient after the U.S. launched strikes on Cuba.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T09:40:00+00:00",
-   "id": 23,
-   "related": [
-    24,
-    22,
-    2
-   ]
-  },
-  {
-   "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
-   "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
-   "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T05:12:00+00:00",
-   "id": 24,
-   "related": [
-    2,
-    7,
-    3,
-    19
+    12,
+    8,
+    23,
+    17
    ]
   },
   {
@@ -332,10 +371,10 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-28T03:51:54+00:00",
-   "id": 25,
+   "id": 28,
    "related": [
-    22,
-    5
+    27,
+    15
    ]
   },
   {
@@ -345,36 +384,8 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-28T02:01:54+00:00",
-   "id": 26,
-   "related": [
-    31
-   ]
-  },
-  {
-   "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
-   "summary": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
-   "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T16:49:00+00:00",
-   "id": 27,
-   "related": [
-    31,
-    28
-   ]
-  },
-  {
-   "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
-   "summary": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
-   "link": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T12:18:00+00:00",
-   "id": 28,
-   "related": [
-    27,
-    18
-   ]
+   "id": 29,
+   "related": []
   },
   {
    "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
@@ -383,7 +394,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-27T10:30:00+00:00",
-   "id": 29,
+   "id": 30,
    "related": []
   },
   {
@@ -393,21 +404,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-27T10:00:41+00:00",
-   "id": 30,
-   "related": []
-  },
-  {
-   "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-   "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-   "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T02:00:00+00:00",
    "id": 31,
-   "related": [
-    27,
-    26
-   ]
+   "related": []
   },
   {
    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -427,16 +425,6 @@
    "tier": "주요언론",
    "date": "2026-12-26T10:01:08+00:00",
    "id": 33,
-   "related": []
-  },
-  {
-   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-25T22:56:27+00:00",
-   "id": 34,
    "related": []
   }
  ]
