@@ -1,18 +1,249 @@
 {
- "updated": "2026-12-30T02:24:42.034723+00:00",
+ "updated": "2026-12-30T18:11:59.971248+00:00",
  "items": [
   {
-   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-   "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
-   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Gain insight on U.S. starter-home sales, bitcoin and more in the latest Market Talks covering financial services.",
+   "link": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
    "source": "WSJ Markets",
    "tier": "주요언론",
-   "date": "2026-12-30T02:12:00+00:00",
+   "date": "2026-12-30T17:34:00+00:00",
    "id": 0,
+   "related": []
+  },
+  {
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T17:15:00+00:00",
+   "id": 1,
+   "related": []
+  },
+  {
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T17:02:00+00:00",
+   "id": 2,
+   "related": []
+  },
+  {
+   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T17:01:00+00:00",
+   "id": 3,
    "related": [
-    7,
-    23,
-    29
+    16,
+    21,
+    30,
+    33
+   ]
+  },
+  {
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T16:41:00+00:00",
+   "id": 4,
+   "related": [
+    12,
+    31,
+    16
+   ]
+  },
+  {
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T16:34:00+00:00",
+   "id": 5,
+   "related": [
+    11
+   ]
+  },
+  {
+   "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+   "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+   "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T16:29:00+00:00",
+   "id": 6,
+   "related": [
+    13,
+    14,
+    27,
+    21
+   ]
+  },
+  {
+   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+   "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T16:04:00+00:00",
+   "id": 7,
+   "related": [
+    8
+   ]
+  },
+  {
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T15:57:00+00:00",
+   "id": 8,
+   "related": [
+    7
+   ]
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T15:56:00+00:00",
+   "id": 9,
+   "related": []
+  },
+  {
+   "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+   "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+   "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T15:33:00+00:00",
+   "id": 10,
+   "related": [
+    11,
+    20,
+    26,
+    16
+   ]
+  },
+  {
+   "title": "Learn how to moneymaxx in the new year",
+   "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+   "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2026-12-30T15:30:00+00:00",
+   "id": 11,
+   "related": [
+    5,
+    10
+   ]
+  },
+  {
+   "title": "The Fed, A.I. and Other Big Questions for 2027",
+   "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+   "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+   "source": "NYT Business",
+   "tier": "주요언론",
+   "date": "2026-12-30T12:16:46+00:00",
+   "id": 12,
+   "related": [
+    4,
+    26,
+    16,
+    21
+   ]
+  },
+  {
+   "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "link": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T11:31:00+00:00",
+   "id": 13,
+   "related": [
+    27,
+    6,
+    21,
+    19
+   ]
+  },
+  {
+   "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+   "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
+   "link": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T11:09:00+00:00",
+   "id": 14,
+   "related": [
+    35,
+    17,
+    6
+   ]
+  },
+  {
+   "title": "Bitcoin Is in Crisis Mode After Losing Half Its Value This Year",
+   "summary": "The biggest and oldest cryptocurrency is about to turn 18—and looks like it’s lost its mojo",
+   "link": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T10:30:00+00:00",
+   "id": 15,
+   "related": [
+    10
+   ]
+  },
+  {
+   "title": "Stock Market Today: Stocks Drop to Session Lows",
+   "summary": "Investors await clues on interest-rate trajectory next year",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T10:08:56+00:00",
+   "id": 16,
+   "related": [
+    3,
+    26,
+    33,
+    4
+   ]
+  },
+  {
+   "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+   "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T09:31:00+00:00",
+   "id": 17,
+   "related": [
+    14
+   ]
+  },
+  {
+   "title": "European Stock Indexes Rise at Open",
+   "summary": "Europe’s stock indexes opened higher. Lower oil prices supported energy-intensive stocks as the continent-wide Stoxx 600 rose 0.3%.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "tier": "주요언론",
+   "date": "2026-12-30T08:37:00+00:00",
+   "id": 18,
+   "related": [
+    20,
+    22,
+    16
    ]
   },
   {
@@ -22,66 +253,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-30T02:00:00+00:00",
-   "id": 1,
+   "id": 19,
    "related": [
-    8,
-    19,
-    16,
-    20
-   ]
-  },
-  {
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-30T01:45:00+00:00",
-   "id": 2,
-   "related": []
-  },
-  {
-   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-30T01:33:00+00:00",
-   "id": 3,
-   "related": []
-  },
-  {
-   "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-30T00:00:00+00:00",
-   "id": 4,
-   "related": [
-    10
-   ]
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T23:45:00+00:00",
-   "id": 5,
-   "related": []
-  },
-  {
-   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T23:11:00+00:00",
-   "id": 6,
-   "related": [
-    19
+    21,
+    13,
+    6,
+    27
    ]
   },
   {
@@ -91,11 +268,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-29T21:35:00+00:00",
-   "id": 7,
+   "id": 20,
    "related": [
-    23,
-    9,
-    0
+    18,
+    22,
+    16,
+    10
    ]
   },
   {
@@ -105,12 +283,12 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-29T21:20:59+00:00",
-   "id": 8,
+   "id": 21,
    "related": [
-    18,
-    16,
-    13,
-    21
+    26,
+    3,
+    27,
+    19
    ]
   },
   {
@@ -120,22 +298,10 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-29T21:02:00+00:00",
-   "id": 9,
+   "id": 22,
    "related": [
-    7,
-    23
-   ]
-  },
-  {
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T19:33:00+00:00",
-   "id": 10,
-   "related": [
-    4
+    20,
+    18
    ]
   },
   {
@@ -145,45 +311,8 @@
    "source": "Federal Reserve",
    "tier": "공식기관",
    "date": "2026-12-29T19:00:00+00:00",
-   "id": 11,
+   "id": 23,
    "related": []
-  },
-  {
-   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-   "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T18:43:00+00:00",
-   "id": 12,
-   "related": []
-  },
-  {
-   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
-   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T18:05:00+00:00",
-   "id": 13,
-   "related": [
-    16,
-    23,
-    8,
-    28
-   ]
-  },
-  {
-   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T17:52:00+00:00",
-   "id": 14,
-   "related": [
-    8
-   ]
   },
   {
    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
@@ -192,25 +321,8 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-29T17:31:00+00:00",
-   "id": 15,
-   "related": [
-    23
-   ]
-  },
-  {
-   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-   "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2026-12-29T17:26:00+00:00",
-   "id": 16,
-   "related": [
-    23,
-    13,
-    8,
-    19
-   ]
+   "id": 24,
+   "related": []
   },
   {
    "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
@@ -219,7 +331,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-29T16:50:00+00:00",
-   "id": 17,
+   "id": 25,
    "related": []
   },
   {
@@ -229,41 +341,12 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-29T14:51:07+00:00",
-   "id": 18,
-   "related": [
-    8,
-    13,
-    33
-   ]
-  },
-  {
-   "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-29T11:50:00+00:00",
-   "id": 19,
+   "id": 26,
    "related": [
     21,
     16,
-    20,
-    8
-   ]
-  },
-  {
-   "title": "How Trump Landed on a Warning Shot for Cuba",
-   "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
-   "link": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-29T11:02:00+00:00",
-   "id": 20,
-   "related": [
-    21,
-    19,
-    16,
-    8
+    12,
+    10
    ]
   },
   {
@@ -273,12 +356,12 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-29T10:30:00+00:00",
-   "id": 21,
+   "id": 27,
    "related": [
-    20,
-    19,
-    8,
-    16
+    13,
+    21,
+    6,
+    19
    ]
   },
   {
@@ -288,42 +371,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-29T10:30:00+00:00",
-   "id": 22,
-   "related": []
-  },
-  {
-   "title": "Stock Market News, Dec. 29, 2026: Treasury Yields Rise, Stocks Slip",
-   "summary": "High borrowing costs and uncertainty around the fate of the AI trade weigh on investors",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-29T09:59:19+00:00",
-   "id": 23,
-   "related": [
-    7,
-    16,
-    13,
-    9
-   ]
-  },
-  {
-   "title": "European Stock Markets Open Higher on Energy Sector Boost",
-   "summary": "European stock markets opened in the green, led by the energy sector on higher oil prices.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-29T08:38:00+00:00",
-   "id": 24,
-   "related": []
-  },
-  {
-   "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
-   "summary": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies.",
-   "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-29T03:00:00+00:00",
-   "id": 25,
+   "id": 28,
    "related": []
   },
   {
@@ -333,20 +381,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-28T19:03:14+00:00",
-   "id": 26,
+   "id": 29,
    "related": [
-    32
+    34
    ]
-  },
-  {
-   "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
-   "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress.",
-   "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-28T18:31:00+00:00",
-   "id": 27,
-   "related": []
   },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -355,12 +393,11 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-28T17:31:11+00:00",
-   "id": 28,
+   "id": 30,
    "related": [
-    13,
+    3,
     16,
-    23,
-    8
+    21
    ]
   },
   {
@@ -370,9 +407,9 @@
    "source": "CNBC Markets",
    "tier": "주요언론",
    "date": "2026-12-28T14:33:25+00:00",
-   "id": 29,
+   "id": 31,
    "related": [
-    0
+    4
    ]
   },
   {
@@ -382,7 +419,7 @@
    "source": "WSJ Markets",
    "tier": "주요언론",
    "date": "2026-12-28T10:30:00+00:00",
-   "id": 30,
+   "id": 32,
    "related": []
   },
   {
@@ -392,11 +429,10 @@
    "source": "NYT Business",
    "tier": "주요언론",
    "date": "2026-12-28T10:01:52+00:00",
-   "id": 31,
+   "id": 33,
    "related": [
-    23,
-    13,
-    16
+    16,
+    3
    ]
   },
   {
@@ -406,9 +442,9 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-28T03:51:54+00:00",
-   "id": 32,
+   "id": 34,
    "related": [
-    26
+    29
    ]
   },
   {
@@ -418,30 +454,11 @@
    "source": "CNBC Economy",
    "tier": "주요언론",
    "date": "2026-12-28T02:01:54+00:00",
-   "id": 33,
-   "related": [
-    18
-   ]
-  },
-  {
-   "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-   "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
-   "link": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "tier": "주요언론",
-   "date": "2026-12-27T10:30:00+00:00",
-   "id": 34,
-   "related": []
-  },
-  {
-   "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-   "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
-   "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-   "source": "NYT Business",
-   "tier": "주요언론",
-   "date": "2026-12-27T10:00:41+00:00",
    "id": 35,
-   "related": []
+   "related": [
+    14,
+    26
+   ]
   }
  ]
 }
