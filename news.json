@@ -1,15 +1,20 @@
 {
- "updated": "2027-01-01T18:40:16.299458+00:00",
+ "updated": "2027-01-02T02:24:50.435603+00:00",
  "items": [
   {
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2027-01-01T18:04:00+00:00",
+   "date": "2027-01-02T01:16:00+00:00",
    "id": 0,
-   "related": []
+   "related": [
+    17,
+    21,
+    26,
+    19
+   ]
   },
   {
    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -17,11 +22,21 @@
    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "tier": "주요언론",
-   "date": "2027-01-01T18:04:00+00:00",
+   "date": "2027-01-01T20:30:00+00:00",
    "id": 1,
    "related": [
-    7
+    8
    ]
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "tier": "주요언론",
+   "date": "2027-01-01T18:04:00+00:00",
+   "id": 2,
+   "related": []
   },
   {
    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -30,7 +45,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T18:00:00+00:00",
-   "id": 2,
+   "id": 3,
    "related": []
   },
   {
@@ -40,7 +55,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T17:45:00+00:00",
-   "id": 3,
+   "id": 4,
    "related": []
   },
   {
@@ -50,7 +65,7 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T17:22:00+00:00",
-   "id": 4,
+   "id": 5,
    "related": []
   },
   {
@@ -60,9 +75,9 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T17:15:00+00:00",
-   "id": 5,
+   "id": 6,
    "related": [
-    8
+    9
    ]
   },
   {
@@ -72,11 +87,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T17:00:00+00:00",
-   "id": 6,
+   "id": 7,
    "related": [
-    8,
+    9,
     37,
-    7,
+    8,
     28
    ]
   },
@@ -87,11 +102,11 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T16:01:00+00:00",
-   "id": 7,
+   "id": 8,
    "related": [
     1,
-    8,
-    6
+    9,
+    7
    ]
   },
   {
@@ -101,23 +116,13 @@
    "source": "MarketWatch",
    "tier": "주요언론",
    "date": "2027-01-01T16:00:00+00:00",
-   "id": 8,
-   "related": [
-    6,
-    37,
-    7,
-    5
-   ]
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "tier": "주요언론",
-   "date": "2027-01-01T15:45:00+00:00",
    "id": 9,
-   "related": []
+   "related": [
+    7,
+    37,
+    8,
+    6
+   ]
   },
   {
    "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
@@ -175,7 +180,8 @@
    "id": 14,
    "related": [
     27,
-    21
+    21,
+    0
    ]
   },
   {
@@ -216,9 +222,9 @@
    "id": 17,
    "related": [
     21,
+    0,
     28,
-    22,
-    35
+    22
    ]
   },
   {
@@ -237,11 +243,12 @@
    "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
    "source": "NYT Business",
    "tier": "주요언론",
-   "date": "2026-12-31T21:08:20+00:00",
+   "date": "2026-12-31T21:08:21+00:00",
    "id": 19,
    "related": [
     31,
-    28
+    28,
+    0
    ]
   },
   {
@@ -255,7 +262,8 @@
    "related": [
     22,
     21,
-    17
+    17,
+    0
    ]
   },
   {
@@ -270,7 +278,7 @@
     22,
     17,
     20,
-    14
+    0
    ]
   },
   {
@@ -338,7 +346,9 @@
    "tier": "주요언론",
    "date": "2026-12-31T10:30:00+00:00",
    "id": 26,
-   "related": []
+   "related": [
+    0
+   ]
   },
   {
    "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
@@ -367,7 +377,7 @@
     22,
     17,
     19,
-    6
+    7
    ]
   },
   {
@@ -484,9 +494,9 @@
    "id": 37,
    "related": [
     11,
-    8,
+    9,
     34,
-    6
+    7
    ]
   },
   {
@@ -497,16 +507,6 @@
    "tier": "주요언론",
    "date": "2026-12-30T11:09:00+00:00",
    "id": 38,
-   "related": []
-  },
-  {
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "source": "Federal Reserve",
-   "tier": "공식기관",
-   "date": "2026-12-29T19:00:00+00:00",
-   "id": 39,
    "related": []
   }
  ]
